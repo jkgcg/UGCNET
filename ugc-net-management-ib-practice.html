@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Management (Paper 2) Practice - International Business</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #0e7490; --primary-dark: #155e75; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #e6f6fa 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #155e75; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Management (Paper 2) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> International Business | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Trade theories (comparative advantage, H-O, Vernon PLC, gravity model), FDI &amp; entry modes (OLI/Dunning, Uppsala, born globals, JV/greenfield/brownfield), exchange rates (PPP, IRP, impossible trinity, exposure types), institutions (WTO/MFN, IMF, World Bank, regional blocs), trade policy (tariffs, NTBs, dumping), MNE strategy (I-R framework, transfer pricing), Hofstede culture, and recent themes: friend-shoring/de-risking, OECD global minimum tax, EU CBAM, and digital-trade/data regulation.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. The theory of comparative advantage (Ricardo) argues that a country should:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. Produce everything domestically to be self-sufficient</label>
+        <label class="option"><input type="radio" name="q1" />B. Specialize in goods where it has the lowest opportunity cost and trade for the rest</label>
+        <label class="option"><input type="radio" name="q1" />C. Export only when it has an absolute advantage in all goods</label>
+        <label class="option"><input type="radio" name="q1" />D. Avoid all international trade</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: B</strong><br />
+        Comparative advantage shows mutual gains arise from specializing by opportunity cost, even if one country is absolutely better at everything. This extends Smith's absolute-advantage idea.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. The Heckscher-Ohlin theory explains trade patterns based on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. Differences in technology only</label>
+        <label class="option"><input type="radio" name="q2" />B. Relative factor endowments (a country exports goods intensive in its abundant factor)</label>
+        <label class="option"><input type="radio" name="q2" />C. Exchange rate manipulation</label>
+        <label class="option"><input type="radio" name="q2" />D. Political alliances alone</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: B</strong><br />
+        H-O predicts capital-abundant nations export capital-intensive goods and labour-abundant nations export labour-intensive goods. The Leontief paradox later challenged its empirical fit.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. In Dunning's eclectic (OLI) paradigm, the "I" stands for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. Innovation advantage</label>
+        <label class="option"><input type="radio" name="q3" />B. Internalization advantage</label>
+        <label class="option"><input type="radio" name="q3" />C. Integration advantage</label>
+        <label class="option"><input type="radio" name="q3" />D. Investment advantage</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: B</strong><br />
+        OLI = Ownership, Location, and Internalization advantages. Internalization explains why a firm keeps activities in-house (FDI) rather than licensing or exporting.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. Foreign Direct Investment (FDI) differs from Foreign Portfolio Investment (FPI) primarily because FDI involves:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. Only short-term speculative trading</label>
+        <label class="option"><input type="radio" name="q4" />B. A lasting interest and significant management control in a foreign enterprise</label>
+        <label class="option"><input type="radio" name="q4" />C. Buying small amounts of foreign shares with no control</label>
+        <label class="option"><input type="radio" name="q4" />D. Lending to foreign governments only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: B</strong><br />
+        FDI implies durable control (commonly ≥10% equity), bringing capital, technology, and management. FPI is passive financial investment without managerial control and is more volatile.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. The "Uppsala model" of internationalization suggests firms expand abroad by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. Immediately entering all markets with full ownership</label>
+        <label class="option"><input type="radio" name="q5" />B. Gradually, in incremental steps, starting with psychically close markets and low-commitment modes</label>
+        <label class="option"><input type="radio" name="q5" />C. Only through acquisitions</label>
+        <label class="option"><input type="radio" name="q5" />D. Never committing resources</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: B</strong><br />
+        The Uppsala model describes stage-wise expansion as experiential knowledge grows, moving from exporting to deeper commitment. "Born globals" later challenged this gradualist view.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. Assertion (A): A wholly owned subsidiary gives maximum control but carries higher risk and cost.<br />Reason (R): It requires full resource commitment and exposes the firm to the entire foreign-market risk.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q6" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q6" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q6" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: A</strong><br />
+        Full ownership maximizes control but demands the most resources and bears all risk, which the reason explains directly. Joint ventures trade some control for shared risk.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. Hofstede's cultural dimension that measures the extent to which less powerful members accept unequal power distribution is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. Uncertainty avoidance</label>
+        <label class="option"><input type="radio" name="q7" />B. Power distance</label>
+        <label class="option"><input type="radio" name="q7" />C. Individualism</label>
+        <label class="option"><input type="radio" name="q7" />D. Masculinity</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: B</strong><br />
+        Power distance captures acceptance of hierarchy and unequal power. High-power-distance cultures expect centralized authority and deference to superiors.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. The balance of payments (BoP) "current account" records:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Only capital and financial transactions</label>
+        <label class="option"><input type="radio" name="q8" />B. Trade in goods and services, income, and current transfers</label>
+        <label class="option"><input type="radio" name="q8" />C. Only foreign exchange reserves</label>
+        <label class="option"><input type="radio" name="q8" />D. Only government borrowing</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: B</strong><br />
+        The current account covers merchandise/services trade, primary income, and transfers. The capital and financial accounts record investment and asset flows.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. Under purchasing power parity (PPP), the exchange rate between two currencies should adjust to equalize:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. Interest rates</label>
+        <label class="option"><input type="radio" name="q9" />B. The price of a common basket of goods across countries</label>
+        <label class="option"><input type="radio" name="q9" />C. Stock market indices</label>
+        <label class="option"><input type="radio" name="q9" />D. Tax rates</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: B</strong><br />
+        PPP holds that, absent frictions, identical goods should cost the same across countries when expressed in a common currency. The Big Mac Index is a popular informal PPP gauge.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. The interest rate parity (IRP) condition links the forward exchange rate premium/discount to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. The difference in interest rates between two countries</label>
+        <label class="option"><input type="radio" name="q10" />B. The difference in inflation only</label>
+        <label class="option"><input type="radio" name="q10" />C. Trade balances</label>
+        <label class="option"><input type="radio" name="q10" />D. Stock dividends</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: A</strong><br />
+        IRP states the forward premium/discount offsets the interest rate differential, preventing risk-free arbitrage. The higher-interest currency trades at a forward discount.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. Match the entry modes with their characteristic:<br />List I: (P) Licensing, (Q) Franchising, (R) Joint venture, (S) Greenfield investment<br />List II: (1) Building new operations from scratch abroad, (2) Granting rights to use IP/process for royalties, (3) Shared-ownership entity with a local partner, (4) Business-format package including brand and systems</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. P-2, Q-4, R-3, S-1</label>
+        <label class="option"><input type="radio" name="q11" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q11" />C. P-2, Q-3, R-4, S-1</label>
+        <label class="option"><input type="radio" name="q11" />D. P-4, Q-2, R-3, S-1</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: A</strong><br />
+        Licensing = IP rights for royalties, franchising = full business-format package, JV = shared ownership, greenfield = new build. Option C wrongly swaps JV and franchising.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. The World Trade Organization (WTO) principle of "most favoured nation" (MFN) requires a member to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. Favour its own domestic producers over all others</label>
+        <label class="option"><input type="radio" name="q12" />B. Extend any trade advantage given to one member to all other members equally</label>
+        <label class="option"><input type="radio" name="q12" />C. Ban all imports from non-members</label>
+        <label class="option"><input type="radio" name="q12" />D. Set the same currency for all members</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: B</strong><br />
+        MFN mandates non-discrimination among trading partners; a concession to one applies to all. National treatment, a related principle, treats imports and domestic goods alike once in the market.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. A "customs union" differs from a "free trade area" because a customs union also has:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. Free movement of labour and capital</label>
+        <label class="option"><input type="radio" name="q13" />B. A common external tariff against non-members</label>
+        <label class="option"><input type="radio" name="q13" />C. A single shared currency</label>
+        <label class="option"><input type="radio" name="q13" />D. A common parliament</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: B</strong><br />
+        A free trade area removes internal tariffs but lets members set their own external tariffs; a customs union adds a common external tariff. Deeper stages are common market and economic union.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. Vernon's product life-cycle theory of international trade predicts that production of a maturing product tends to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. Stay permanently in the innovating country</label>
+        <label class="option"><input type="radio" name="q14" />B. Shift over time to lower-cost developing countries as the product standardizes</label>
+        <label class="option"><input type="radio" name="q14" />C. Never be exported</label>
+        <label class="option"><input type="radio" name="q14" />D. Always be banned abroad</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: B</strong><br />
+        Vernon argued production migrates from the innovating nation to cheaper locations as products mature and standardize. The innovator may eventually import the now-commoditized product.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. Transfer pricing in multinational enterprises refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. The exchange rate used for tourism</label>
+        <label class="option"><input type="radio" name="q15" />B. The price charged on transactions between units of the same MNE across borders</label>
+        <label class="option"><input type="radio" name="q15" />C. The tariff on imported goods</label>
+        <label class="option"><input type="radio" name="q15" />D. The price of foreign currency forwards</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: B</strong><br />
+        Transfer pricing sets internal prices for intra-firm cross-border trade, with tax authorities requiring the arm's-length principle to curb profit shifting. It is a major international tax issue.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. The "arm's length principle" in international taxation requires intra-group prices to be:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. Set arbitrarily by the parent</label>
+        <label class="option"><input type="radio" name="q16" />B. Comparable to prices that independent parties would agree on in similar transactions</label>
+        <label class="option"><input type="radio" name="q16" />C. Always zero</label>
+        <label class="option"><input type="radio" name="q16" />D. Equal to the spot exchange rate</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: B</strong><br />
+        The arm's-length standard benchmarks intra-firm prices against independent market transactions to allocate profit fairly across jurisdictions. The OECD provides the guidelines.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. Translation exposure (accounting exposure) arises when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. A firm restates foreign-currency financial statements into the home currency</label>
+        <label class="option"><input type="radio" name="q17" />B. A firm imports raw materials</label>
+        <label class="option"><input type="radio" name="q17" />C. A firm hires foreign workers</label>
+        <label class="option"><input type="radio" name="q17" />D. A firm pays domestic taxes</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: A</strong><br />
+        Translation exposure affects consolidated financial statements when foreign-subsidiary accounts are converted at changing exchange rates. It is an accounting, not cash-flow, exposure, unlike transaction exposure.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. A firm with a foreign-currency receivable can hedge transaction exposure by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. Buying the foreign currency forward</label>
+        <label class="option"><input type="radio" name="q18" />B. Selling the foreign currency forward (locking in the home-currency value)</label>
+        <label class="option"><input type="radio" name="q18" />C. Doing nothing because there is no risk</label>
+        <label class="option"><input type="radio" name="q18" />D. Buying more receivables</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: B</strong><br />
+        An exporter expecting foreign currency sells it forward to fix the home-currency amount, neutralizing depreciation risk. A payable, by contrast, is hedged by buying forward.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. The "Porter diamond" applied to international competitiveness emphasizes that demanding home customers can:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. Weaken a nation's industries</label>
+        <label class="option"><input type="radio" name="q19" />B. Push firms to innovate, raising their global competitiveness</label>
+        <label class="option"><input type="radio" name="q19" />C. Have no effect on competitiveness</label>
+        <label class="option"><input type="radio" name="q19" />D. Force firms to exit the industry</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: B</strong><br />
+        Sophisticated, demanding home demand is one of the four diamond determinants, spurring quality and innovation. It helps firms build advantages they can carry into global markets.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. "Dumping" in international trade refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. Exporting goods at a price below their normal/home-market value or cost</label>
+        <label class="option"><input type="radio" name="q20" />B. Importing luxury goods</label>
+        <label class="option"><input type="radio" name="q20" />C. Raising export prices sharply</label>
+        <label class="option"><input type="radio" name="q20" />D. Donating goods to charity abroad</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: A</strong><br />
+        Dumping is selling exports below normal value, potentially harming the importing country's producers. Governments respond with anti-dumping duties under WTO rules.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. A non-tariff barrier to trade includes:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. An import tariff</label>
+        <label class="option"><input type="radio" name="q21" />B. Quotas, licensing requirements, and technical/sanitary standards</label>
+        <label class="option"><input type="radio" name="q21" />C. An export subsidy paid in cash</label>
+        <label class="option"><input type="radio" name="q21" />D. A customs duty rate</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: B</strong><br />
+        Non-tariff barriers restrict trade without using tariffs — e.g., quotas, standards, and licensing. They can be harder to detect and challenge than explicit tariffs.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. The IMF's primary role in the international monetary system is to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. Set tariffs for all countries</label>
+        <label class="option"><input type="radio" name="q22" />B. Promote monetary cooperation and provide balance-of-payments support to member countries</label>
+        <label class="option"><input type="radio" name="q22" />C. Manage corporate mergers</label>
+        <label class="option"><input type="radio" name="q22" />D. Regulate stock exchanges</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: B</strong><br />
+        The IMF fosters exchange stability and lends to members facing BoP crises, often with conditionality. The World Bank, by contrast, focuses on long-term development financing.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. Assertion (A): A depreciating home currency tends to boost exports.<br />Reason (R): Depreciation makes home goods cheaper in foreign-currency terms.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q23" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q23" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q23" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: A</strong><br />
+        A weaker currency lowers the foreign-currency price of exports, raising their competitiveness, exactly as the reason states. The J-curve, however, means the effect may lag initially.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. The "born global" firm contradicts the Uppsala model because it:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. Never sells abroad</label>
+        <label class="option"><input type="radio" name="q24" />B. Internationalizes rapidly from or near inception, often via digital and niche advantages</label>
+        <label class="option"><input type="radio" name="q24" />C. Only operates domestically for decades first</label>
+        <label class="option"><input type="radio" name="q24" />D. Avoids all foreign markets</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: B</strong><br />
+        Born globals (e.g., many tech startups) go international early, leveraging niche products, networks, and digital reach. They bypass the slow incremental path Uppsala describes.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. "Countertrade" in international business involves:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Trade settled fully in hard currency only</label>
+        <label class="option"><input type="radio" name="q25" />B. Exchanging goods/services in whole or part instead of cash (e.g., barter, counterpurchase)</label>
+        <label class="option"><input type="radio" name="q25" />C. Smuggling across borders</label>
+        <label class="option"><input type="radio" name="q25" />D. Trading only stocks</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: B</strong><br />
+        Countertrade substitutes goods for cash, useful where currency is scarce or non-convertible. Forms include barter, counterpurchase, buyback, and offset.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. In 2024–2026, "friend-shoring" (or ally-shoring) refers to the strategy of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. Concentrating all production in one low-cost country regardless of politics</label>
+        <label class="option"><input type="radio" name="q26" />B. Relocating supply chains to politically allied or trusted countries to reduce geopolitical risk</label>
+        <label class="option"><input type="radio" name="q26" />C. Eliminating all international trade</label>
+        <label class="option"><input type="radio" name="q26" />D. Buying only from competitors</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: B</strong><br />
+        Friend-shoring re-routes sourcing toward allied nations to cut exposure to geopolitical shocks and trade weaponization. It reflects a shift from pure cost-efficiency to resilience and security.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. The shift toward "de-risking" rather than "de-coupling" in global trade (2024–2026) implies:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. Completely cutting off major trading partners</label>
+        <label class="option"><input type="radio" name="q27" />B. Reducing critical dependencies and diversifying, while maintaining broad trade ties</label>
+        <label class="option"><input type="radio" name="q27" />C. Ending all foreign investment</label>
+        <label class="option"><input type="radio" name="q27" />D. Returning to full autarky</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: B</strong><br />
+        De-risking targets vulnerabilities in critical sectors (e.g., semiconductors, rare earths) and diversifies sources without severing overall trade. It is a more pragmatic stance than full de-coupling.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. The "global vs. multidomestic" strategy distinction (Bartlett &amp; Ghoshal) is that a global strategy emphasizes:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Maximum local adaptation in each country</label>
+        <label class="option"><input type="radio" name="q28" />B. Standardization and global efficiency/scale</label>
+        <label class="option"><input type="radio" name="q28" />C. No coordination across markets</label>
+        <label class="option"><input type="radio" name="q28" />D. Avoiding economies of scale</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: B</strong><br />
+        A global strategy standardizes for scale and efficiency, while a multidomestic strategy adapts to local needs. The transnational strategy seeks both efficiency and responsiveness.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. The integration-responsiveness (I-R) framework's "transnational" strategy aims to achieve:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. Only low cost</label>
+        <label class="option"><input type="radio" name="q29" />B. Simultaneous global efficiency, local responsiveness, and worldwide learning</label>
+        <label class="option"><input type="radio" name="q29" />C. Only local adaptation</label>
+        <label class="option"><input type="radio" name="q29" />D. No global presence</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: B</strong><br />
+        The transnational model balances global integration, local responsiveness, and cross-unit knowledge sharing. It is the most complex to manage but increasingly necessary.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. Letter of Credit (L/C) in international trade primarily serves to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. Eliminate the need for shipping documents</label>
+        <label class="option"><input type="radio" name="q30" />B. Provide a bank's guarantee of payment to the exporter upon meeting specified conditions</label>
+        <label class="option"><input type="radio" name="q30" />C. Set the exchange rate</label>
+        <label class="option"><input type="radio" name="q30" />D. Avoid customs entirely</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: B</strong><br />
+        An L/C substitutes the bank's creditworthiness for the buyer's, assuring the exporter of payment against compliant documents. It mitigates counterparty risk in cross-border trade.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. INCOTERMS such as FOB and CIF primarily define:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. Currency conversion rates</label>
+        <label class="option"><input type="radio" name="q31" />B. The division of costs, risks, and responsibilities between buyer and seller in shipping</label>
+        <label class="option"><input type="radio" name="q31" />C. Corporate tax rates</label>
+        <label class="option"><input type="radio" name="q31" />D. Labour standards</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: B</strong><br />
+        INCOTERMS (ICC) standardize who bears transport cost, risk transfer point, and insurance duties. For example, under CIF the seller arranges cost, insurance, and freight to the destination port.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. A managed float exchange rate regime means the currency value is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. Completely fixed by law</label>
+        <label class="option"><input type="radio" name="q32" />B. Mostly market-determined but with occasional central bank intervention</label>
+        <label class="option"><input type="radio" name="q32" />C. Set by a foreign government</label>
+        <label class="option"><input type="radio" name="q32" />D. Determined only by gold reserves</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: B</strong><br />
+        Under a managed (dirty) float, markets set the rate but the central bank intervenes to smooth volatility. India broadly follows such a regime via RBI intervention.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. The OECD/G20 global minimum corporate tax initiative (Pillar Two) aims to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Abolish corporate taxes worldwide</label>
+        <label class="option"><input type="radio" name="q33" />B. Set a floor (around 15%) on effective tax to curb profit shifting to low-tax jurisdictions</label>
+        <label class="option"><input type="radio" name="q33" />C. Raise tariffs on all imports</label>
+        <label class="option"><input type="radio" name="q33" />D. Eliminate the WTO</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: B</strong><br />
+        Pillar Two establishes a ~15% global minimum effective tax for large MNEs to reduce base erosion and tax-haven incentives. It reshapes international tax planning for multinationals.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. Match the institutions with their primary mandate:<br />List I: (P) WTO, (Q) IMF, (R) World Bank, (S) UNCTAD<br />List II: (1) Development finance and poverty reduction, (2) Trade rules and dispute settlement, (3) Trade and development for developing nations, (4) Monetary stability and BoP support</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. P-2, Q-4, R-1, S-3</label>
+        <label class="option"><input type="radio" name="q34" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q34" />C. P-2, Q-1, R-4, S-3</label>
+        <label class="option"><input type="radio" name="q34" />D. P-4, Q-2, R-1, S-3</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: A</strong><br />
+        WTO = trade rules, IMF = monetary stability, World Bank = development finance, UNCTAD = trade and development. Option C wrongly swaps the World Bank and IMF mandates.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. Economic exposure (operating exposure) to exchange rates affects a firm's:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Only its historical accounts</label>
+        <label class="option"><input type="radio" name="q35" />B. Future cash flows and competitive position from long-term currency movements</label>
+        <label class="option"><input type="radio" name="q35" />C. Only the current year's tax</label>
+        <label class="option"><input type="radio" name="q35" />D. Only its share certificates</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: B</strong><br />
+        Economic exposure concerns how sustained exchange-rate changes alter revenues, costs, and competitiveness. It is strategic and harder to hedge than transaction exposure, often managed operationally.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. The concept of "psychic distance" in international marketing refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. Geographic distance in kilometres only</label>
+        <label class="option"><input type="radio" name="q36" />B. Perceived differences in language, culture, business practices, and institutions between markets</label>
+        <label class="option"><input type="radio" name="q36" />C. The time-zone difference only</label>
+        <label class="option"><input type="radio" name="q36" />D. Currency exchange rates</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: B</strong><br />
+        Psychic distance captures how "foreign" a market feels due to cultural and institutional differences, influencing entry sequence. Firms often enter psychically close markets first.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. "Standardization vs. adaptation" in global marketing is the trade-off between:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. Uniform global marketing for scale economies versus tailoring to local preferences</label>
+        <label class="option"><input type="radio" name="q37" />B. Domestic versus foreign currency</label>
+        <label class="option"><input type="radio" name="q37" />C. Tariffs versus quotas</label>
+        <label class="option"><input type="radio" name="q37" />D. Equity versus debt</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: A</strong><br />
+        Standardization cuts costs and builds a consistent brand; adaptation improves local fit and acceptance. Most MNEs pursue "glocalization" — global where possible, local where necessary.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. Sovereign (country) risk in international business primarily concerns:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. Product design flaws</label>
+        <label class="option"><input type="radio" name="q38" />B. The risk that a government's actions (expropriation, capital controls, default) harm foreign investors</label>
+        <label class="option"><input type="radio" name="q38" />C. Employee turnover</label>
+        <label class="option"><input type="radio" name="q38" />D. Marketing budget overruns</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: B</strong><br />
+        Sovereign/political risk covers government actions like expropriation, currency controls, or default that impair foreign operations. Firms mitigate it via insurance, JVs, and political-risk analysis.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. The "regional trading bloc" RCEP is significant because it:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. Is a small bilateral deal between two nations</label>
+        <label class="option"><input type="radio" name="q39" />B. Is among the largest free trade agreements, covering major Asia-Pacific economies</label>
+        <label class="option"><input type="radio" name="q39" />C. Bans all trade in Asia</label>
+        <label class="option"><input type="radio" name="q39" />D. Replaces the WTO</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: B</strong><br />
+        RCEP (Regional Comprehensive Economic Partnership) links many Asia-Pacific economies into one of the world's largest trade blocs, reshaping regional supply chains. India notably opted out during negotiations.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. A "tariff" generally affects an importing economy by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Lowering domestic prices of imports</label>
+        <label class="option"><input type="radio" name="q40" />B. Raising the domestic price of imports, protecting local producers but burdening consumers</label>
+        <label class="option"><input type="radio" name="q40" />C. Having no effect on prices</label>
+        <label class="option"><input type="radio" name="q40" />D. Eliminating government revenue</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: B</strong><br />
+        Tariffs raise import prices, shielding domestic industry and generating revenue, but reduce consumer surplus and overall efficiency. The net welfare effect is usually negative for the imposing country.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. The Bretton Woods system (1944) established:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. Freely floating exchange rates immediately</label>
+        <label class="option"><input type="radio" name="q41" />B. A fixed exchange rate system anchored to the US dollar (convertible to gold) and created the IMF and World Bank</label>
+        <label class="option"><input type="radio" name="q41" />C. A single world currency</label>
+        <label class="option"><input type="radio" name="q41" />D. The WTO</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: B</strong><br />
+        Bretton Woods set up dollar-anchored fixed rates and founded the IMF and World Bank. It collapsed in 1971 when the US ended dollar-gold convertibility, ushering in floating rates.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. A "global supply chain" disruption risk is best mitigated by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. Single sourcing from the cheapest supplier only</label>
+        <label class="option"><input type="radio" name="q42" />B. Diversifying suppliers/locations, building buffers, and increasing visibility</label>
+        <label class="option"><input type="radio" name="q42" />C. Removing all inventory</label>
+        <label class="option"><input type="radio" name="q42" />D. Ignoring geopolitical signals</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: B</strong><br />
+        Diversification, strategic buffers, dual sourcing, and end-to-end visibility build resilience against shocks. Recent disruptions accelerated this shift from pure cost-minimization.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. Assertion (A): MNEs may face the "liability of foreignness" when entering a new market.<br />Reason (R): Lack of local knowledge, networks, and legitimacy raises costs relative to domestic incumbents.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q43" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q43" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q43" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: A</strong><br />
+        Foreign firms bear extra costs from unfamiliarity and weak local legitimacy, exactly as the reason explains. Local partnerships and learning help overcome this liability.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. India's foreign trade policy emphasis in recent years has increasingly included:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. Discouraging all exports</label>
+        <label class="option"><input type="radio" name="q44" />B. Boosting exports, district-level export promotion, and integration into global value chains (e.g., PLI schemes)</label>
+        <label class="option"><input type="radio" name="q44" />C. Closing the economy entirely</label>
+        <label class="option"><input type="radio" name="q44" />D. Banning foreign investment</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: B</strong><br />
+        India has pushed export growth, production-linked incentives (PLI), and value-chain participation to raise manufacturing competitiveness. The aim is deeper, not reduced, global integration.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. A "joint venture" entry mode is particularly attractive when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. The firm wants zero local involvement</label>
+        <label class="option"><input type="radio" name="q45" />B. Local knowledge, shared risk, or host-government requirements make a local partner valuable</label>
+        <label class="option"><input type="radio" name="q45" />C. The market is fully understood and risk-free</label>
+        <label class="option"><input type="radio" name="q45" />D. The firm wants to avoid all profits</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: B</strong><br />
+        JVs combine the foreign firm's resources with the partner's local market knowledge and relationships, sharing risk. Some governments also mandate local participation in certain sectors.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. The "gravity model" of international trade predicts that trade between two countries is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Unrelated to their economic size or distance</label>
+        <label class="option"><input type="radio" name="q46" />B. Positively related to their economic sizes and negatively related to the distance between them</label>
+        <label class="option"><input type="radio" name="q46" />C. Determined only by language</label>
+        <label class="option"><input type="radio" name="q46" />D. Always equal for all country pairs</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: B</strong><br />
+        Like Newtonian gravity, trade rises with the "mass" (GDP) of partners and falls with distance and trade frictions. It is among the most empirically robust models in trade economics.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. "Greenfield" versus "brownfield" foreign investment differs in that brownfield investment involves:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. Building entirely new facilities from scratch</label>
+        <label class="option"><input type="radio" name="q47" />B. Acquiring or leasing existing facilities/firms in the host country</label>
+        <label class="option"><input type="radio" name="q47" />C. Only portfolio investment</label>
+        <label class="option"><input type="radio" name="q47" />D. Investing exclusively in agriculture</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: B</strong><br />
+        Brownfield uses existing assets (via acquisition or refurbishment), offering speed and an established base, whereas greenfield builds anew with full control over design. Each has different cost-speed-risk profiles.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. The "trilemma" (impossible trinity) in international macroeconomics states a country cannot simultaneously have:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. Free trade, low tariffs, and high exports</label>
+        <label class="option"><input type="radio" name="q48" />B. A fixed exchange rate, free capital movement, and independent monetary policy all at once</label>
+        <label class="option"><input type="radio" name="q48" />C. Inflation, growth, and employment</label>
+        <label class="option"><input type="radio" name="q48" />D. Imports, exports, and reserves</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: B</strong><br />
+        The impossible trinity says only two of the three — fixed rate, free capital flow, monetary autonomy — can be achieved together. Policymakers must trade one off against the others.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. Carbon Border Adjustment Mechanisms (e.g., the EU's CBAM, phasing in from 2024–2026) primarily aim to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. Subsidize all imports</label>
+        <label class="option"><input type="radio" name="q49" />B. Price the carbon content of imports to prevent "carbon leakage" and level the playing field</label>
+        <label class="option"><input type="radio" name="q49" />C. Ban all manufactured goods</label>
+        <label class="option"><input type="radio" name="q49" />D. Eliminate environmental standards</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: B</strong><br />
+        CBAM charges imports for their embedded carbon so domestic firms facing carbon costs are not undercut, discouraging relocation of emissions. It significantly affects exporters of steel, cement, and aluminium.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. The rise of digital trade and data-flow regulation in 2024–2026 means international businesses must increasingly manage:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Only physical shipping documents</label>
+        <label class="option"><input type="radio" name="q50" />B. Cross-border data-localization rules, privacy regimes, and digital-services taxes</label>
+        <label class="option"><input type="radio" name="q50" />C. Nothing new compared to the 1990s</label>
+        <label class="option"><input type="radio" name="q50" />D. Only tariff schedules</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: B</strong><br />
+        Growing digital trade brings data-localization mandates, divergent privacy laws (e.g., GDPR-style regimes), and digital taxes that firms must navigate. Compliance and data governance are now core to global strategy.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Management (Paper 2) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

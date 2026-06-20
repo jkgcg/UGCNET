@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Paper 1 Practice - Teaching Aptitude</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #be123c; --primary-dark: #9f1239; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #fdeef1 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #881337; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Paper 1 (General Aptitude) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Teaching Aptitude | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Nature, objectives &amp; characteristics of teaching; levels of teaching (memory, understanding, reflective); teaching methods (teacher-centred, learner-centred, online); learner characteristics &amp; factors affecting teaching; teaching aids &amp; ICT-based teaching; Bloom's taxonomy &amp; instructional objectives; evaluation systems (formative/summative, CBCS, choice-based credit); maxims of teaching; and recent themes: NEP 2020, blended/flipped classrooms, OER, and outcome-based education.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. Teaching is best described as a process that is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. A one-way transmission of facts from teacher to student</label>
+        <label class="option"><input type="radio" name="q1" />B. An interactive, tripolar process involving teacher, learner, and content/objectives</label>
+        <label class="option"><input type="radio" name="q1" />C. Only the memorization of textbook content</label>
+        <label class="option"><input type="radio" name="q1" />D. Independent of the learner's participation</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: B</strong><br />
+        Modern pedagogy views teaching as a tripolar process linking the teacher, the learner, and the subject matter/objectives. It is interactive and goal-directed, not a one-way transfer.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. According to the levels of teaching, the highest level that promotes problem-solving and critical thinking is the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. Memory level</label>
+        <label class="option"><input type="radio" name="q2" />B. Understanding level</label>
+        <label class="option"><input type="radio" name="q2" />C. Reflective level</label>
+        <label class="option"><input type="radio" name="q2" />D. Recall level</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: C</strong><br />
+        The reflective level (Hunt's model) is the highest, fostering critical, creative, and problem-solving thinking. Memory level is the lowest, focused on rote retention.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. A "learner-centred" method of teaching is best exemplified by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. A formal lecture with no interaction</label>
+        <label class="option"><input type="radio" name="q3" />B. The project/problem-based and discussion method</label>
+        <label class="option"><input type="radio" name="q3" />C. Dictation of notes</label>
+        <label class="option"><input type="radio" name="q3" />D. Reading aloud from a textbook only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: B</strong><br />
+        Project, problem-based, and discussion methods place learners at the centre as active constructors of knowledge. The lecture method is the classic teacher-centred approach.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. In Bloom's revised taxonomy (cognitive domain), the highest-order level is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. Remember</label>
+        <label class="option"><input type="radio" name="q4" />B. Apply</label>
+        <label class="option"><input type="radio" name="q4" />C. Evaluate</label>
+        <label class="option"><input type="radio" name="q4" />D. Create</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: D</strong><br />
+        The revised taxonomy (Anderson &amp; Krathwohl) ends with "Create" as the highest level, above Evaluate. The original 1956 version placed "Evaluation" at the top instead.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. The maxim "from concrete to abstract" in teaching implies that a teacher should:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. Begin with theoretical definitions before any examples</label>
+        <label class="option"><input type="radio" name="q5" />B. Start with tangible, real objects/examples before moving to abstract concepts</label>
+        <label class="option"><input type="radio" name="q5" />C. Avoid using examples altogether</label>
+        <label class="option"><input type="radio" name="q5" />D. Teach only abstract ideas</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: B</strong><br />
+        Teaching maxims advise moving from the concrete and known to the abstract and unknown, aiding comprehension. Other maxims include simple-to-complex and particular-to-general.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. Assertion (A): Formative evaluation is conducted during the instructional process.<br />Reason (R): Its main purpose is to monitor learning and provide feedback to improve teaching.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q6" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q6" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q6" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: A</strong><br />
+        Formative evaluation occurs during instruction precisely to give feedback and improve the teaching-learning process, so R explains A. Summative evaluation, by contrast, judges achievement at the end.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. Which of the following is a characteristic of effective teaching?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. Rigid adherence to a single method regardless of learners</label>
+        <label class="option"><input type="radio" name="q7" />B. Clarity of objectives, adaptability, and regular feedback</label>
+        <label class="option"><input type="radio" name="q7" />C. Avoiding student questions</label>
+        <label class="option"><input type="radio" name="q7" />D. Emphasis only on covering the syllabus</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: B</strong><br />
+        Effective teaching is marked by clear objectives, flexibility to learner needs, and continuous feedback. Rigidity and mere syllabus coverage reduce learning effectiveness.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. The "micro-teaching" technique primarily helps a trainee teacher to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Teach a full class for a full period</label>
+        <label class="option"><input type="radio" name="q8" />B. Practise specific teaching skills in a scaled-down setting with immediate feedback</label>
+        <label class="option"><input type="radio" name="q8" />C. Avoid any feedback</label>
+        <label class="option"><input type="radio" name="q8" />D. Conduct large-scale examinations</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: B</strong><br />
+        Micro-teaching isolates one skill, a small group, and a short time, using a teach-reteach feedback cycle. It builds competence through focused practice.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. Andragogy, as distinct from pedagogy, refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. The art and science of teaching children</label>
+        <label class="option"><input type="radio" name="q9" />B. The art and science of helping adults learn</label>
+        <label class="option"><input type="radio" name="q9" />C. Teaching through punishment</label>
+        <label class="option"><input type="radio" name="q9" />D. Teaching only online</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: B</strong><br />
+        Andragogy (Knowles) addresses adult learning, emphasizing self-direction, experience, and relevance. Pedagogy traditionally refers to teaching children.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. A teacher who relates new content to students' prior knowledge is applying the principle of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. Rote memorization</label>
+        <label class="option"><input type="radio" name="q10" />B. Apperception / meaningful learning</label>
+        <label class="option"><input type="radio" name="q10" />C. Negative reinforcement</label>
+        <label class="option"><input type="radio" name="q10" />D. Random instruction</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: B</strong><br />
+        Linking new learning to existing knowledge (apperception, Ausubel's meaningful learning) aids retention and understanding. It contrasts with isolated rote learning.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. Match the teaching method with its key feature:<br />List I: (P) Lecture, (Q) Demonstration, (R) Project method, (S) Heuristic method<br />List II: (1) Learning by self-discovery/inquiry, (2) One-way verbal exposition, (3) Showing a process/skill, (4) Purposeful activity in real situations</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. P-2, Q-3, R-4, S-1</label>
+        <label class="option"><input type="radio" name="q11" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q11" />C. P-2, Q-4, R-3, S-1</label>
+        <label class="option"><input type="radio" name="q11" />D. P-3, Q-2, R-1, S-4</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: A</strong><br />
+        Lecture = verbal exposition, demonstration = showing a process, project = purposeful real activity, heuristic = self-discovery. Option C wrongly swaps demonstration and project.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. The "flipped classroom" model involves:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. Delivering content at home (e.g., video) and using class time for practice/discussion</label>
+        <label class="option"><input type="radio" name="q12" />B. Eliminating all home study</label>
+        <label class="option"><input type="radio" name="q12" />C. Lecturing in class and giving no assignments</label>
+        <label class="option"><input type="radio" name="q12" />D. Replacing teachers entirely with textbooks</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: A</strong><br />
+        In a flipped classroom, direct instruction is moved outside class (often video), freeing class time for active, higher-order work. It exemplifies blended, learner-centred teaching.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. Which factor relating to the learner most directly affects teaching effectiveness?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. The colour of the classroom walls</label>
+        <label class="option"><input type="radio" name="q13" />B. Learner's prior knowledge, motivation, and aptitude</label>
+        <label class="option"><input type="radio" name="q13" />C. The brand of the chalk used</label>
+        <label class="option"><input type="radio" name="q13" />D. The teacher's salary</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: B</strong><br />
+        Learner-related variables like readiness, motivation, aptitude, and learning style strongly shape outcomes. Teaching must be adapted to these characteristics.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. The Choice Based Credit System (CBCS) primarily aims to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. Restrict students to a fixed set of courses</label>
+        <label class="option"><input type="radio" name="q14" />B. Provide flexibility and choice in selecting courses with credit-based evaluation</label>
+        <label class="option"><input type="radio" name="q14" />C. Abolish examinations</label>
+        <label class="option"><input type="radio" name="q14" />D. Replace all teaching with self-study</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: B</strong><br />
+        CBCS offers students flexibility to choose core, elective, and skill courses with a uniform credit and grading framework. It supports mobility and interdisciplinary learning.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. Open Educational Resources (OER) are best described as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. Copyrighted materials available only on payment</label>
+        <label class="option"><input type="radio" name="q15" />B. Freely accessible, openly licensed teaching/learning materials</label>
+        <label class="option"><input type="radio" name="q15" />C. Printed textbooks only</label>
+        <label class="option"><input type="radio" name="q15" />D. Private notes shared with one student</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: B</strong><br />
+        OER are openly licensed (e.g., Creative Commons) resources that can be freely used, adapted, and shared. Platforms like SWAYAM and NPTEL promote OER in India.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. National Education Policy (NEP) 2020 emphasizes which approach to learning?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. Rote memorization for examinations</label>
+        <label class="option"><input type="radio" name="q16" />B. Holistic, multidisciplinary, competency- and outcome-based learning</label>
+        <label class="option"><input type="radio" name="q16" />C. Single-discipline rigidity</label>
+        <label class="option"><input type="radio" name="q16" />D. Elimination of vocational education</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: B</strong><br />
+        NEP 2020 promotes holistic, multidisciplinary, flexible, and competency-based education with critical thinking over rote learning. It also encourages multiple entry/exit and vocational integration.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. The affective domain of educational objectives deals primarily with:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. Physical/motor skills</label>
+        <label class="option"><input type="radio" name="q17" />B. Attitudes, values, interests, and emotions</label>
+        <label class="option"><input type="radio" name="q17" />C. Knowledge and intellectual skills only</label>
+        <label class="option"><input type="radio" name="q17" />D. Memorization speed</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: B</strong><br />
+        The affective domain (Krathwohl) covers attitudes, values, and feelings from receiving to characterization. The cognitive domain handles knowledge and the psychomotor domain handles skills.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. Continuous and Comprehensive Evaluation (CCE) is intended to assess:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. Only the final examination score</label>
+        <label class="option"><input type="radio" name="q18" />B. Both scholastic and co-scholastic aspects on an ongoing basis</label>
+        <label class="option"><input type="radio" name="q18" />C. Only sports performance</label>
+        <label class="option"><input type="radio" name="q18" />D. Teacher attendance only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: B</strong><br />
+        CCE evaluates academic (scholastic) and personal/social (co-scholastic) development continuously, reducing exam stress. It emphasizes holistic, formative assessment.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. A "teaching aid" such as a model or chart primarily serves to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. Replace the teacher entirely</label>
+        <label class="option"><input type="radio" name="q19" />B. Make abstract content concrete and improve understanding and retention</label>
+        <label class="option"><input type="radio" name="q19" />C. Increase classroom noise</label>
+        <label class="option"><input type="radio" name="q19" />D. Lengthen the syllabus</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: B</strong><br />
+        Audio-visual and other teaching aids clarify abstract ideas, sustain attention, and aid memory. They supplement, not replace, the teacher.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. Constructivist teaching is based on the idea that learners:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. Passively absorb transmitted information</label>
+        <label class="option"><input type="radio" name="q20" />B. Actively construct knowledge by building on prior experience and social interaction</label>
+        <label class="option"><input type="radio" name="q20" />C. Learn only through punishment</label>
+        <label class="option"><input type="radio" name="q20" />D. Cannot learn without textbooks</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: B</strong><br />
+        Constructivism (Piaget, Vygotsky) holds that learners build understanding through active engagement and social context. The teacher acts as a facilitator, not a mere transmitter.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. The main purpose of an "instructional objective" written in behavioural terms is to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. Be vague and open to interpretation</label>
+        <label class="option"><input type="radio" name="q21" />B. Specify observable and measurable learner outcomes</label>
+        <label class="option"><input type="radio" name="q21" />C. Describe the teacher's mood</label>
+        <label class="option"><input type="radio" name="q21" />D. List only the chapter titles</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: B</strong><br />
+        Behavioural objectives state what the learner will be able to do in observable, measurable terms (e.g., "list," "solve"). This enables clear assessment of achievement.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. "Scaffolding" in teaching, associated with Vygotsky's zone of proximal development, means:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. Giving no support to learners</label>
+        <label class="option"><input type="radio" name="q22" />B. Providing temporary, graduated support that is withdrawn as the learner becomes capable</label>
+        <label class="option"><input type="radio" name="q22" />C. Permanently doing the work for the learner</label>
+        <label class="option"><input type="radio" name="q22" />D. Testing without teaching</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: B</strong><br />
+        Scaffolding offers support within the learner's zone of proximal development and is gradually removed as competence grows. It bridges what learners can do alone and with help.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. Which of the following is the correct sequence in the systems approach to instruction?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. Evaluation → Objectives → Strategies → Feedback</label>
+        <label class="option"><input type="radio" name="q23" />B. Formulating objectives → Selecting strategies/methods → Delivery → Evaluation and feedback</label>
+        <label class="option"><input type="radio" name="q23" />C. Delivery → Objectives → Evaluation → Strategies</label>
+        <label class="option"><input type="radio" name="q23" />D. Feedback → Delivery → Objectives → Strategies</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: B</strong><br />
+        The systems approach moves from objectives to strategy selection to delivery, then evaluation and feedback that loops back to refine objectives. It treats instruction as an interrelated whole.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. A teacher using "open-ended questions" mainly intends to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. Elicit one fixed correct word</label>
+        <label class="option"><input type="radio" name="q24" />B. Encourage higher-order thinking and varied student responses</label>
+        <label class="option"><input type="radio" name="q24" />C. Discourage discussion</label>
+        <label class="option"><input type="radio" name="q24" />D. Test handwriting</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: B</strong><br />
+        Open-ended questions invite analysis, reasoning, and diverse perspectives, promoting higher-order thinking. Closed questions, by contrast, seek a single correct answer.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. Assertion (A): Diagnostic evaluation is useful before and during instruction.<br />Reason (R): It identifies specific learning difficulties so remedial measures can be planned.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q25" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: A</strong><br />
+        Diagnostic evaluation pinpoints causes of learning gaps so targeted remediation can follow, which is exactly the reason given. It differs from grading-oriented summative tests.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. The "psychomotor domain" of learning is best assessed through:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. A multiple-choice knowledge test</label>
+        <label class="option"><input type="radio" name="q26" />B. Performance/skill demonstration (e.g., operating equipment)</label>
+        <label class="option"><input type="radio" name="q26" />C. An attitude survey</label>
+        <label class="option"><input type="radio" name="q26" />D. A written essay only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: B</strong><br />
+        Psychomotor objectives involve physical/motor skills, best evaluated by observing performance. Knowledge tests and attitude surveys target cognitive and affective domains respectively.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. Blended learning refers to a combination of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. Two different textbooks</label>
+        <label class="option"><input type="radio" name="q27" />B. Face-to-face classroom teaching with online/digital learning</label>
+        <label class="option"><input type="radio" name="q27" />C. Only group work</label>
+        <label class="option"><input type="radio" name="q27" />D. Teaching without any technology</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: B</strong><br />
+        Blended learning integrates in-person instruction with online components, offering flexibility and personalization. NEP 2020 and UGC have promoted it in higher education.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. A reliable evaluation tool is one that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Measures what it claims to measure</label>
+        <label class="option"><input type="radio" name="q28" />B. Yields consistent results across repeated administrations</label>
+        <label class="option"><input type="radio" name="q28" />C. Is always easy</label>
+        <label class="option"><input type="radio" name="q28" />D. Has no scoring scheme</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: B</strong><br />
+        Reliability is the consistency/stability of measurement, while validity (option A) concerns measuring the intended construct. A good test needs both.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. In teaching, "reinforcement" through praise or encouragement is most associated with:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. Decreasing desired behaviour</label>
+        <label class="option"><input type="radio" name="q29" />B. Increasing the likelihood of desired learning behaviour</label>
+        <label class="option"><input type="radio" name="q29" />C. Punishing students</label>
+        <label class="option"><input type="radio" name="q29" />D. Ignoring student responses</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: B</strong><br />
+        Positive reinforcement strengthens desired behaviour, an idea drawn from Skinner's operant conditioning. Timely, specific praise improves engagement and motivation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. Which of the following best supports inclusive teaching?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. Using a single method for all learners regardless of needs</label>
+        <label class="option"><input type="radio" name="q30" />B. Differentiated instruction and Universal Design for Learning (UDL)</label>
+        <label class="option"><input type="radio" name="q30" />C. Excluding learners with disabilities</label>
+        <label class="option"><input type="radio" name="q30" />D. Ignoring diversity in the classroom</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: B</strong><br />
+        Inclusive teaching uses differentiation and UDL to accommodate varied abilities, backgrounds, and learning styles. It provides multiple means of representation, engagement, and expression.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. The "lecture method" is most criticized for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. Being highly interactive</label>
+        <label class="option"><input type="radio" name="q31" />B. Encouraging passive learning with limited student participation</label>
+        <label class="option"><input type="radio" name="q31" />C. Being unsuitable for large groups</label>
+        <label class="option"><input type="radio" name="q31" />D. Being too expensive</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: B</strong><br />
+        The lecture method efficiently covers content for large groups but tends to make learners passive with little interaction. Combining it with discussion improves engagement.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. A "rubric" in assessment is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. A random marking scheme</label>
+        <label class="option"><input type="radio" name="q32" />B. A scoring guide with explicit criteria and performance levels</label>
+        <label class="option"><input type="radio" name="q32" />C. A type of textbook</label>
+        <label class="option"><input type="radio" name="q32" />D. A classroom rule</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: B</strong><br />
+        Rubrics define criteria and graded descriptors, making assessment transparent, consistent, and fair. They are especially useful for evaluating projects and performances.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. The primary role of a teacher in a constructivist classroom is that of a:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Sole authority dispensing facts</label>
+        <label class="option"><input type="radio" name="q33" />B. Facilitator and guide of learning</label>
+        <label class="option"><input type="radio" name="q33" />C. Strict examiner only</label>
+        <label class="option"><input type="radio" name="q33" />D. Passive observer with no involvement</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: B</strong><br />
+        Constructivism casts the teacher as a facilitator who designs experiences and guides inquiry, rather than transmitting facts. Learners take active responsibility for constructing meaning.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. Which is an example of a "higher-order" learning outcome?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. Recalling the date of an event</label>
+        <label class="option"><input type="radio" name="q34" />B. Critically evaluating two competing theories and justifying a choice</label>
+        <label class="option"><input type="radio" name="q34" />C. Listing the chapters of a book</label>
+        <label class="option"><input type="radio" name="q34" />D. Reciting a definition verbatim</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: B</strong><br />
+        Evaluating and justifying involve analysis, evaluation, and synthesis — higher levels of Bloom's taxonomy. Recall and listing represent lower-order cognition.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. The use of "SWAYAM" and "MOOCs" in higher education primarily promotes:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Restricted access to learning</label>
+        <label class="option"><input type="radio" name="q35" />B. Wide, flexible, and often free access to quality courses online</label>
+        <label class="option"><input type="radio" name="q35" />C. The end of all classroom teaching</label>
+        <label class="option"><input type="radio" name="q35" />D. Reduced use of technology</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: B</strong><br />
+        SWAYAM and MOOCs (Massive Open Online Courses) democratize access to quality content for large numbers of learners. They support lifelong learning and credit transfer in India.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. "Team teaching" is best described as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. One teacher handling all subjects alone</label>
+        <label class="option"><input type="radio" name="q36" />B. Two or more teachers jointly planning and delivering instruction to a group</label>
+        <label class="option"><input type="radio" name="q36" />C. Students teaching with no teacher present</label>
+        <label class="option"><input type="radio" name="q36" />D. Teaching via correspondence only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: B</strong><br />
+        Team teaching pools the expertise of multiple teachers who collaboratively plan, teach, and evaluate. It enriches instruction and supports interdisciplinary learning.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. A teacher's "withitness" (Kounin) refers to the ability to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. Be unaware of classroom events</label>
+        <label class="option"><input type="radio" name="q37" />B. Be aware of what is happening throughout the classroom at all times</label>
+        <label class="option"><input type="radio" name="q37" />C. Teach only one student</label>
+        <label class="option"><input type="radio" name="q37" />D. Ignore misbehaviour</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: B</strong><br />
+        "Withitness" is a teacher's continuous awareness of all classroom activity, enabling timely intervention. It is a key classroom-management skill.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. Which assessment is "criterion-referenced"?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. Ranking students against one another</label>
+        <label class="option"><input type="radio" name="q38" />B. Judging performance against a fixed standard or learning outcome</label>
+        <label class="option"><input type="radio" name="q38" />C. Grading on a forced curve</label>
+        <label class="option"><input type="radio" name="q38" />D. Comparing to the class average only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: B</strong><br />
+        Criterion-referenced assessment measures whether learners meet predefined standards, independent of peers. Norm-referenced assessment, by contrast, ranks learners relative to a group.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. The principle of "readiness" in learning implies that teaching is effective when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. The learner is physically and mentally prepared to learn</label>
+        <label class="option"><input type="radio" name="q39" />B. The teacher rushes the content</label>
+        <label class="option"><input type="radio" name="q39" />C. The learner is forced regardless of preparedness</label>
+        <label class="option"><input type="radio" name="q39" />D. No prerequisites are considered</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: A</strong><br />
+        Thorndike's law of readiness states learning is most effective when the learner is prepared and motivated. Teaching should match learners' developmental and prior-knowledge readiness.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. "Programmed instruction" is characterized by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Random delivery of content with no feedback</label>
+        <label class="option"><input type="radio" name="q40" />B. Small sequential steps, active responding, and immediate feedback at the learner's pace</label>
+        <label class="option"><input type="radio" name="q40" />C. Whole-class lecturing only</label>
+        <label class="option"><input type="radio" name="q40" />D. No structure at all</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: B</strong><br />
+        Programmed instruction (Skinner) breaks content into small frames with active responses and instant reinforcement, allowing self-paced learning. It underlies many adaptive e-learning systems.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. Match the educational thinker with the concept:<br />List I: (P) Piaget, (Q) Vygotsky, (R) Bloom, (S) Gardner<br />List II: (1) Multiple intelligences, (2) Cognitive developmental stages, (3) Taxonomy of objectives, (4) Zone of proximal development</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. P-2, Q-4, R-3, S-1</label>
+        <label class="option"><input type="radio" name="q41" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q41" />C. P-2, Q-3, R-4, S-1</label>
+        <label class="option"><input type="radio" name="q41" />D. P-4, Q-2, R-3, S-1</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: A</strong><br />
+        Piaget = developmental stages, Vygotsky = ZPD, Bloom = taxonomy, Gardner = multiple intelligences. Option C wrongly swaps Bloom and Vygotsky.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. Outcome-Based Education (OBE) focuses primarily on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. Time spent in the classroom</label>
+        <label class="option"><input type="radio" name="q42" />B. Clearly defined learning outcomes that all students should achieve</label>
+        <label class="option"><input type="radio" name="q42" />C. The number of lectures delivered</label>
+        <label class="option"><input type="radio" name="q42" />D. Teacher seniority</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: B</strong><br />
+        OBE designs curriculum and assessment around measurable outcomes, ensuring alignment between objectives, teaching, and evaluation. Accreditation bodies increasingly require it.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. The "Socratic method" of teaching relies on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Lecturing without questions</label>
+        <label class="option"><input type="radio" name="q43" />B. Systematic questioning to stimulate critical thinking and draw out ideas</label>
+        <label class="option"><input type="radio" name="q43" />C. Dictating notes</label>
+        <label class="option"><input type="radio" name="q43" />D. Silent reading only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: B</strong><br />
+        The Socratic method uses probing questions and dialogue to expose assumptions and develop reasoning. It is dialectical and learner-active rather than expository.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. A "lesson plan" primarily helps a teacher to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. Teach without any preparation</label>
+        <label class="option"><input type="radio" name="q44" />B. Organize objectives, content, methods, and evaluation systematically</label>
+        <label class="option"><input type="radio" name="q44" />C. Avoid setting objectives</label>
+        <label class="option"><input type="radio" name="q44" />D. Increase classroom disorder</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: B</strong><br />
+        A lesson plan structures objectives, content, teaching methods, aids, and evaluation for a coherent session. Herbart's steps (preparation, presentation, association, generalization, application) influenced its design.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. Gamification in teaching mainly aims to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Replace all assessment with luck</label>
+        <label class="option"><input type="radio" name="q45" />B. Use game elements (points, badges, challenges) to boost engagement and motivation</label>
+        <label class="option"><input type="radio" name="q45" />C. Eliminate learning objectives</label>
+        <label class="option"><input type="radio" name="q45" />D. Discourage participation</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: B</strong><br />
+        Gamification applies game mechanics to learning to increase motivation, participation, and persistence. Used well, it reinforces objectives rather than replacing them.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. Assertion (A): Feedback is essential for effective learning.<br />Reason (R): Timely and specific feedback helps learners correct errors and improve performance.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q46" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q46" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q46" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: A</strong><br />
+        Feedback closes the gap between current and desired performance, and timely specific feedback enables correction — exactly the reason given. This makes R the valid explanation of A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. The most appropriate teaching strategy for developing problem-solving skills is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. Pure memorization drills</label>
+        <label class="option"><input type="radio" name="q47" />B. Inquiry-based and problem-based learning</label>
+        <label class="option"><input type="radio" name="q47" />C. Copying notes silently</label>
+        <label class="option"><input type="radio" name="q47" />D. Listening to lectures without practice</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: B</strong><br />
+        Inquiry and problem-based learning engage students in investigating authentic problems, building reasoning and transfer. Rote drills rarely develop genuine problem-solving ability.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. "Differentiated instruction" responds to learner diversity by varying:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. Nothing; all students get identical tasks</label>
+        <label class="option"><input type="radio" name="q48" />B. Content, process, product, and learning environment based on student needs</label>
+        <label class="option"><input type="radio" name="q48" />C. Only the classroom seating</label>
+        <label class="option"><input type="radio" name="q48" />D. The teacher's dress code</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: B</strong><br />
+        Differentiated instruction (Tomlinson) adapts content, process, product, and environment to readiness, interest, and learning profile. It maximizes each learner's growth.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. The chief advantage of "audio-visual aids" over purely verbal teaching is that they:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. Engage multiple senses, improving attention and retention</label>
+        <label class="option"><input type="radio" name="q49" />B. Always increase the syllabus length</label>
+        <label class="option"><input type="radio" name="q49" />C. Remove the need for objectives</label>
+        <label class="option"><input type="radio" name="q49" />D. Reduce learner interest</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: A</strong><br />
+        Multi-sensory engagement (seeing and hearing) strengthens comprehension and memory, consistent with the cone of experience (Dale). Aids should still align with clear objectives.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. With the rise of AI tools in education (2024–2026), a teacher's evolving role increasingly emphasizes:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Being replaced entirely by AI</label>
+        <label class="option"><input type="radio" name="q50" />B. Facilitation, mentoring, critical-thinking guidance, and ethical use of technology</label>
+        <label class="option"><input type="radio" name="q50" />C. Banning all digital tools</label>
+        <label class="option"><input type="radio" name="q50" />D. Avoiding personalization of learning</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: B</strong><br />
+        As AI handles content delivery and personalization, teachers focus more on mentoring, fostering critical thinking, and guiding ethical, responsible technology use. The human, facilitative role becomes more central, not obsolete.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Paper 1 (General Aptitude) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Paper 1 Practice - Higher Education System</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #db2777; --primary-dark: #be185d; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #fce4f1 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #9d174d; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Paper 1 (General Aptitude) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Higher Education System | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">History &amp; structure of Indian higher education (ancient — Nalanda, Takshashila; modern); governance &amp; regulatory bodies (UGC, AICTE, NCTE, NAAC, NBA, NMC, BCI, ICAR); types of institutions (central/state/deemed/private universities, IITs/IIMs/NITs); value/oriental/conventional &amp; professional/technical education; distance &amp; online learning; and NEP 2020 reforms — HECI, multidisciplinary education, multiple entry/exit, and Academic Bank of Credits.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. The "University Grants Commission (UGC)" was established as a statutory body in the year:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. 1948</label>
+        <label class="option"><input type="radio" name="q1" />B. 1956</label>
+        <label class="option"><input type="radio" name="q1" />C. 1966</label>
+        <label class="option"><input type="radio" name="q1" />D. 1976</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: B</strong><br />
+        The UGC was established by the UGC Act, 1956 to coordinate and maintain standards of university education. It also disburses grants.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. The ancient university of "Nalanda" was located in present-day:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. Bihar</label>
+        <label class="option"><input type="radio" name="q2" />B. Punjab</label>
+        <label class="option"><input type="radio" name="q2" />C. Tamil Nadu</label>
+        <label class="option"><input type="radio" name="q2" />D. Gujarat</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: A</strong><br />
+        Nalanda, a renowned ancient centre of learning, was in present-day Bihar. Takshashila (Taxila), another ancient seat, lay in the north-west (now Pakistan).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. "AICTE" is the regulatory body for which type of education?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. Medical education</label>
+        <label class="option"><input type="radio" name="q3" />B. Technical education</label>
+        <label class="option"><input type="radio" name="q3" />C. Legal education</label>
+        <label class="option"><input type="radio" name="q3" />D. Agricultural education</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: B</strong><br />
+        AICTE (All India Council for Technical Education) regulates technical and management education. Medical education is overseen by the NMC and legal by the BCI.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. "NAAC" is concerned with:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. Accreditation and assessment of higher education institutions</label>
+        <label class="option"><input type="radio" name="q4" />B. Conducting entrance exams</label>
+        <label class="option"><input type="radio" name="q4" />C. Disbursing scholarships only</label>
+        <label class="option"><input type="radio" name="q4" />D. Printing textbooks</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: A</strong><br />
+        NAAC (National Assessment and Accreditation Council) assesses and accredits colleges and universities, awarding grades (e.g., A++). It is an autonomous body of the UGC.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. The National Education Policy (NEP) that proposes major higher-education reforms was adopted in:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. 1986</label>
+        <label class="option"><input type="radio" name="q5" />B. 2005</label>
+        <label class="option"><input type="radio" name="q5" />C. 2016</label>
+        <label class="option"><input type="radio" name="q5" />D. 2020</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: D</strong><br />
+        NEP 2020 is the current policy, replacing the 1986 policy. It introduced multidisciplinary education, multiple entry/exit, and other reforms.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. Under NEP 2020, the proposed single overarching regulator for higher education (excluding medical and legal) is the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. HECI (Higher Education Commission of India)</label>
+        <label class="option"><input type="radio" name="q6" />B. CBSE</label>
+        <label class="option"><input type="radio" name="q6" />C. NCERT</label>
+        <label class="option"><input type="radio" name="q6" />D. NITI Aayog</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: A</strong><br />
+        NEP 2020 proposes the HECI as a single umbrella regulator (with separate verticals) for higher education, except medical and legal education. It aims to reduce fragmentation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. The "Academic Bank of Credits (ABC)" introduced under NEP 2020 allows students to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. Store and transfer academic credits digitally across institutions</label>
+        <label class="option"><input type="radio" name="q7" />B. Open a savings bank account</label>
+        <label class="option"><input type="radio" name="q7" />C. Take education loans only</label>
+        <label class="option"><input type="radio" name="q7" />D. Buy textbooks</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: A</strong><br />
+        The ABC digitally stores credits earned, enabling credit transfer and multiple entry/exit across institutions. It supports flexible, learner-centric degrees.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. A "deemed-to-be university" is an institution that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Is granted university status by the government on UGC recommendation</label>
+        <label class="option"><input type="radio" name="q8" />B. Is established by a special Act of Parliament only</label>
+        <label class="option"><input type="radio" name="q8" />C. Has no degree-granting power</label>
+        <label class="option"><input type="radio" name="q8" />D. Is run only by foreign governments</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: A</strong><br />
+        A "deemed university" is conferred such status under Section 3 of the UGC Act on UGC's recommendation, gaining autonomy similar to a university. Central universities, by contrast, are created by Acts of Parliament.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. "IGNOU" is best known for providing:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. Open and distance learning</label>
+        <label class="option"><input type="radio" name="q9" />B. Only medical degrees</label>
+        <label class="option"><input type="radio" name="q9" />C. Only engineering degrees</label>
+        <label class="option"><input type="radio" name="q9" />D. Primary schooling</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: A</strong><br />
+        IGNOU (Indira Gandhi National Open University) is a leading open and distance learning institution. It expands access to higher education across India.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. Match the regulatory body with its domain:<br />List I: (P) BCI, (Q) NMC, (R) ICAR, (S) NCTE<br />List II: (1) Agricultural education, (2) Legal education, (3) Teacher education, (4) Medical education</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. P-2, Q-4, R-1, S-3</label>
+        <label class="option"><input type="radio" name="q10" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q10" />C. P-3, Q-4, R-1, S-2</label>
+        <label class="option"><input type="radio" name="q10" />D. P-4, Q-2, R-3, S-1</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: A</strong><br />
+        BCI = legal, NMC = medical, ICAR = agricultural, NCTE = teacher education. Option C wrongly assigns BCI to teacher education.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. A "Central University" in India is established by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. An Act of Parliament</label>
+        <label class="option"><input type="radio" name="q11" />B. A State Legislature</label>
+        <label class="option"><input type="radio" name="q11" />C. A private trust only</label>
+        <label class="option"><input type="radio" name="q11" />D. A municipal corporation</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: A</strong><br />
+        Central universities are created by Acts of Parliament and funded by the central government. State universities are set up by State legislatures.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. "NBA" (National Board of Accreditation) accredits:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. Technical/professional programmes (e.g., engineering)</label>
+        <label class="option"><input type="radio" name="q12" />B. Schools only</label>
+        <label class="option"><input type="radio" name="q12" />C. Hospitals</label>
+        <label class="option"><input type="radio" name="q12" />D. Banks</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: A</strong><br />
+        NBA accredits technical/professional programmes such as engineering and management at the programme level. NAAC, in contrast, accredits whole institutions.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. The "visitor" of a Central University in India is usually the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. President of India</label>
+        <label class="option"><input type="radio" name="q13" />B. Prime Minister</label>
+        <label class="option"><input type="radio" name="q13" />C. Chief Justice</label>
+        <label class="option"><input type="radio" name="q13" />D. UGC Chairman</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: A</strong><br />
+        The President of India is the Visitor of central universities. The Visitor has certain powers, including appointment of some officials.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. "NIRF" is associated with:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. Ranking of higher education institutions in India</label>
+        <label class="option"><input type="radio" name="q14" />B. Funding research only</label>
+        <label class="option"><input type="radio" name="q14" />C. Conducting NET exam</label>
+        <label class="option"><input type="radio" name="q14" />D. Building hostels</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: A</strong><br />
+        NIRF (National Institutional Ranking Framework) ranks institutions on parameters like teaching, research, and outreach. It was launched by the Ministry of Education in 2015.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. The "10+2+3" pattern in Indian education refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. 10 years schooling + 2 years higher secondary + 3 years undergraduate</label>
+        <label class="option"><input type="radio" name="q15" />B. Number of subjects studied</label>
+        <label class="option"><input type="radio" name="q15" />C. Hours of study per day</label>
+        <label class="option"><input type="radio" name="q15" />D. Three separate degrees</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: A</strong><br />
+        The traditional structure is 10 years of schooling, 2 of higher secondary, and 3 of undergraduate study. NEP 2020 introduces a new 5+3+3+4 school structure.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. Under NEP 2020, the new school curricular structure is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. 10+2</label>
+        <label class="option"><input type="radio" name="q16" />B. 5+3+3+4</label>
+        <label class="option"><input type="radio" name="q16" />C. 8+4</label>
+        <label class="option"><input type="radio" name="q16" />D. 6+6</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: B</strong><br />
+        NEP 2020 replaces 10+2 with a 5+3+3+4 design (foundational, preparatory, middle, secondary). It aligns schooling with developmental stages.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. "Value education" primarily aims to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. Develop ethics, morals, and character in learners</label>
+        <label class="option"><input type="radio" name="q17" />B. Increase market value of degrees</label>
+        <label class="option"><input type="radio" name="q17" />C. Teach only mathematics</label>
+        <label class="option"><input type="radio" name="q17" />D. Promote rote memorization</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: A</strong><br />
+        Value education fosters ethical, moral, and social values and character development. It complements academic learning rather than replacing it.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. The "Choice Based Credit System (CBCS)" emphasizes:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. Flexibility for students to choose courses and earn credits</label>
+        <label class="option"><input type="radio" name="q18" />B. A single fixed syllabus for all</label>
+        <label class="option"><input type="radio" name="q18" />C. No examinations at all</label>
+        <label class="option"><input type="radio" name="q18" />D. Only oral assessments</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: A</strong><br />
+        CBCS gives students flexibility to choose core, elective, and skill courses and accumulate credits. It promotes interdisciplinary and learner-centric education.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. "Takshashila" (Taxila) is regarded as one of the world's earliest centres of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. Higher learning</label>
+        <label class="option"><input type="radio" name="q19" />B. Trade only</label>
+        <label class="option"><input type="radio" name="q19" />C. Military training only</label>
+        <label class="option"><input type="radio" name="q19" />D. Agriculture only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: A</strong><br />
+        Takshashila was a celebrated ancient centre of higher learning attracting scholars from afar. It taught diverse subjects including medicine and the arts.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. Under NEP 2020, "multiple entry and exit" in undergraduate programmes means a student can:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. Exit with a certificate/diploma/degree at different stages and re-enter later</label>
+        <label class="option"><input type="radio" name="q20" />B. Only complete the full degree without breaks</label>
+        <label class="option"><input type="radio" name="q20" />C. Change universities every month</label>
+        <label class="option"><input type="radio" name="q20" />D. Skip all examinations</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: A</strong><br />
+        Students may exit after 1 year (certificate), 2 years (diploma), 3 years (degree), or 4 years (degree with research), and re-enter using stored credits. This adds flexibility to higher education.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. The "Kothari Commission" (1964–66) is famous for its recommendations on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. Education and a common school system</label>
+        <label class="option"><input type="radio" name="q21" />B. Industrial policy</label>
+        <label class="option"><input type="radio" name="q21" />C. Banking reform</label>
+        <label class="option"><input type="radio" name="q21" />D. Defence strategy</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: A</strong><br />
+        The Kothari Commission shaped India's education policy and famously stated "the destiny of India is being shaped in her classrooms." It recommended spending 6% of GDP on education.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. "SWAYAM PRABHA" refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. A group of DTH TV channels for educational content</label>
+        <label class="option"><input type="radio" name="q22" />B. A scholarship scheme</label>
+        <label class="option"><input type="radio" name="q22" />C. A library building</label>
+        <label class="option"><input type="radio" name="q22" />D. A hostel programme</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: A</strong><br />
+        SWAYAM PRABHA is a set of DTH channels telecasting high-quality educational programmes 24×7. It complements the SWAYAM MOOC platform.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. An "autonomous college" enjoys freedom mainly in:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. Designing curriculum and conducting its own examinations</label>
+        <label class="option"><input type="radio" name="q23" />B. Printing currency</label>
+        <label class="option"><input type="radio" name="q23" />C. Making national laws</label>
+        <label class="option"><input type="radio" name="q23" />D. Collecting income tax</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: A</strong><br />
+        Autonomous colleges can frame their own syllabi and conduct examinations while degrees are awarded by the affiliating university. This fosters academic innovation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. The Gross Enrolment Ratio (GER) in higher education that NEP 2020 targets to reach by 2035 is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. 30%</label>
+        <label class="option"><input type="radio" name="q24" />B. 40%</label>
+        <label class="option"><input type="radio" name="q24" />C. 50%</label>
+        <label class="option"><input type="radio" name="q24" />D. 70%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: C</strong><br />
+        NEP 2020 aims to raise the GER in higher education to 50% by 2035. This involves major expansion of access and capacity.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. Assertion (A): NEP 2020 promotes multidisciplinary education.<br />Reason (R): It encourages flexibility in subject choices and integration of arts, sciences, and vocational streams.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q25" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: A</strong><br />
+        NEP 2020 promotes multidisciplinarity precisely through flexible subject choices and integration across streams — the reason explains the assertion. Hence R explains A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. "Distance education" in India is regulated under the UGC by the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. Distance Education Bureau (DEB)</label>
+        <label class="option"><input type="radio" name="q26" />B. CBSE</label>
+        <label class="option"><input type="radio" name="q26" />C. NCERT</label>
+        <label class="option"><input type="radio" name="q26" />D. RBI</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: A</strong><br />
+        The Distance Education Bureau (DEB) of the UGC regulates open and distance learning and online programmes. It ensures quality and recognition.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. The "Institutes of National Importance" status is granted to institutions such as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. IITs and AIIMS</label>
+        <label class="option"><input type="radio" name="q27" />B. Private coaching centres</label>
+        <label class="option"><input type="radio" name="q27" />C. All affiliated colleges</label>
+        <label class="option"><input type="radio" name="q27" />D. Primary schools</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: A</strong><br />
+        Institutes of National Importance (e.g., IITs, AIIMS, NITs) are designated by an Act of Parliament and enjoy special status and autonomy. They set high academic standards.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. "Professional education" includes courses such as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Medicine, engineering, law, and management</label>
+        <label class="option"><input type="radio" name="q28" />B. Only general history</label>
+        <label class="option"><input type="radio" name="q28" />C. Only physical education</label>
+        <label class="option"><input type="radio" name="q28" />D. Only fine arts</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: A</strong><br />
+        Professional education prepares students for specific professions like medicine, engineering, law, and management. It is typically regulated by dedicated councils.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. The body that conducts the UGC-NET examination (currently) is the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. National Testing Agency (NTA)</label>
+        <label class="option"><input type="radio" name="q29" />B. CBSE</label>
+        <label class="option"><input type="radio" name="q29" />C. AICTE</label>
+        <label class="option"><input type="radio" name="q29" />D. NAAC</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: A</strong><br />
+        The NTA conducts UGC-NET (since 2018) to determine eligibility for Assistant Professor and JRF. Earlier it was conducted by CBSE and UGC.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. "Oriental education" in the Indian context traditionally refers to study of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. Classical/traditional languages and knowledge (e.g., Sanskrit, Arabic, Persian)</label>
+        <label class="option"><input type="radio" name="q30" />B. Western science only</label>
+        <label class="option"><input type="radio" name="q30" />C. Modern computer science</label>
+        <label class="option"><input type="radio" name="q30" />D. Space technology</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: A</strong><br />
+        Oriental education focuses on classical/traditional languages and knowledge systems such as Sanskrit, Arabic, and Persian. It contrasts with conventional Western-style education.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. "GER" (Gross Enrolment Ratio) in higher education measures:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. The percentage of the eligible age group enrolled in higher education</label>
+        <label class="option"><input type="radio" name="q31" />B. The number of universities</label>
+        <label class="option"><input type="radio" name="q31" />C. The pass percentage in exams</label>
+        <label class="option"><input type="radio" name="q31" />D. The teacher salary</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: A</strong><br />
+        GER is the ratio of those enrolled in higher education to the eligible age-group population (18–23), expressed as a percentage. It indicates access to education.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. The "RUSA" scheme aims to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. Provide funding to state higher education institutions</label>
+        <label class="option"><input type="radio" name="q32" />B. Build highways</label>
+        <label class="option"><input type="radio" name="q32" />C. Regulate banks</label>
+        <label class="option"><input type="radio" name="q32" />D. Promote tourism</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: A</strong><br />
+        RUSA (Rashtriya Uchchatar Shiksha Abhiyan) is a centrally sponsored scheme funding state universities and colleges to improve quality and access. It supports infrastructure and reforms.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. "Inclusive education" in higher education stresses:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Equal access and participation for all, including disadvantaged and differently-abled groups</label>
+        <label class="option"><input type="radio" name="q33" />B. Education for the elite only</label>
+        <label class="option"><input type="radio" name="q33" />C. Separate institutions for each group</label>
+        <label class="option"><input type="radio" name="q33" />D. Removing all examinations</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: A</strong><br />
+        Inclusive education ensures equitable access and participation for all learners, including marginalized and differently-abled students. NEP 2020 emphasizes equity and inclusion.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. "MOOCs" delivered through SWAYAM can be used for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. Credit transfer in universities (up to a permitted limit)</label>
+        <label class="option"><input type="radio" name="q34" />B. Only entertainment</label>
+        <label class="option"><input type="radio" name="q34" />C. No academic value</label>
+        <label class="option"><input type="radio" name="q34" />D. Replacing all degrees instantly</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: A</strong><br />
+        UGC regulations allow students to earn credits via SWAYAM MOOCs (subject to limits) that can be transferred to their degree. This widens flexible learning.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. A "Private University" in India is established by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. A State/Central Act, sponsored by a private promoter</label>
+        <label class="option"><input type="radio" name="q35" />B. An individual without any law</label>
+        <label class="option"><input type="radio" name="q35" />C. A school board</label>
+        <label class="option"><input type="radio" name="q35" />D. A foreign embassy</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: A</strong><br />
+        Private universities are established through a State (or Central) Act with a private sponsoring body, and recognized by the UGC. They can award degrees but generally cannot have affiliating colleges.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. "Skill-based / vocational education" mainly focuses on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. Practical, employment-oriented skills</label>
+        <label class="option"><input type="radio" name="q36" />B. Only theoretical philosophy</label>
+        <label class="option"><input type="radio" name="q36" />C. Abstract mathematics only</label>
+        <label class="option"><input type="radio" name="q36" />D. Pure literature only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: A</strong><br />
+        Vocational education develops practical, job-ready skills and competencies. NEP 2020 seeks to integrate vocational training from school onwards.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. The "Right to Education (RTE) Act, 2009" makes education a fundamental right for children aged:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. 6 to 14 years</label>
+        <label class="option"><input type="radio" name="q37" />B. 3 to 5 years</label>
+        <label class="option"><input type="radio" name="q37" />C. 15 to 18 years</label>
+        <label class="option"><input type="radio" name="q37" />D. 18 to 21 years</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: A</strong><br />
+        The RTE Act guarantees free and compulsory education for children aged 6–14 (Article 21A). It relates to elementary education rather than higher education.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. "Internationalization of higher education" under NEP 2020 includes:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. Allowing top foreign universities to operate in India and student/faculty exchange</label>
+        <label class="option"><input type="radio" name="q38" />B. Banning all foreign collaboration</label>
+        <label class="option"><input type="radio" name="q38" />C. Closing Indian universities</label>
+        <label class="option"><input type="radio" name="q38" />D. Removing English entirely</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: A</strong><br />
+        NEP 2020 supports internationalization through foreign campuses in India, collaborations, and exchanges. UGC has framed regulations enabling foreign university campuses.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. "Academic freedom" in a university refers to the freedom to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. Teach, research, and express ideas without undue interference</label>
+        <label class="option"><input type="radio" name="q39" />B. Ignore all rules and ethics</label>
+        <label class="option"><input type="radio" name="q39" />C. Avoid teaching entirely</label>
+        <label class="option"><input type="radio" name="q39" />D. Charge unlimited fees</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: A</strong><br />
+        Academic freedom protects scholars' right to teach, research, and publish without unwarranted interference, within ethical bounds. It underpins quality higher education.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. The "Choice of medium of instruction" under NEP 2020 encourages, where possible:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Use of mother tongue/regional language, especially in early stages</label>
+        <label class="option"><input type="radio" name="q40" />B. Only foreign languages</label>
+        <label class="option"><input type="radio" name="q40" />C. No language at all</label>
+        <label class="option"><input type="radio" name="q40" />D. Only Latin</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: A</strong><br />
+        NEP 2020 promotes mother tongue/regional language as the medium of instruction at least until Grade 5, where feasible. This aids comprehension and inclusion.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. "ICAR" coordinates and promotes:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. Agricultural research and education</label>
+        <label class="option"><input type="radio" name="q41" />B. Industrial design</label>
+        <label class="option"><input type="radio" name="q41" />C. Civil aviation</label>
+        <label class="option"><input type="radio" name="q41" />D. Maritime trade</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: A</strong><br />
+        ICAR (Indian Council of Agricultural Research) coordinates agricultural research and education across the country. It oversees agricultural universities.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. The "credit" in a credit-based system generally represents:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. A measure of the workload/learning hours of a course</label>
+        <label class="option"><input type="radio" name="q42" />B. The amount of fees paid</label>
+        <label class="option"><input type="radio" name="q42" />C. The number of teachers</label>
+        <label class="option"><input type="radio" name="q42" />D. The size of the campus</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: A</strong><br />
+        A credit quantifies the workload/learning hours assigned to a course (e.g., contact hours per week). Accumulated credits determine progress toward a degree.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. The "Malaviya Mission – Teacher Training Programme" relates to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Capacity building and training of higher-education teachers</label>
+        <label class="option"><input type="radio" name="q43" />B. Building roads</label>
+        <label class="option"><input type="radio" name="q43" />C. Distributing laptops only</label>
+        <label class="option"><input type="radio" name="q43" />D. Conducting sports events</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: A</strong><br />
+        The Malaviya Mission (a revamp of earlier teacher-training schemes/MMTTP) focuses on training and capacity building of faculty. It strengthens teaching quality in higher education.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. A "Multidisciplinary Education and Research University (MERU)" under NEP 2020 aims to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. Provide high-quality multidisciplinary education at par with IITs/IIMs</label>
+        <label class="option"><input type="radio" name="q44" />B. Teach a single subject only</label>
+        <label class="option"><input type="radio" name="q44" />C. Function only online</label>
+        <label class="option"><input type="radio" name="q44" />D. Replace all schools</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: A</strong><br />
+        MERUs are envisaged as model multidisciplinary institutions of the highest standard, comparable to IITs/IIMs. They embody NEP's multidisciplinary vision.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. "Affiliation" of a college means the college:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Is linked to a university whose degrees its students receive</label>
+        <label class="option"><input type="radio" name="q45" />B. Awards its own degrees independently always</label>
+        <label class="option"><input type="radio" name="q45" />C. Has no academic regulation</label>
+        <label class="option"><input type="radio" name="q45" />D. Is a government department</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: A</strong><br />
+        An affiliated college follows the curriculum and exams of its parent university, which awards the degrees. NEP 2020 plans to phase out affiliation in favour of autonomy.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. The "4-year undergraduate programme (FYUP)" with research, under NEP 2020, can lead to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. A degree with honours/research and a faster route to a PhD</label>
+        <label class="option"><input type="radio" name="q46" />B. No degree at all</label>
+        <label class="option"><input type="radio" name="q46" />C. Only a school certificate</label>
+        <label class="option"><input type="radio" name="q46" />D. A diploma in sports</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: A</strong><br />
+        The 4-year UG programme offers a degree with research/honours and can enable direct entry to a PhD (with required credits). It adds depth and flexibility.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. "Quality assurance" in higher education is primarily ensured through:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. Accreditation, assessment, and regular review (e.g., NAAC, NBA)</label>
+        <label class="option"><input type="radio" name="q47" />B. Ignoring standards</label>
+        <label class="option"><input type="radio" name="q47" />C. Reducing all courses</label>
+        <label class="option"><input type="radio" name="q47" />D. Eliminating examinations</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: A</strong><br />
+        Quality assurance relies on accreditation, assessment, and continuous review by bodies like NAAC and NBA. It maintains and improves educational standards.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. Assertion (A): The Academic Bank of Credits supports lifelong learning.<br />Reason (R): It lets learners accumulate and redeem credits over an extended period across institutions.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q48" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q48" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q48" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: A</strong><br />
+        The ABC supports lifelong learning precisely by letting learners bank and redeem credits over time across institutions — the reason explains the assertion. Hence R explains A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. "PARAKH" set up under NEP 2020 is a national body for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. Assessment standards and benchmarking</label>
+        <label class="option"><input type="radio" name="q49" />B. Building hostels</label>
+        <label class="option"><input type="radio" name="q49" />C. Sports administration</label>
+        <label class="option"><input type="radio" name="q49" />D. Currency printing</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: A</strong><br />
+        PARAKH (Performance Assessment, Review, and Analysis of Knowledge for Holistic Development) sets norms and standards for student assessment. It promotes uniform, holistic evaluation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. The major aim of NEP 2020 regarding the structure of higher education institutions is to move toward:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Large multidisciplinary institutions and phasing out standalone/affiliating structures</label>
+        <label class="option"><input type="radio" name="q50" />B. More single-stream colleges</label>
+        <label class="option"><input type="radio" name="q50" />C. Closing all universities</label>
+        <label class="option"><input type="radio" name="q50" />D. Reducing student enrolment</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: A</strong><br />
+        NEP 2020 envisions large multidisciplinary universities and autonomous degree-granting colleges, phasing out the affiliating system by 2035. This aims to end fragmentation and improve quality.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Paper 1 (General Aptitude) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

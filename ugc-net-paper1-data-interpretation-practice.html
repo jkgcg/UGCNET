@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Paper 1 Practice - Data Interpretation</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #0d9488; --primary-dark: #0f766e; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #e3f6f3 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #115e59; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .dataset { background: #effbf9; border: 1px solid #99f6e4; border-left: 4px solid var(--primary);
+      border-radius: 10px; padding: 14px 16px; margin: 18px 0 12px; }
+    .dataset h2 { margin: 0 0 8px; font-size: 1.02rem; color: var(--primary-dark); }
+    .dataset p { margin: 0 0 8px; font-size: 0.93rem; color: #334155; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.92rem; background: #fff; }
+    th, td { border: 1px solid #cbd5e1; padding: 6px 10px; text-align: center; }
+    th { background: #ccfbf1; color: #115e59; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Paper 1 (General Aptitude) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Data Interpretation | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">How to approach (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Read the table/chart carefully and note units; compute totals, averages, ratios, and percentage change; identify maxima/minima and trends; and answer only from the data given. Sources of data, quantitative &amp; qualitative data, graphical/tabular representation, and data interpretation are all tested. Eight small datasets followed by some concept questions are given below.</p>
+    </section>
+
+    <!-- DATASET 1 -->
+    <div class="dataset">
+      <h2>Dataset 1 — Students enrolled (in hundreds) in a college</h2>
+      <table>
+        <tr><th>Year</th><th>2020</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th></tr>
+        <tr><td>Enrolment</td><td>10</td><td>12</td><td>15</td><td>18</td><td>20</td></tr>
+      </table>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">1. The total enrolment over the five years (in hundreds) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. 65</label>
+        <label class="option"><input type="radio" name="q1" />B. 70</label>
+        <label class="option"><input type="radio" name="q1" />C. 75</label>
+        <label class="option"><input type="radio" name="q1" />D. 80</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: C</strong><br />
+        10 + 12 + 15 + 18 + 20 = 75 (hundreds). That is 7,500 students in all.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. The average annual enrolment (in hundreds) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. 13</label>
+        <label class="option"><input type="radio" name="q2" />B. 14</label>
+        <label class="option"><input type="radio" name="q2" />C. 15</label>
+        <label class="option"><input type="radio" name="q2" />D. 16</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: C</strong><br />
+        Average = 75 ÷ 5 = 15 (hundreds), i.e., 1,500 per year.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. The percentage increase in enrolment from 2020 to 2024 is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. 50%</label>
+        <label class="option"><input type="radio" name="q3" />B. 80%</label>
+        <label class="option"><input type="radio" name="q3" />C. 100%</label>
+        <label class="option"><input type="radio" name="q3" />D. 120%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: C</strong><br />
+        Increase = 20 − 10 = 10 on a base of 10, so (10 ÷ 10) × 100 = 100%.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. Between which two consecutive years was the absolute increase the highest?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. 2020–2021</label>
+        <label class="option"><input type="radio" name="q4" />B. 2021–2022</label>
+        <label class="option"><input type="radio" name="q4" />C. 2022–2023</label>
+        <label class="option"><input type="radio" name="q4" />D. Both 2021–2022 and 2022–2023</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: D</strong><br />
+        Increases are 2, 3, 3, 2. The highest absolute increase (3) occurs in both 2021–2022 and 2022–2023.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. The enrolment in 2023 is what fraction of the total enrolment?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. 18/75</label>
+        <label class="option"><input type="radio" name="q5" />B. 18/70</label>
+        <label class="option"><input type="radio" name="q5" />C. 15/75</label>
+        <label class="option"><input type="radio" name="q5" />D. 20/75</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: A</strong><br />
+        2023 enrolment = 18 out of total 75, so the fraction is 18/75 (= 24%).</div>
+    </section>
+
+    <!-- DATASET 2 -->
+    <div class="dataset">
+      <h2>Dataset 2 — Units sold of three products (in '000)</h2>
+      <table>
+        <tr><th>Product</th><th>2022</th><th>2023</th><th>2024</th></tr>
+        <tr><td>A</td><td>20</td><td>25</td><td>30</td></tr>
+        <tr><td>B</td><td>15</td><td>20</td><td>25</td></tr>
+        <tr><td>C</td><td>25</td><td>30</td><td>35</td></tr>
+      </table>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">6. The total units sold in 2024 (in '000) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. 85</label>
+        <label class="option"><input type="radio" name="q6" />B. 90</label>
+        <label class="option"><input type="radio" name="q6" />C. 95</label>
+        <label class="option"><input type="radio" name="q6" />D. 100</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: B</strong><br />
+        2024: 30 + 25 + 35 = 90 (thousand units).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. Which product had the highest total sales over the three years?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. A</label>
+        <label class="option"><input type="radio" name="q7" />B. B</label>
+        <label class="option"><input type="radio" name="q7" />C. C</label>
+        <label class="option"><input type="radio" name="q7" />D. A and C equally</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: C</strong><br />
+        Totals: A = 75, B = 60, C = 90. Product C has the highest total.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. The percentage growth in sales of product B from 2022 to 2024 is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. 50%</label>
+        <label class="option"><input type="radio" name="q8" />B. 60%</label>
+        <label class="option"><input type="radio" name="q8" />C. 66.7%</label>
+        <label class="option"><input type="radio" name="q8" />D. 75%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: C</strong><br />
+        B grew from 15 to 25, an increase of 10 on base 15: (10 ÷ 15) × 100 ≈ 66.7%.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. The average annual sales of product A (in '000) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. 20</label>
+        <label class="option"><input type="radio" name="q9" />B. 25</label>
+        <label class="option"><input type="radio" name="q9" />C. 27.5</label>
+        <label class="option"><input type="radio" name="q9" />D. 30</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: B</strong><br />
+        A's sales: (20 + 25 + 30) ÷ 3 = 75 ÷ 3 = 25 (thousand).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. In 2023, product C's sales as a percentage of the total 2023 sales (20+25+30 = 75) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. 30%</label>
+        <label class="option"><input type="radio" name="q10" />B. 40%</label>
+        <label class="option"><input type="radio" name="q10" />C. 45%</label>
+        <label class="option"><input type="radio" name="q10" />D. 50%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: B</strong><br />
+        C in 2023 = 30 out of 75, so (30 ÷ 75) × 100 = 40%.</div>
+    </section>
+
+    <!-- DATASET 3 -->
+    <div class="dataset">
+      <h2>Dataset 3 — Monthly budget of a family (total ₹40,000) by percentage</h2>
+      <table>
+        <tr><th>Category</th><th>Food</th><th>Rent</th><th>Education</th><th>Savings</th><th>Others</th></tr>
+        <tr><td>Percentage</td><td>30%</td><td>25%</td><td>15%</td><td>20%</td><td>10%</td></tr>
+      </table>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">11. The amount spent on food is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. ₹10,000</label>
+        <label class="option"><input type="radio" name="q11" />B. ₹12,000</label>
+        <label class="option"><input type="radio" name="q11" />C. ₹14,000</label>
+        <label class="option"><input type="radio" name="q11" />D. ₹15,000</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: B</strong><br />
+        Food = 30% of ₹40,000 = ₹12,000.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. The amount saved each month is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. ₹6,000</label>
+        <label class="option"><input type="radio" name="q12" />B. ₹7,000</label>
+        <label class="option"><input type="radio" name="q12" />C. ₹8,000</label>
+        <label class="option"><input type="radio" name="q12" />D. ₹9,000</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: C</strong><br />
+        Savings = 20% of ₹40,000 = ₹8,000.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. If this data were shown on a pie chart, the angle for Rent would be:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. 72°</label>
+        <label class="option"><input type="radio" name="q13" />B. 80°</label>
+        <label class="option"><input type="radio" name="q13" />C. 90°</label>
+        <label class="option"><input type="radio" name="q13" />D. 100°</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: C</strong><br />
+        Rent = 25% of 360° = 0.25 × 360 = 90°.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. Expenditure on Education and Others together is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. ₹8,000</label>
+        <label class="option"><input type="radio" name="q14" />B. ₹9,000</label>
+        <label class="option"><input type="radio" name="q14" />C. ₹10,000</label>
+        <label class="option"><input type="radio" name="q14" />D. ₹12,000</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: C</strong><br />
+        Education (15%) + Others (10%) = 25% of ₹40,000 = ₹10,000.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. By how much does Food exceed Education in rupees?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. ₹4,000</label>
+        <label class="option"><input type="radio" name="q15" />B. ₹5,000</label>
+        <label class="option"><input type="radio" name="q15" />C. ₹6,000</label>
+        <label class="option"><input type="radio" name="q15" />D. ₹7,000</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: C</strong><br />
+        Food (30%) − Education (15%) = 15% of ₹40,000 = ₹6,000.</div>
+    </section>
+
+    <!-- DATASET 4 -->
+    <div class="dataset">
+      <h2>Dataset 4 — Marks obtained by 5 students (out of 100)</h2>
+      <table>
+        <tr><th>Student</th><th>P</th><th>Q</th><th>R</th><th>S</th><th>T</th></tr>
+        <tr><td>Marks</td><td>60</td><td>75</td><td>80</td><td>55</td><td>80</td></tr>
+      </table>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">16. The average marks of the five students is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. 68</label>
+        <label class="option"><input type="radio" name="q16" />B. 70</label>
+        <label class="option"><input type="radio" name="q16" />C. 72</label>
+        <label class="option"><input type="radio" name="q16" />D. 74</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: B</strong><br />
+        Sum = 60 + 75 + 80 + 55 + 80 = 350; average = 350 ÷ 5 = 70.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. The mode of the data set is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. 60</label>
+        <label class="option"><input type="radio" name="q17" />B. 75</label>
+        <label class="option"><input type="radio" name="q17" />C. 80</label>
+        <label class="option"><input type="radio" name="q17" />D. 55</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: C</strong><br />
+        80 appears twice (R and T) — more than any other value — so the mode is 80.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. The median of the marks is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. 60</label>
+        <label class="option"><input type="radio" name="q18" />B. 75</label>
+        <label class="option"><input type="radio" name="q18" />C. 80</label>
+        <label class="option"><input type="radio" name="q18" />D. 70</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: B</strong><br />
+        Ordered: 55, 60, 75, 80, 80. The middle (3rd) value is 75.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. The range of the marks is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. 20</label>
+        <label class="option"><input type="radio" name="q19" />B. 25</label>
+        <label class="option"><input type="radio" name="q19" />C. 30</label>
+        <label class="option"><input type="radio" name="q19" />D. 35</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: B</strong><br />
+        Range = highest − lowest = 80 − 55 = 25.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. How many students scored above the average?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. 1</label>
+        <label class="option"><input type="radio" name="q20" />B. 2</label>
+        <label class="option"><input type="radio" name="q20" />C. 3</label>
+        <label class="option"><input type="radio" name="q20" />D. 4</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: C</strong><br />
+        Average is 70; students above 70 are Q (75), R (80), and T (80) — three students.</div>
+    </section>
+
+    <!-- DATASET 5 -->
+    <div class="dataset">
+      <h2>Dataset 5 — Rainfall (in mm) in four cities</h2>
+      <table>
+        <tr><th>City</th><th>W</th><th>X</th><th>Y</th><th>Z</th></tr>
+        <tr><td>Rainfall</td><td>120</td><td>150</td><td>90</td><td>240</td></tr>
+      </table>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">21. The total rainfall across the four cities is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. 540 mm</label>
+        <label class="option"><input type="radio" name="q21" />B. 580 mm</label>
+        <label class="option"><input type="radio" name="q21" />C. 600 mm</label>
+        <label class="option"><input type="radio" name="q21" />D. 620 mm</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: C</strong><br />
+        120 + 150 + 90 + 240 = 600 mm.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. City Z's rainfall is what percentage of the total?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. 30%</label>
+        <label class="option"><input type="radio" name="q22" />B. 35%</label>
+        <label class="option"><input type="radio" name="q22" />C. 40%</label>
+        <label class="option"><input type="radio" name="q22" />D. 45%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: C</strong><br />
+        Z = 240 of 600, so (240 ÷ 600) × 100 = 40%.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. The ratio of rainfall in City W to City Y is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. 3 : 2</label>
+        <label class="option"><input type="radio" name="q23" />B. 4 : 3</label>
+        <label class="option"><input type="radio" name="q23" />C. 2 : 1</label>
+        <label class="option"><input type="radio" name="q23" />D. 5 : 3</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: B</strong><br />
+        W : Y = 120 : 90 = 4 : 3 (dividing both by 30).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. The average rainfall of the four cities is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. 140 mm</label>
+        <label class="option"><input type="radio" name="q24" />B. 150 mm</label>
+        <label class="option"><input type="radio" name="q24" />C. 160 mm</label>
+        <label class="option"><input type="radio" name="q24" />D. 170 mm</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: B</strong><br />
+        Average = 600 ÷ 4 = 150 mm.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. How many cities recorded rainfall above the average?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. 1</label>
+        <label class="option"><input type="radio" name="q25" />B. 2</label>
+        <label class="option"><input type="radio" name="q25" />C. 3</label>
+        <label class="option"><input type="radio" name="q25" />D. 4</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: A</strong><br />
+        Average is 150; only City Z (240) exceeds it (X is exactly at 150, not above). So just one city.</div>
+    </section>
+
+    <!-- DATASET 6 -->
+    <div class="dataset">
+      <h2>Dataset 6 — Population (in lakhs) of a town</h2>
+      <table>
+        <tr><th>Year</th><th>2000</th><th>2010</th><th>2020</th></tr>
+        <tr><td>Population</td><td>5</td><td>8</td><td>10</td></tr>
+      </table>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">26. The percentage growth in population from 2000 to 2010 is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. 30%</label>
+        <label class="option"><input type="radio" name="q26" />B. 50%</label>
+        <label class="option"><input type="radio" name="q26" />C. 60%</label>
+        <label class="option"><input type="radio" name="q26" />D. 80%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: C</strong><br />
+        Increase = 8 − 5 = 3 on base 5: (3 ÷ 5) × 100 = 60%.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. The overall increase in population from 2000 to 2020 is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. 80%</label>
+        <label class="option"><input type="radio" name="q27" />B. 100%</label>
+        <label class="option"><input type="radio" name="q27" />C. 120%</label>
+        <label class="option"><input type="radio" name="q27" />D. 150%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: B</strong><br />
+        Increase = 10 − 5 = 5 on base 5: (5 ÷ 5) × 100 = 100%.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. The decade with the larger absolute population increase was:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. 2000–2010</label>
+        <label class="option"><input type="radio" name="q28" />B. 2010–2020</label>
+        <label class="option"><input type="radio" name="q28" />C. Both equal</label>
+        <label class="option"><input type="radio" name="q28" />D. Cannot be determined</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: A</strong><br />
+        2000–2010 grew by 3 lakhs while 2010–2020 grew by 2 lakhs, so the first decade had the larger increase.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. If growth from 2020 continues at the same absolute amount as the last decade, the 2030 population would be:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. 11 lakhs</label>
+        <label class="option"><input type="radio" name="q29" />B. 12 lakhs</label>
+        <label class="option"><input type="radio" name="q29" />C. 13 lakhs</label>
+        <label class="option"><input type="radio" name="q29" />D. 15 lakhs</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: B</strong><br />
+        The last decade added 2 lakhs (8→10), so 2030 ≈ 10 + 2 = 12 lakhs (assuming the same absolute increase).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. The average population over the three recorded years is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. 7 lakhs</label>
+        <label class="option"><input type="radio" name="q30" />B. 7.67 lakhs</label>
+        <label class="option"><input type="radio" name="q30" />C. 8 lakhs</label>
+        <label class="option"><input type="radio" name="q30" />D. 8.5 lakhs</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: B</strong><br />
+        (5 + 8 + 10) ÷ 3 = 23 ÷ 3 ≈ 7.67 lakhs.</div>
+    </section>
+
+    <!-- DATASET 7 -->
+    <div class="dataset">
+      <h2>Dataset 7 — Number of books issued by a library (per day)</h2>
+      <table>
+        <tr><th>Day</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th></tr>
+        <tr><td>Books</td><td>40</td><td>55</td><td>35</td><td>50</td><td>70</td></tr>
+      </table>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">31. The total number of books issued during the week is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. 240</label>
+        <label class="option"><input type="radio" name="q31" />B. 250</label>
+        <label class="option"><input type="radio" name="q31" />C. 260</label>
+        <label class="option"><input type="radio" name="q31" />D. 270</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: B</strong><br />
+        40 + 55 + 35 + 50 + 70 = 250 books.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. The day with the lowest issue was:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. Monday</label>
+        <label class="option"><input type="radio" name="q32" />B. Wednesday</label>
+        <label class="option"><input type="radio" name="q32" />C. Thursday</label>
+        <label class="option"><input type="radio" name="q32" />D. Friday</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: B</strong><br />
+        Wednesday had 35 books, the lowest of the week.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. The average number of books issued per day is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. 48</label>
+        <label class="option"><input type="radio" name="q33" />B. 50</label>
+        <label class="option"><input type="radio" name="q33" />C. 52</label>
+        <label class="option"><input type="radio" name="q33" />D. 55</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: B</strong><br />
+        Average = 250 ÷ 5 = 50 books per day.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. Friday's issue exceeds Wednesday's by what percentage?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. 50%</label>
+        <label class="option"><input type="radio" name="q34" />B. 75%</label>
+        <label class="option"><input type="radio" name="q34" />C. 100%</label>
+        <label class="option"><input type="radio" name="q34" />D. 120%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: C</strong><br />
+        Friday (70) − Wednesday (35) = 35 on base 35: (35 ÷ 35) × 100 = 100%.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. On how many days were issues above the daily average of 50?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. 1</label>
+        <label class="option"><input type="radio" name="q35" />B. 2</label>
+        <label class="option"><input type="radio" name="q35" />C. 3</label>
+        <label class="option"><input type="radio" name="q35" />D. 4</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: B</strong><br />
+        Above 50: Tuesday (55) and Friday (70). Thursday is exactly 50, not above. So two days.</div>
+    </section>
+
+    <!-- DATASET 8 -->
+    <div class="dataset">
+      <h2>Dataset 8 — Production of wheat (in tonnes) by two farms</h2>
+      <table>
+        <tr><th>Year</th><th>2022</th><th>2023</th><th>2024</th></tr>
+        <tr><td>Farm I</td><td>200</td><td>240</td><td>300</td></tr>
+        <tr><td>Farm II</td><td>180</td><td>220</td><td>260</td></tr>
+      </table>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">36. The combined production in 2023 (tonnes) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. 440</label>
+        <label class="option"><input type="radio" name="q36" />B. 460</label>
+        <label class="option"><input type="radio" name="q36" />C. 480</label>
+        <label class="option"><input type="radio" name="q36" />D. 500</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: B</strong><br />
+        2023: Farm I (240) + Farm II (220) = 460 tonnes.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. The percentage increase in Farm I's production from 2022 to 2024 is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. 40%</label>
+        <label class="option"><input type="radio" name="q37" />B. 50%</label>
+        <label class="option"><input type="radio" name="q37" />C. 60%</label>
+        <label class="option"><input type="radio" name="q37" />D. 66.7%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: B</strong><br />
+        Farm I: 200 to 300, increase 100 on base 200: (100 ÷ 200) × 100 = 50%.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. In 2024, the ratio of Farm I to Farm II production is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. 10 : 9</label>
+        <label class="option"><input type="radio" name="q38" />B. 15 : 13</label>
+        <label class="option"><input type="radio" name="q38" />C. 6 : 5</label>
+        <label class="option"><input type="radio" name="q38" />D. 5 : 4</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: B</strong><br />
+        300 : 260 = 30 : 26 = 15 : 13 (dividing by 20 then 2).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. The total production of Farm II over the three years is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. 640 tonnes</label>
+        <label class="option"><input type="radio" name="q39" />B. 660 tonnes</label>
+        <label class="option"><input type="radio" name="q39" />C. 680 tonnes</label>
+        <label class="option"><input type="radio" name="q39" />D. 700 tonnes</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: B</strong><br />
+        Farm II: 180 + 220 + 260 = 660 tonnes.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. The average annual production of both farms combined (per year) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. 420 tonnes</label>
+        <label class="option"><input type="radio" name="q40" />B. 460 tonnes</label>
+        <label class="option"><input type="radio" name="q40" />C. 480 tonnes</label>
+        <label class="option"><input type="radio" name="q40" />D. 500 tonnes</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: B</strong><br />
+        Yearly totals: 380, 460, 560 = 1,400; average = 1,400 ÷ 3 ≈ 466.7. The closest option is 460 tonnes.</div>
+    </section>
+
+    <!-- CONCEPTUAL DI -->
+    <section class="question-card">
+      <p class="q-title">41. Data that can be counted or measured numerically is called:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. Qualitative data</label>
+        <label class="option"><input type="radio" name="q41" />B. Quantitative data</label>
+        <label class="option"><input type="radio" name="q41" />C. Nominal data only</label>
+        <label class="option"><input type="radio" name="q41" />D. Categorical data</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: B</strong><br />
+        Quantitative data are numeric (counts/measurements). Qualitative (categorical) data describe attributes or categories.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. A "pie chart" is most suitable for showing:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. Trends over a long time series</label>
+        <label class="option"><input type="radio" name="q42" />B. The proportion of parts to a whole</label>
+        <label class="option"><input type="radio" name="q42" />C. Correlation between two variables</label>
+        <label class="option"><input type="radio" name="q42" />D. Exact raw values precisely</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: B</strong><br />
+        Pie charts display the share of each category in a whole (parts of 100%/360°). Line graphs are better for trends over time.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. A "line graph" is best used to represent:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Parts of a whole</label>
+        <label class="option"><input type="radio" name="q43" />B. Change/trends in data over time</label>
+        <label class="option"><input type="radio" name="q43" />C. A single static value</label>
+        <label class="option"><input type="radio" name="q43" />D. Only categorical labels</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: B</strong><br />
+        Line graphs effectively show trends and changes across a continuous variable like time. Pie charts, by contrast, show composition.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. If a value of 50 increases to 75, the percentage increase is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. 25%</label>
+        <label class="option"><input type="radio" name="q44" />B. 33.3%</label>
+        <label class="option"><input type="radio" name="q44" />C. 50%</label>
+        <label class="option"><input type="radio" name="q44" />D. 75%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: C</strong><br />
+        Increase = 25 on base 50: (25 ÷ 50) × 100 = 50%.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. The "mean" of a data set can be misleading when the data:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Are perfectly symmetric</label>
+        <label class="option"><input type="radio" name="q45" />B. Contain extreme outliers</label>
+        <label class="option"><input type="radio" name="q45" />C. Have no variation</label>
+        <label class="option"><input type="radio" name="q45" />D. Are all identical</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: B</strong><br />
+        Extreme outliers pull the mean toward themselves, distorting the "typical" value. The median is more robust in such cases.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. A "bar diagram" differs from a "histogram" mainly because a histogram:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Has gaps between bars representing categories</label>
+        <label class="option"><input type="radio" name="q46" />B. Represents continuous data with adjoining bars (class intervals)</label>
+        <label class="option"><input type="radio" name="q46" />C. Cannot show frequency</label>
+        <label class="option"><input type="radio" name="q46" />D. Is the same as a pie chart</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: B</strong><br />
+        A histogram shows continuous data over class intervals with bars touching, while a bar diagram shows discrete categories with gaps.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. If the ratio of two quantities is 3 : 7 and the smaller is 30, the larger is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. 60</label>
+        <label class="option"><input type="radio" name="q47" />B. 70</label>
+        <label class="option"><input type="radio" name="q47" />C. 80</label>
+        <label class="option"><input type="radio" name="q47" />D. 90</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: B</strong><br />
+        One part = 30 ÷ 3 = 10, so the larger = 7 × 10 = 70.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. Assertion (A): Percentages allow comparison across data sets of different sizes.<br />Reason (R): A percentage expresses a quantity relative to a base of 100.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q48" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q48" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q48" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: A</strong><br />
+        By standardizing to a base of 100, percentages enable fair comparison across differently sized sets — exactly the reason given. Hence R explains A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. The median of the data 7, 3, 9, 5, 11 is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. 5</label>
+        <label class="option"><input type="radio" name="q49" />B. 7</label>
+        <label class="option"><input type="radio" name="q49" />C. 9</label>
+        <label class="option"><input type="radio" name="q49" />D. 11</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: B</strong><br />
+        Ordered: 3, 5, 7, 9, 11; the middle (3rd) value is 7.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. A dataset where most values cluster at the low end with a long tail to the right is said to be:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Negatively (left) skewed</label>
+        <label class="option"><input type="radio" name="q50" />B. Positively (right) skewed</label>
+        <label class="option"><input type="radio" name="q50" />C. Perfectly symmetric</label>
+        <label class="option"><input type="radio" name="q50" />D. Uniform</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: B</strong><br />
+        A long right tail indicates positive (right) skew, where the mean typically exceeds the median. Left skew is the mirror image.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Paper 1 (General Aptitude) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

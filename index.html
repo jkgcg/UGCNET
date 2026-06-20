@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Practice Papers</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #dbe4ee;
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #edf4ff 0%, #f7f9fd 45%, #ffffff 100%);
+      color: var(--text);
+    }
+
+    .wrap {
+      max-width: 900px;
+      margin: 28px auto;
+      padding: 0 16px 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.35rem;
+      color: #0b3c5d;
+    }
+
+    p.sub {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 18px;
+      line-height: 1.9;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      color: var(--primary-dark);
+      text-decoration: underline;
+    }
+
+    .hint {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .card + .card {
+      margin-top: 20px;
+    }
+
+    .choices {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    @media (max-width: 560px) {
+      .choices { grid-template-columns: 1fr; }
+    }
+
+    .choice {
+      display: block;
+      width: 100%;
+      text-align: left;
+      cursor: pointer;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+      transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+      font-family: inherit;
+    }
+
+    .choice:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.10);
+      border-color: var(--primary);
+    }
+
+    .choice .label {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #0b3c5d;
+    }
+
+    .choice .desc {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .back-btn {
+      border: none;
+      background: transparent;
+      color: var(--primary);
+      font-weight: 600;
+      cursor: pointer;
+      padding: 0;
+      font-size: 0.92rem;
+      margin-bottom: 12px;
+      font-family: inherit;
+    }
+
+    .back-btn:hover { text-decoration: underline; }
+
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Landing: choose a paper -->
+    <section id="home">
+      <section class="card" style="margin-bottom:20px;">
+        <h1>UGC NET Practice Papers</h1>
+        <p class="sub">Choose a paper to see its practice question sets.</p>
+      </section>
+
+      <div class="choices">
+        <button class="choice" onclick="showPaper('paper1')">
+          <span class="label">Paper 1</span>
+          <span class="desc">General Aptitude &mdash; 10 unit-wise practice sets</span>
+        </button>
+        <button class="choice" onclick="showPaper('paper2')">
+          <span class="label">Paper 2</span>
+          <span class="desc">Management &mdash; 8 unit-wise practice sets</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Paper 1 links -->
+    <section id="paper1" class="hidden">
+      <section class="card">
+        <button class="back-btn" onclick="showHome()">&larr; Back to papers</button>
+        <h1>UGC NET Paper 1 (General Aptitude) Practice Papers</h1>
+        <p class="sub">Unit-wise practice sets covering the full Paper 1 syllabus, with hidden answers and click-to-reveal explanations.</p>
+
+        <ul>
+          <li><a href="ugc-net-paper1-teaching-aptitude-practice.html">Teaching Aptitude (50 Questions)</a></li>
+          <li><a href="ugc-net-paper1-research-aptitude-practice.html">Research Aptitude (50 Questions)</a></li>
+          <li><a href="ugc-net-paper1-comprehension-practice.html">Comprehension (50 Questions)</a></li>
+          <li><a href="ugc-net-paper1-communication-practice.html">Communication (50 Questions)</a></li>
+          <li><a href="ugc-net-paper1-maths-reasoning-practice.html">Mathematical Reasoning &amp; Aptitude (50 Questions)</a></li>
+          <li><a href="ugc-net-paper1-logical-reasoning-practice.html">Logical Reasoning (50 Questions)</a></li>
+          <li><a href="ugc-net-paper1-data-interpretation-practice.html">Data Interpretation (50 Questions)</a></li>
+          <li><a href="ugc-net-paper1-ict-practice.html">Information &amp; Communication Technology (50 Questions)</a></li>
+          <li><a href="ugc-net-paper1-people-development-environment-practice.html">People, Development &amp; Environment (50 Questions)</a></li>
+          <li><a href="ugc-net-paper1-higher-education-practice.html">Higher Education System (50 Questions)</a></li>
+        </ul>
+
+        <p class="hint">These 10 units together make up the complete UGC NET Paper 1 syllabus, common to all subjects.</p>
+      </section>
+    </section>
+
+    <!-- Paper 2 links -->
+    <section id="paper2" class="hidden">
+      <section class="card">
+        <button class="back-btn" onclick="showHome()">&larr; Back to papers</button>
+        <h1>UGC NET Management (Paper 2) Practice Papers</h1>
+        <p class="sub">Self-contained HTML papers with hidden answers and click-to-reveal explanations.</p>
+
+        <ul>
+          <li><a href="ugc-net-management-all-units-50q-practice.html">All Units Combined (50 Questions)</a></li>
+          <li><a href="ugc-net-management-hrm-practice.html">Human Resource Management (50 Questions)</a></li>
+          <li><a href="ugc-net-management-marketing-practice.html">Marketing Management (50 Questions)</a></li>
+          <li><a href="ugc-net-management-finance-practice.html">Financial Management (50 Questions)</a></li>
+          <li><a href="ugc-net-management-ob-practice.html">Organizational Behaviour (50 Questions)</a></li>
+          <li><a href="ugc-net-management-strategic-practice.html">Strategic Management (50 Questions)</a></li>
+          <li><a href="ugc-net-management-operations-practice.html">Operations Management (50 Questions)</a></li>
+          <li><a href="ugc-net-management-ib-practice.html">International Business (50 Questions)</a></li>
+        </ul>
+
+        <p class="hint">Open any file in your browser. Answers remain hidden by default and appear only after clicking the "Show Answer" button under each question.</p>
+      </section>
+    </section>
+  </div>
+
+  <script>
+    function showPaper(id) {
+      document.getElementById('home').classList.add('hidden');
+      document.getElementById('paper1').classList.add('hidden');
+      document.getElementById('paper2').classList.add('hidden');
+      document.getElementById(id).classList.remove('hidden');
+      window.scrollTo(0, 0);
+    }
+    function showHome() {
+      document.getElementById('paper1').classList.add('hidden');
+      document.getElementById('paper2').classList.add('hidden');
+      document.getElementById('home').classList.remove('hidden');
+      window.scrollTo(0, 0);
+    }
+  </script>
+</body>
+</html>

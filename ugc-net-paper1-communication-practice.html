@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Paper 1 Practice - Communication</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #ea580c; --primary-dark: #c2410c; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #fdeede 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #9a3412; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Paper 1 (General Aptitude) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Communication | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Meaning, nature &amp; process of communication; elements/SMCR model; types (verbal, non-verbal, formal, informal, intrapersonal, interpersonal, group, mass); barriers to communication; effective classroom communication; feedback &amp; noise; communication models (Shannon-Weaver, Berlo, Lasswell); non-verbal cues (kinesics, proxemics, paralanguage); mass media &amp; new media; and recent themes: digital/social media communication and information overload.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. Communication is best defined as the process of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. Sending information one-way without response</label>
+        <label class="option"><input type="radio" name="q1" />B. Sharing and exchanging meaning between sender and receiver</label>
+        <label class="option"><input type="radio" name="q1" />C. Memorizing facts</label>
+        <label class="option"><input type="radio" name="q1" />D. Storing data in files</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: B</strong><br />
+        Communication is a two-way process of sharing and creating shared meaning between sender and receiver. A purely one-way transfer (A) ignores feedback, essential to communication.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. In Berlo's SMCR model, the letters S, M, C, R stand for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. Sender, Message, Channel, Receiver</label>
+        <label class="option"><input type="radio" name="q2" />B. Speaker, Method, Code, Response</label>
+        <label class="option"><input type="radio" name="q2" />C. Source, Medium, Content, Reaction</label>
+        <label class="option"><input type="radio" name="q2" />D. Signal, Mode, Channel, Reply</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: A</strong><br />
+        Berlo's model identifies Source/Sender, Message, Channel, and Receiver. It emphasizes communication skills, attitudes, knowledge, and the social system of each.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. "Feedback" in the communication process refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. The original message</label>
+        <label class="option"><input type="radio" name="q3" />B. The receiver's response sent back to the sender</label>
+        <label class="option"><input type="radio" name="q3" />C. The communication channel</label>
+        <label class="option"><input type="radio" name="q3" />D. Background noise</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: B</strong><br />
+        Feedback is the receiver's response returned to the sender, making communication two-way and enabling correction. Its absence reduces effectiveness.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. "Kinesics" as a form of non-verbal communication deals with:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. Use of space</label>
+        <label class="option"><input type="radio" name="q4" />B. Body movements, gestures, and facial expressions</label>
+        <label class="option"><input type="radio" name="q4" />C. Tone and pitch of voice</label>
+        <label class="option"><input type="radio" name="q4" />D. Touch</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: B</strong><br />
+        Kinesics studies body language — gestures, posture, and facial expressions. Proxemics concerns space, paralanguage concerns voice qualities, and haptics concerns touch.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. "Proxemics" refers to the communicative use of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. Personal space and distance</label>
+        <label class="option"><input type="radio" name="q5" />B. Eye contact only</label>
+        <label class="option"><input type="radio" name="q5" />C. Written symbols</label>
+        <label class="option"><input type="radio" name="q5" />D. Vocal pitch</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: A</strong><br />
+        Proxemics (Edward Hall) studies how physical distance and space convey meaning (intimate, personal, social, public zones). It is distinct from kinesics and paralanguage.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. Assertion (A): Non-verbal communication can reinforce or contradict verbal messages.<br />Reason (R): A large share of meaning in face-to-face communication is conveyed non-verbally.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q6" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q6" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q6" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: A</strong><br />
+        Non-verbal cues carry much of the meaning and can support or contradict words, which is why they can reinforce or contradict verbal messages. Thus R explains A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. "Noise" in communication refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. Only loud sounds</label>
+        <label class="option"><input type="radio" name="q7" />B. Any interference (physical, psychological, semantic) that distorts the message</label>
+        <label class="option"><input type="radio" name="q7" />C. The feedback channel</label>
+        <label class="option"><input type="radio" name="q7" />D. The sender's intent</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: B</strong><br />
+        Noise is any barrier that distorts or interrupts the message — physical, physiological, psychological, or semantic. It reduces the fidelity of communication.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. Communication that occurs within an individual (self-talk, thinking) is called:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Interpersonal communication</label>
+        <label class="option"><input type="radio" name="q8" />B. Intrapersonal communication</label>
+        <label class="option"><input type="radio" name="q8" />C. Mass communication</label>
+        <label class="option"><input type="radio" name="q8" />D. Group communication</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: B</strong><br />
+        Intrapersonal communication is communication with oneself (thinking, reflecting). Interpersonal communication, by contrast, occurs between two or more people.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. The Shannon-Weaver model is often criticized for being:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. Too interactive</label>
+        <label class="option"><input type="radio" name="q9" />B. Linear and lacking feedback in its original form</label>
+        <label class="option"><input type="radio" name="q9" />C. Focused only on non-verbal cues</label>
+        <label class="option"><input type="radio" name="q9" />D. Unconcerned with noise</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: B</strong><br />
+        The original Shannon-Weaver model is linear (one-way) and initially lacked feedback, though it did introduce "noise." Later models added feedback to make it interactive.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. Lasswell's model of communication is summarized by the question:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. "Who says what, in which channel, to whom, with what effect?"</label>
+        <label class="option"><input type="radio" name="q10" />B. "When and where to speak?"</label>
+        <label class="option"><input type="radio" name="q10" />C. "Why not communicate?"</label>
+        <label class="option"><input type="radio" name="q10" />D. "How much to pay?"</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: A</strong><br />
+        Lasswell's classic formula is "Who says What in Which channel to Whom with What effect," mapping to communicator, message, medium, audience, and effect. It is widely used in mass communication.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. Match the non-verbal type with its meaning:<br />List I: (P) Paralanguage, (Q) Haptics, (R) Chronemics, (S) Oculesics<br />List II: (1) Use of time, (2) Eye contact, (3) Voice qualities (tone, pitch), (4) Touch</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. P-3, Q-4, R-1, S-2</label>
+        <label class="option"><input type="radio" name="q11" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q11" />C. P-4, Q-3, R-2, S-1</label>
+        <label class="option"><input type="radio" name="q11" />D. P-2, Q-1, R-4, S-3</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: A</strong><br />
+        Paralanguage = voice qualities, haptics = touch, chronemics = use of time, oculesics = eye contact. Option C reverses these incorrectly.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. A "semantic barrier" to communication arises from:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. Physical distance</label>
+        <label class="option"><input type="radio" name="q12" />B. Differences in the meaning of words/symbols and language</label>
+        <label class="option"><input type="radio" name="q12" />C. A poor microphone</label>
+        <label class="option"><input type="radio" name="q12" />D. Bright lighting</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: B</strong><br />
+        Semantic barriers stem from differences in language, jargon, or word meanings causing misinterpretation. Physical barriers, by contrast, involve environmental/technical interference.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. "Grapevine" communication in an organization is an example of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. Formal downward communication</label>
+        <label class="option"><input type="radio" name="q13" />B. Informal communication</label>
+        <label class="option"><input type="radio" name="q13" />C. Written official memos</label>
+        <label class="option"><input type="radio" name="q13" />D. Mass communication</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: B</strong><br />
+        The grapevine is informal, unofficial communication spreading rapidly through social networks. It is not governed by the formal hierarchy.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. Effective classroom communication requires the teacher to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. Speak without checking understanding</label>
+        <label class="option"><input type="radio" name="q14" />B. Use clear language, encourage feedback, and adapt to learners</label>
+        <label class="option"><input type="radio" name="q14" />C. Avoid eye contact</label>
+        <label class="option"><input type="radio" name="q14" />D. Ignore non-verbal cues</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: B</strong><br />
+        Effective classroom communication uses clarity, two-way feedback, and adaptation to learner needs and cues. Ignoring feedback and non-verbal signals weakens it.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. Communication flowing from subordinates to superiors is called:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. Downward communication</label>
+        <label class="option"><input type="radio" name="q15" />B. Upward communication</label>
+        <label class="option"><input type="radio" name="q15" />C. Horizontal communication</label>
+        <label class="option"><input type="radio" name="q15" />D. Diagonal communication</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: B</strong><br />
+        Upward communication moves from lower to higher levels (feedback, reports, grievances). Downward flows from superiors to subordinates (instructions, policies).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. "Mass communication" is characterized by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. One-to-one private exchange</label>
+        <label class="option"><input type="radio" name="q16" />B. Transmission to a large, heterogeneous, and dispersed audience via media</label>
+        <label class="option"><input type="radio" name="q16" />C. Self-talk</label>
+        <label class="option"><input type="radio" name="q16" />D. Small-group discussion</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: B</strong><br />
+        Mass communication reaches large, varied, geographically scattered audiences through media like TV, radio, press, and the internet. Feedback is typically delayed and indirect.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. "Encoding" in the communication process means:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. Interpreting the received message</label>
+        <label class="option"><input type="radio" name="q17" />B. Converting thoughts/ideas into a transmittable form (words, symbols)</label>
+        <label class="option"><input type="radio" name="q17" />C. Adding noise</label>
+        <label class="option"><input type="radio" name="q17" />D. Providing feedback</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: B</strong><br />
+        Encoding is the sender's translation of ideas into symbols/words for transmission. Decoding is the receiver's interpretation of those symbols.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. A "psychological barrier" to communication could be:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. A faulty telephone line</label>
+        <label class="option"><input type="radio" name="q18" />B. Prejudice, emotions, or lack of attention of the receiver</label>
+        <label class="option"><input type="radio" name="q18" />C. A loud machine</label>
+        <label class="option"><input type="radio" name="q18" />D. Geographical distance</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: B</strong><br />
+        Psychological barriers include prejudice, emotional state, inattention, and pre-judgement. They distort how a message is received and interpreted.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. "Horizontal communication" takes place between:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. Persons at the same hierarchical level</label>
+        <label class="option"><input type="radio" name="q19" />B. A superior and a subordinate</label>
+        <label class="option"><input type="radio" name="q19" />C. An organization and the public</label>
+        <label class="option"><input type="radio" name="q19" />D. A teacher and a textbook</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: A</strong><br />
+        Horizontal (lateral) communication occurs among peers at the same level, aiding coordination. Vertical communication, by contrast, flows up or down the hierarchy.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. The greatest advantage of "two-way communication" over one-way is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. It is always faster</label>
+        <label class="option"><input type="radio" name="q20" />B. It allows feedback, clarification, and greater accuracy</label>
+        <label class="option"><input type="radio" name="q20" />C. It removes the need for a sender</label>
+        <label class="option"><input type="radio" name="q20" />D. It eliminates noise</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: B</strong><br />
+        Two-way communication permits feedback and clarification, improving accuracy and understanding, though it may take more time. One-way communication is faster but error-prone.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. "Paralanguage" includes which of the following?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. Tone, pitch, pace, and volume of voice</label>
+        <label class="option"><input type="radio" name="q21" />B. Hand gestures</label>
+        <label class="option"><input type="radio" name="q21" />C. The seating arrangement</label>
+        <label class="option"><input type="radio" name="q21" />D. The written script</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: A</strong><br />
+        Paralanguage refers to vocal features accompanying speech — tone, pitch, pace, volume, and pauses — that modify meaning. It is "how" something is said, not the words themselves.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. The "decoding" of a message is done by the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. Sender</label>
+        <label class="option"><input type="radio" name="q22" />B. Receiver</label>
+        <label class="option"><input type="radio" name="q22" />C. Channel</label>
+        <label class="option"><input type="radio" name="q22" />D. Noise source</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: B</strong><br />
+        The receiver decodes (interprets) the encoded message. Shared codes between sender and receiver are needed for accurate understanding.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. "Redundancy" in communication refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. Removing all repetition</label>
+        <label class="option"><input type="radio" name="q23" />B. Deliberate repetition or extra information that helps overcome noise</label>
+        <label class="option"><input type="radio" name="q23" />C. A type of feedback channel</label>
+        <label class="option"><input type="radio" name="q23" />D. A grammatical error</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: B</strong><br />
+        Redundancy is repetition or surplus information that improves the chance a message survives noise and is understood. Excessive redundancy, however, can reduce efficiency.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. Which is an example of "formal communication"?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. Office gossip in the corridor</label>
+        <label class="option"><input type="radio" name="q24" />B. An official circular issued through the organizational hierarchy</label>
+        <label class="option"><input type="radio" name="q24" />C. Chatting with a friend casually</label>
+        <label class="option"><input type="radio" name="q24" />D. A rumour</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: B</strong><br />
+        Formal communication follows official channels and rules (circulars, reports, memos). Gossip and rumours are informal grapevine communication.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. Assertion (A): Active listening improves communication effectiveness.<br />Reason (R): It involves attending, interpreting, and responding to the speaker's message.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q25" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: A</strong><br />
+        Active listening (attending, interpreting, responding) improves understanding and feedback — exactly the reason given. Hence R correctly explains A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. The communication channel with the "richest" capacity to convey cues is generally:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. A printed memo</label>
+        <label class="option"><input type="radio" name="q26" />B. Face-to-face conversation</label>
+        <label class="option"><input type="radio" name="q26" />C. A formal letter</label>
+        <label class="option"><input type="radio" name="q26" />D. A notice board</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: B</strong><br />
+        Per media richness theory, face-to-face is richest, carrying words, tone, and body language with instant feedback. Written documents are "leaner" channels.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. "Empathy" in communication means:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. Feeling pity from a distance</label>
+        <label class="option"><input type="radio" name="q27" />B. Understanding and sharing the feelings/perspective of the other person</label>
+        <label class="option"><input type="radio" name="q27" />C. Ignoring the receiver</label>
+        <label class="option"><input type="radio" name="q27" />D. Dominating the conversation</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: B</strong><br />
+        Empathy is understanding and relating to another's feelings and viewpoint, which improves rapport and message reception. It differs from mere sympathy or pity.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. "Gatekeeping" in mass communication refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Locking the studio</label>
+        <label class="option"><input type="radio" name="q28" />B. The process by which editors/media select and filter what news reaches the audience</label>
+        <label class="option"><input type="radio" name="q28" />C. Audience feedback</label>
+        <label class="option"><input type="radio" name="q28" />D. Paying for advertisements</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: B</strong><br />
+        Gatekeeping is the filtering and selection of information by media gatekeepers (editors), shaping what audiences see. It influences agenda-setting in the media.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. The main limitation of written communication compared to oral is that it:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. Cannot be stored</label>
+        <label class="option"><input type="radio" name="q29" />B. Lacks immediate feedback and non-verbal cues</label>
+        <label class="option"><input type="radio" name="q29" />C. Is never accurate</label>
+        <label class="option"><input type="radio" name="q29" />D. Has no record value</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: B</strong><br />
+        Written communication is permanent and precise but lacks instant feedback and the non-verbal cues of speech. Oral communication offers immediacy but less record value.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. "Agenda-setting" theory of mass media suggests that media:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. Tell people exactly what to think</label>
+        <label class="option"><input type="radio" name="q30" />B. Influence what issues people think about (salience)</label>
+        <label class="option"><input type="radio" name="q30" />C. Have no influence at all</label>
+        <label class="option"><input type="radio" name="q30" />D. Only entertain</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: B</strong><br />
+        Agenda-setting (McCombs &amp; Shaw) holds that media shape which issues are seen as important, not necessarily what to think about them. It highlights media's power over public salience.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. A "channel" in communication is best described as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. The meaning of the message</label>
+        <label class="option"><input type="radio" name="q31" />B. The medium through which the message travels from sender to receiver</label>
+        <label class="option"><input type="radio" name="q31" />C. The receiver's response</label>
+        <label class="option"><input type="radio" name="q31" />D. The sender's attitude</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: B</strong><br />
+        The channel is the medium/path carrying the message (air for speech, paper, internet). Choosing an appropriate channel affects communication effectiveness.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. Communication is said to be "circular" when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. It flows only one way</label>
+        <label class="option"><input type="radio" name="q32" />B. Sender and receiver continuously exchange roles through feedback</label>
+        <label class="option"><input type="radio" name="q32" />C. There is no receiver</label>
+        <label class="option"><input type="radio" name="q32" />D. The message is never decoded</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: B</strong><br />
+        Circular (transactional) models (e.g., Osgood-Schramm) show sender and receiver alternating roles via continuous feedback. This better reflects real interaction than linear models.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. "Physical barriers" to communication include:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Differences in word meaning</label>
+        <label class="option"><input type="radio" name="q33" />B. Noise, distance, and faulty equipment</label>
+        <label class="option"><input type="radio" name="q33" />C. Emotional prejudice</label>
+        <label class="option"><input type="radio" name="q33" />D. Cultural values</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: B</strong><br />
+        Physical barriers are environmental/technical — noise, distance, defective channels. Semantic, psychological, and cultural barriers are different categories.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. In teaching, "questioning" is an effective communication technique mainly because it:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. Reduces student involvement</label>
+        <label class="option"><input type="radio" name="q34" />B. Stimulates thinking and provides feedback on understanding</label>
+        <label class="option"><input type="radio" name="q34" />C. Ends discussion</label>
+        <label class="option"><input type="radio" name="q34" />D. Avoids interaction</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: B</strong><br />
+        Questioning engages learners, promotes thinking, and gives the teacher feedback on comprehension. Well-framed questions sustain two-way classroom communication.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. "Cultural barriers" in communication arise mainly due to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Faulty microphones</label>
+        <label class="option"><input type="radio" name="q35" />B. Differences in values, customs, and interpretations across cultures</label>
+        <label class="option"><input type="radio" name="q35" />C. Long distances</label>
+        <label class="option"><input type="radio" name="q35" />D. Equipment failure</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: B</strong><br />
+        Cultural barriers stem from differing values, norms, gestures, and interpretations among cultures, which can cause misunderstanding. Awareness and sensitivity help overcome them.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. The "source credibility" of a communicator depends largely on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. Expertise and trustworthiness as perceived by the audience</label>
+        <label class="option"><input type="radio" name="q36" />B. Volume of the voice only</label>
+        <label class="option"><input type="radio" name="q36" />C. Length of the message</label>
+        <label class="option"><input type="radio" name="q36" />D. The colour of the medium</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: A</strong><br />
+        Credibility rests mainly on perceived expertise and trustworthiness, which strongly affect persuasion. A credible source is more likely to be believed.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. "Mass media" includes which of the following?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. A private phone call</label>
+        <label class="option"><input type="radio" name="q37" />B. Newspapers, television, radio, and the internet</label>
+        <label class="option"><input type="radio" name="q37" />C. A whispered conversation</label>
+        <label class="option"><input type="radio" name="q37" />D. A diary entry</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: B</strong><br />
+        Mass media are channels reaching large audiences — press, TV, radio, and digital/internet platforms. Private and interpersonal exchanges are not mass media.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. The biggest communication challenge posed by social media (2024–2026) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. Too little information</label>
+        <label class="option"><input type="radio" name="q38" />B. Information overload and the rapid spread of misinformation</label>
+        <label class="option"><input type="radio" name="q38" />C. The absence of feedback</label>
+        <label class="option"><input type="radio" name="q38" />D. Limited reach</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: B</strong><br />
+        Social media enable instant, wide reach but bring information overload, echo chambers, and fast-spreading misinformation/fake news. Critical media literacy is the needed response.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. "Downward communication" in an organization is mainly used to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. Collect grievances from staff</label>
+        <label class="option"><input type="radio" name="q39" />B. Convey instructions, policies, and goals from management to employees</label>
+        <label class="option"><input type="radio" name="q39" />C. Communicate among peers</label>
+        <label class="option"><input type="radio" name="q39" />D. Spread rumours</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: B</strong><br />
+        Downward communication transmits directives, policies, and objectives from higher to lower levels. Upward communication, by contrast, carries feedback and grievances upward.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. "Inference" as distinct from "observation" in communication is a statement that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Reports only what is directly seen</label>
+        <label class="option"><input type="radio" name="q40" />B. Goes beyond the facts to a conclusion or interpretation</label>
+        <label class="option"><input type="radio" name="q40" />C. Is always factual</label>
+        <label class="option"><input type="radio" name="q40" />D. Contains no judgment</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: B</strong><br />
+        An inference draws a conclusion that goes beyond direct observation, and may be right or wrong. Confusing inference with fact is a common communication error.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. The "two-step flow" theory of communication emphasizes the role of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. Direct media effect on each individual</label>
+        <label class="option"><input type="radio" name="q41" />B. Opinion leaders who mediate media messages to others</label>
+        <label class="option"><input type="radio" name="q41" />C. No human involvement</label>
+        <label class="option"><input type="radio" name="q41" />D. Only printed media</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: B</strong><br />
+        The two-step flow (Lazarsfeld, Katz) holds that media reach opinion leaders, who then influence others, contrary to a direct "hypodermic" effect. It highlights interpersonal influence.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. Match the communication type with its example:<br />List I: (P) Intrapersonal, (Q) Interpersonal, (R) Group, (S) Mass<br />List II: (1) A team meeting, (2) Self-reflection, (3) A TV broadcast, (4) A face-to-face chat between two friends</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. P-2, Q-4, R-1, S-3</label>
+        <label class="option"><input type="radio" name="q42" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q42" />C. P-3, Q-1, R-2, S-4</label>
+        <label class="option"><input type="radio" name="q42" />D. P-4, Q-3, R-2, S-1</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: A</strong><br />
+        Intrapersonal = self-reflection, interpersonal = two-friend chat, group = team meeting, mass = TV broadcast. Option B misaligns each pairing.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. "Selective perception" as a communication barrier means the receiver:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Perceives everything objectively</label>
+        <label class="option"><input type="radio" name="q43" />B. Interprets messages based on their own needs, beliefs, and expectations</label>
+        <label class="option"><input type="radio" name="q43" />C. Ignores nothing</label>
+        <label class="option"><input type="radio" name="q43" />D. Has no biases</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: B</strong><br />
+        Selective perception leads receivers to filter and interpret messages through their own frame of reference, distorting meaning. It is a key psychological barrier.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. The chief purpose of "feedback" for a teacher is to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. Lengthen the lecture</label>
+        <label class="option"><input type="radio" name="q44" />B. Gauge whether learners understood and adjust teaching accordingly</label>
+        <label class="option"><input type="radio" name="q44" />C. Avoid interaction</label>
+        <label class="option"><input type="radio" name="q44" />D. Increase noise</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: B</strong><br />
+        Feedback informs the teacher about comprehension, enabling timely adjustment of pace, method, or content. It makes classroom communication responsive and effective.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. "Verbal communication" includes:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Only spoken words</label>
+        <label class="option"><input type="radio" name="q45" />B. Both spoken and written use of language/words</label>
+        <label class="option"><input type="radio" name="q45" />C. Only gestures</label>
+        <label class="option"><input type="radio" name="q45" />D. Only facial expressions</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: B</strong><br />
+        Verbal communication uses words and language, both oral and written. Gestures and expressions are non-verbal communication.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. The "hypodermic needle" (magic bullet) theory assumes that media messages:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Have a direct, immediate, and powerful effect on a passive audience</label>
+        <label class="option"><input type="radio" name="q46" />B. Have no effect</label>
+        <label class="option"><input type="radio" name="q46" />C. Are filtered by opinion leaders</label>
+        <label class="option"><input type="radio" name="q46" />D. Work only on literate audiences</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: A</strong><br />
+        The hypodermic needle theory assumes media "inject" messages with strong, uniform, direct effects on a passive audience. Later research (e.g., two-step flow) challenged this simplistic view.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. "Clarity" as a principle of effective communication means the message should be:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. Vague and ambiguous</label>
+        <label class="option"><input type="radio" name="q47" />B. Clear, simple, and unambiguous</label>
+        <label class="option"><input type="radio" name="q47" />C. As long as possible</label>
+        <label class="option"><input type="radio" name="q47" />D. Full of jargon</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: B</strong><br />
+        Clarity requires clear, simple, unambiguous language so the receiver grasps the intended meaning. Jargon and vagueness undermine it.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. Assertion (A): Effective communication requires a common frame of reference.<br />Reason (R): Shared codes and experiences help the receiver decode the message as intended.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q48" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q48" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q48" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: A</strong><br />
+        A shared frame of reference (common codes, experiences) lets the receiver decode meaning accurately — exactly the reason given. Without overlap, misunderstanding is likely.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. "Upward communication" is often hindered because:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. Superiors always encourage criticism</label>
+        <label class="option"><input type="radio" name="q49" />B. Subordinates may fear consequences and filter negative information</label>
+        <label class="option"><input type="radio" name="q49" />C. It is the fastest channel</label>
+        <label class="option"><input type="radio" name="q49" />D. There are no hierarchies</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: B</strong><br />
+        Upward flow is often distorted because subordinates fear repercussions and tend to filter or soften unfavourable information. An open climate improves its honesty.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. The shift to digital and online platforms has made "media literacy" important mainly so that audiences can:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Consume content passively</label>
+        <label class="option"><input type="radio" name="q50" />B. Critically evaluate, verify, and responsibly use information</label>
+        <label class="option"><input type="radio" name="q50" />C. Avoid all media</label>
+        <label class="option"><input type="radio" name="q50" />D. Trust every source equally</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: B</strong><br />
+        Media literacy equips audiences to critically analyze, verify sources, and use digital information responsibly amid misinformation. Passive, uncritical consumption is exactly what it guards against.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Paper 1 (General Aptitude) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

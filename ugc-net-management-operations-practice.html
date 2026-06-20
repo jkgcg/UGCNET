@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Management (Paper 2) Practice - Operations Management</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #1d4ed8; --primary-dark: #1e40af; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #e9f0ff 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #1e3a8a; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Management (Paper 2) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Operations Management | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Inventory models (EOQ, ROP, safety stock, ABC), lean &amp; JIT (kanban, takt time, 5S, SMED, poka-yoke, VSM), quality (TQM, Six Sigma/DMAIC, control charts, gurus, QFD), project management (PERT/CPM, critical path), aggregate planning (chase vs level), MRP, layouts &amp; line balancing, forecasting (exponential smoothing, MAD/MSE), theory of constraints, and recent themes: supply-chain resilience, S&amp;OP, Industry 4.0 (digital twin, predictive maintenance), circular economy, and AI analytics.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. The Economic Order Quantity (EOQ) model minimizes the sum of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. Purchase price and selling price</label>
+        <label class="option"><input type="radio" name="q1" />B. Ordering cost and carrying (holding) cost</label>
+        <label class="option"><input type="radio" name="q1" />C. Labour cost and overhead</label>
+        <label class="option"><input type="radio" name="q1" />D. Transport cost and tax</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: B</strong><br />
+        EOQ balances ordering costs (which fall with larger orders) against holding costs (which rise with larger orders). The optimum is where these two are equal.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. Annual demand is 10,000 units, ordering cost ₹200 per order, and holding cost ₹4 per unit per year. The EOQ is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. 500 units</label>
+        <label class="option"><input type="radio" name="q2" />B. 1,000 units</label>
+        <label class="option"><input type="radio" name="q2" />C. 1,500 units</label>
+        <label class="option"><input type="radio" name="q2" />D. 2,000 units</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: B</strong><br />
+        EOQ = √(2DS/H) = √(2 × 10000 × 200 / 4) = √1,000,000 = 1,000 units. Doubling demand would raise EOQ only by √2, not double it.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. The primary objective of "lean" operations is to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. Maximize inventory buffers everywhere</label>
+        <label class="option"><input type="radio" name="q3" />B. Eliminate waste (muda) and maximize value to the customer</label>
+        <label class="option"><input type="radio" name="q3" />C. Increase the number of process steps</label>
+        <label class="option"><input type="radio" name="q3" />D. Centralize all decisions</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: B</strong><br />
+        Lean (rooted in the Toyota Production System) systematically removes the seven wastes to deliver value with fewer resources. Inventory is itself considered a form of waste.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. In a Just-in-Time (JIT) system, "kanban" functions as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. A long-term capacity plan</label>
+        <label class="option"><input type="radio" name="q4" />B. A signal that authorizes production or movement of materials as needed</label>
+        <label class="option"><input type="radio" name="q4" />C. A financial budget</label>
+        <label class="option"><input type="radio" name="q4" />D. A marketing tool</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: B</strong><br />
+        Kanban is a pull-based visual signal triggering replenishment only when downstream demand consumes parts. It prevents overproduction and limits work-in-process.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. Six Sigma's DMAIC methodology stands for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. Design, Manage, Apply, Improve, Control</label>
+        <label class="option"><input type="radio" name="q5" />B. Define, Measure, Analyze, Improve, Control</label>
+        <label class="option"><input type="radio" name="q5" />C. Develop, Monitor, Assess, Implement, Check</label>
+        <label class="option"><input type="radio" name="q5" />D. Define, Model, Audit, Integrate, Close</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: B</strong><br />
+        DMAIC = Define, Measure, Analyze, Improve, Control — the core problem-solving cycle for existing processes. DMADV is used for designing new processes.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. A process is said to be "Six Sigma" capable when it produces roughly:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. 3.4 defects per million opportunities</label>
+        <label class="option"><input type="radio" name="q6" />B. 34 defects per thousand</label>
+        <label class="option"><input type="radio" name="q6" />C. 3.4 defects per hundred</label>
+        <label class="option"><input type="radio" name="q6" />D. Zero defects under all conditions</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: A</strong><br />
+        Six Sigma quality corresponds to about 3.4 defects per million opportunities (allowing a 1.5-sigma shift). It reflects extremely tight process variation control.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. Assertion (A): Higher process variability reduces capability even if the mean is on target.<br />Reason (R): Process capability indices like Cpk account for both centering and spread relative to specification limits.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q7" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q7" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q7" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: A</strong><br />
+        Greater spread pushes more output outside specs even when centered, lowering capability. Cpk captures exactly this by penalizing both off-centering and variation, explaining A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. In project scheduling, the "critical path" is the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Shortest sequence of activities</label>
+        <label class="option"><input type="radio" name="q8" />B. Longest sequence of dependent activities determining the minimum project duration</label>
+        <label class="option"><input type="radio" name="q8" />C. Path with the most slack</label>
+        <label class="option"><input type="radio" name="q8" />D. Path with the lowest cost</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: B</strong><br />
+        The critical path is the longest path with zero slack; delays on it delay the whole project. Non-critical activities have float and some scheduling flexibility.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. The key difference between PERT and CPM is that PERT:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. Uses deterministic single-time estimates</label>
+        <label class="option"><input type="radio" name="q9" />B. Uses probabilistic three-time estimates (optimistic, most likely, pessimistic)</label>
+        <label class="option"><input type="radio" name="q9" />C. Ignores activity durations</label>
+        <label class="option"><input type="radio" name="q9" />D. Only applies to manufacturing</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: B</strong><br />
+        PERT is probabilistic, suited to uncertain R&amp;D-type projects, while CPM uses deterministic times and addresses time-cost trade-offs. PERT's expected time = (O + 4M + P)/6.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. The "bullwhip effect" in supply chains refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. Demand variability amplifying as one moves upstream from retailer to supplier</label>
+        <label class="option"><input type="radio" name="q10" />B. Demand becoming perfectly stable upstream</label>
+        <label class="option"><input type="radio" name="q10" />C. A pricing strategy</label>
+        <label class="option"><input type="radio" name="q10" />D. A quality control chart</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: A</strong><br />
+        Small demand changes at the retail end create progressively larger swings upstream due to ordering batching, lead times, and forecasting errors. Information sharing reduces it.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. Match the quality gurus with their key contribution:<br />List I: (P) Deming, (Q) Juran, (R) Crosby, (S) Ishikawa<br />List II: (1) Quality is free / zero defects, (2) 14 points and PDCA, (3) Fishbone (cause-effect) diagram, (4) Quality trilogy and fitness for use</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. P-2, Q-4, R-1, S-3</label>
+        <label class="option"><input type="radio" name="q11" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q11" />C. P-2, Q-1, R-4, S-3</label>
+        <label class="option"><input type="radio" name="q11" />D. P-3, Q-4, R-1, S-2</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: A</strong><br />
+        Deming = 14 points/PDCA, Juran = quality trilogy/fitness for use, Crosby = quality is free/zero defects, Ishikawa = fishbone diagram. Option C wrongly swaps Juran and Crosby.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. A control chart signals that a process is "out of control" when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. All points fall randomly within control limits</label>
+        <label class="option"><input type="radio" name="q12" />B. Points fall outside control limits or show non-random patterns (e.g., runs, trends)</label>
+        <label class="option"><input type="radio" name="q12" />C. The mean equals the target exactly</label>
+        <label class="option"><input type="radio" name="q12" />D. The sample size is large</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: B</strong><br />
+        Out-of-control signals indicate assignable (special-cause) variation requiring investigation. Points within limits showing only random scatter indicate common-cause variation only.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. The product layout (line layout) is most suitable for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. Low-volume, highly customized job production</label>
+        <label class="option"><input type="radio" name="q13" />B. High-volume, standardized continuous production</label>
+        <label class="option"><input type="radio" name="q13" />C. One-off project work</label>
+        <label class="option"><input type="radio" name="q13" />D. Pure service consulting</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: B</strong><br />
+        Product layouts arrange resources by the sequence of operations for high-volume standardized goods (e.g., assembly lines). Process layouts suit low-volume, varied job production.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. Line balancing in assembly aims primarily to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. Maximize idle time at each station</label>
+        <label class="option"><input type="radio" name="q14" />B. Assign tasks to workstations to minimize idle time and meet the required cycle time</label>
+        <label class="option"><input type="radio" name="q14" />C. Increase the number of defects</label>
+        <label class="option"><input type="radio" name="q14" />D. Eliminate the need for workers</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: B</strong><br />
+        Line balancing distributes work evenly to achieve the target cycle time with minimum stations and idle time. Cycle time = available time / required output.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. In aggregate planning, a "chase strategy" means:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. Keeping a constant workforce and using inventory to absorb demand changes</label>
+        <label class="option"><input type="radio" name="q15" />B. Matching production to demand each period by varying workforce/output</label>
+        <label class="option"><input type="radio" name="q15" />C. Ignoring demand fluctuations</label>
+        <label class="option"><input type="radio" name="q15" />D. Producing only once a year</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: B</strong><br />
+        Chase strategy adjusts output to track demand, minimizing inventory but increasing hiring/firing or overtime costs. Level strategy keeps output steady and uses inventory instead.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. Material Requirements Planning (MRP) primarily uses which inputs?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. Master production schedule, bill of materials, and inventory records</label>
+        <label class="option"><input type="radio" name="q16" />B. Only the marketing budget</label>
+        <label class="option"><input type="radio" name="q16" />C. Stock prices and dividends</label>
+        <label class="option"><input type="radio" name="q16" />D. Employee attendance records only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: A</strong><br />
+        MRP explodes the master schedule through the BOM, netting against on-hand inventory to plan dependent-demand orders. It schedules what to order and when.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. The reorder point (ROP) with constant demand and lead time equals:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. Demand rate × lead time (plus safety stock if demand/lead time vary)</label>
+        <label class="option"><input type="radio" name="q17" />B. Annual demand ÷ ordering cost</label>
+        <label class="option"><input type="radio" name="q17" />C. EOQ ÷ 2</label>
+        <label class="option"><input type="radio" name="q17" />D. Holding cost × lead time</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: A</strong><br />
+        ROP = average demand during lead time, plus safety stock when there is variability. It triggers a new order before stock runs out.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. Safety stock is primarily held to protect against:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. Predictable, constant demand</label>
+        <label class="option"><input type="radio" name="q18" />B. Uncertainty in demand and/or lead time</label>
+        <label class="option"><input type="radio" name="q18" />C. Falling interest rates</label>
+        <label class="option"><input type="radio" name="q18" />D. Excess warehouse space</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: B</strong><br />
+        Safety stock buffers against stockouts caused by demand or lead-time variability, set by the desired service level. Higher service levels require more safety stock.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. ABC analysis of inventory classifies items based on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. Physical size only</label>
+        <label class="option"><input type="radio" name="q19" />B. Annual consumption value, focusing tight control on high-value "A" items</label>
+        <label class="option"><input type="radio" name="q19" />C. Alphabetical order of part names</label>
+        <label class="option"><input type="radio" name="q19" />D. Supplier location</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: B</strong><br />
+        ABC applies Pareto logic: a few "A" items account for most value and warrant strict control, while "C" items get looser control. It optimizes managerial attention.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. Total Quality Management (TQM) is best described as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. Inspection by a separate quality department at the end of the line</label>
+        <label class="option"><input type="radio" name="q20" />B. An organization-wide philosophy of continuous improvement and customer focus involving everyone</label>
+        <label class="option"><input type="radio" name="q20" />C. A one-time audit</label>
+        <label class="option"><input type="radio" name="q20" />D. A financial reporting standard</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: B</strong><br />
+        TQM embeds quality into every process and engages all employees, emphasizing prevention over inspection. Customer satisfaction and continuous improvement (kaizen) are central.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. The "theory of constraints" (Goldratt) argues that throughput is governed by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. The fastest resource in the system</label>
+        <label class="option"><input type="radio" name="q21" />B. The system's bottleneck (constraint), which must be exploited and elevated</label>
+        <label class="option"><input type="radio" name="q21" />C. Total headcount only</label>
+        <label class="option"><input type="radio" name="q21" />D. Marketing spend</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: B</strong><br />
+        TOC focuses improvement on the constraint because non-bottleneck improvements don't raise throughput. The five focusing steps identify, exploit, subordinate, elevate, and repeat.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. "Poka-yoke" in operations refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. A scheduling algorithm</label>
+        <label class="option"><input type="radio" name="q22" />B. Mistake-proofing devices/methods that prevent or detect errors at the source</label>
+        <label class="option"><input type="radio" name="q22" />C. A pricing model</label>
+        <label class="option"><input type="radio" name="q22" />D. A type of warehouse</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: B</strong><br />
+        Poka-yoke designs processes so errors are hard to make or are caught immediately (e.g., USB connectors, fixtures). It supports zero-defect goals.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. Capacity utilization is calculated as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. Design capacity ÷ actual output</label>
+        <label class="option"><input type="radio" name="q23" />B. Actual output ÷ design (or effective) capacity</label>
+        <label class="option"><input type="radio" name="q23" />C. Idle time ÷ total time</label>
+        <label class="option"><input type="radio" name="q23" />D. Defects ÷ total units</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: B</strong><br />
+        Utilization = actual output / design capacity; efficiency = actual output / effective capacity. Both gauge how fully capacity is being used.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. Assertion (A): A level production strategy can reduce hiring and firing costs.<br />Reason (R): It keeps output constant and absorbs demand fluctuations through inventory and backorders.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q24" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q24" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q24" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: A</strong><br />
+        A stable workforce avoids hire/fire churn, and the reason correctly explains how constant output with inventory buffers achieves this. The trade-off is higher inventory carrying cost.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. The forecasting technique that gives more weight to recent observations and less to older ones is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Simple moving average</label>
+        <label class="option"><input type="radio" name="q25" />B. Exponential smoothing</label>
+        <label class="option"><input type="radio" name="q25" />C. Naive forecast</label>
+        <label class="option"><input type="radio" name="q25" />D. Delphi method</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: B</strong><br />
+        Exponential smoothing weights observations by a smoothing constant α, emphasizing recent data. A higher α makes the forecast more responsive to recent changes.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. Forecast accuracy is commonly measured by Mean Absolute Deviation (MAD), which is the average of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. Squared forecast errors</label>
+        <label class="option"><input type="radio" name="q26" />B. Absolute values of forecast errors</label>
+        <label class="option"><input type="radio" name="q26" />C. Forecast values</label>
+        <label class="option"><input type="radio" name="q26" />D. Actual demand values</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: B</strong><br />
+        MAD averages the absolute errors, treating positive and negative deviations equally. MSE squares errors (penalizing large ones more), and MAPE expresses error in percentage terms.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. In 2024–2026, "supply chain resilience" became a strategic priority mainly because:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. Globalization removed all disruption risk</label>
+        <label class="option"><input type="radio" name="q27" />B. Pandemics, geopolitical tensions, and shocks exposed the fragility of lean, single-source chains</label>
+        <label class="option"><input type="radio" name="q27" />C. Inventory costs fell to zero</label>
+        <label class="option"><input type="radio" name="q27" />D. Demand became perfectly predictable</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: B</strong><br />
+        Recent disruptions drove firms toward diversification, near/friend-shoring, dual sourcing, and buffer capacity. Resilience now balances efficiency with risk mitigation ("just-in-case" alongside JIT).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. Sales and Operations Planning (S&amp;OP) primarily aims to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Replace financial accounting</label>
+        <label class="option"><input type="radio" name="q28" />B. Align demand, supply, and financial plans across functions into one integrated plan</label>
+        <label class="option"><input type="radio" name="q28" />C. Schedule individual machines hourly</label>
+        <label class="option"><input type="radio" name="q28" />D. Set product prices only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: B</strong><br />
+        S&amp;OP is a cross-functional process balancing demand and supply at an aggregate level, linking strategy to execution. It improves coordination between sales, operations, and finance.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. The "house of quality" is a tool used in:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. Quality Function Deployment (QFD) to translate customer needs into design requirements</label>
+        <label class="option"><input type="radio" name="q29" />B. Inventory classification</label>
+        <label class="option"><input type="radio" name="q29" />C. Capacity planning</label>
+        <label class="option"><input type="radio" name="q29" />D. Payroll processing</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: A</strong><br />
+        QFD's house of quality maps "voice of the customer" to technical specifications, ensuring design reflects real needs. It links what customers want to how the firm delivers it.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. Match the layout types with their best-fit context:<br />List I: (P) Process layout, (Q) Product layout, (R) Fixed-position layout, (S) Cellular layout<br />List II: (1) Large immovable product (ship, building), (2) High-volume standardized line, (3) Job shop with varied products, (4) Group of dissimilar machines for a part family</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. P-3, Q-2, R-1, S-4</label>
+        <label class="option"><input type="radio" name="q30" />B. P-2, Q-3, R-1, S-4</label>
+        <label class="option"><input type="radio" name="q30" />C. P-3, Q-1, R-2, S-4</label>
+        <label class="option"><input type="radio" name="q30" />D. P-4, Q-2, R-1, S-3</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: A</strong><br />
+        Process = job shop, product = high-volume line, fixed-position = large immovable product, cellular = part-family cells. Option B wrongly swaps process and product layouts.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. Value stream mapping (VSM) is used in lean to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. Visualize material and information flows to identify and remove waste</label>
+        <label class="option"><input type="radio" name="q31" />B. Compute the cost of capital</label>
+        <label class="option"><input type="radio" name="q31" />C. Design marketing campaigns</label>
+        <label class="option"><input type="radio" name="q31" />D. Forecast exchange rates</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: A</strong><br />
+        VSM maps the current state of flows to expose non-value-adding steps, then designs a leaner future state. It targets lead-time and waste reduction.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. "Takt time" represents:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. The total project duration</label>
+        <label class="option"><input type="radio" name="q32" />B. The pace of production needed to meet customer demand (available time ÷ demand)</label>
+        <label class="option"><input type="radio" name="q32" />C. The reorder point</label>
+        <label class="option"><input type="radio" name="q32" />D. The defect rate</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: B</strong><br />
+        Takt time = available production time / customer demand, setting the rhythm at which units must be completed. Aligning cycle time to takt time avoids over- or under-production.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. Concurrent engineering improves product development by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Performing all stages strictly in sequence</label>
+        <label class="option"><input type="radio" name="q33" />B. Overlapping design, engineering, and manufacturing planning to cut time-to-market</label>
+        <label class="option"><input type="radio" name="q33" />C. Eliminating cross-functional teams</label>
+        <label class="option"><input type="radio" name="q33" />D. Delaying manufacturing input until the end</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: B</strong><br />
+        Concurrent (simultaneous) engineering runs activities in parallel with early manufacturing involvement, reducing rework and launch time. It contrasts with sequential "over-the-wall" development.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. In queuing theory, increasing the server utilization toward 100% generally causes:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. Waiting times to fall to zero</label>
+        <label class="option"><input type="radio" name="q34" />B. Waiting times to rise sharply (nonlinearly)</label>
+        <label class="option"><input type="radio" name="q34" />C. No change in waiting times</label>
+        <label class="option"><input type="radio" name="q34" />D. Demand to disappear</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: B</strong><br />
+        As utilization approaches 1, queue length and waiting time grow nonlinearly due to variability. This is why high-variability systems keep utilization below 100% to maintain service.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. The "5S" workplace methodology stands for Sort, Set in order, Shine, Standardize, and:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Sustain</label>
+        <label class="option"><input type="radio" name="q35" />B. Sell</label>
+        <label class="option"><input type="radio" name="q35" />C. Schedule</label>
+        <label class="option"><input type="radio" name="q35" />D. Source</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: A</strong><br />
+        The fifth S is Sustain (shitsuke) — maintaining the discipline of the first four. 5S creates an organized, efficient, and safe workplace as a lean foundation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. A "pull" production system differs from a "push" system in that pull:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. Produces based on forecasts pushed downstream regardless of demand</label>
+        <label class="option"><input type="radio" name="q36" />B. Produces only in response to actual downstream demand signals</label>
+        <label class="option"><input type="radio" name="q36" />C. Always builds maximum inventory</label>
+        <label class="option"><input type="radio" name="q36" />D. Ignores customer orders</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: B</strong><br />
+        Pull systems (e.g., kanban) make only what is consumed, reducing inventory and overproduction. Push systems produce to forecast and schedule, risking excess stock.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. Overall Equipment Effectiveness (OEE) is the product of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. Availability × Performance × Quality</label>
+        <label class="option"><input type="radio" name="q37" />B. Cost × Time × Volume</label>
+        <label class="option"><input type="radio" name="q37" />C. Demand × Lead time × Price</label>
+        <label class="option"><input type="radio" name="q37" />D. Sales × Margin × Turnover</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: A</strong><br />
+        OEE = Availability × Performance × Quality, capturing equipment downtime, speed losses, and defects. It is a core metric in Total Productive Maintenance (TPM).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. The main purpose of "design for manufacturability" (DFM) is to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. Make products harder to produce</label>
+        <label class="option"><input type="radio" name="q38" />B. Simplify product design so it is easier, cheaper, and more reliable to manufacture</label>
+        <label class="option"><input type="radio" name="q38" />C. Increase the number of components</label>
+        <label class="option"><input type="radio" name="q38" />D. Ignore production constraints</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: B</strong><br />
+        DFM reduces part counts and complexity early in design, lowering cost and defects downstream. It reflects the principle that most cost is locked in at the design stage.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. "Vendor-managed inventory" (VMI) shifts the responsibility for replenishment decisions to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. The customer alone</label>
+        <label class="option"><input type="radio" name="q39" />B. The supplier, who monitors and replenishes the customer's stock</label>
+        <label class="option"><input type="radio" name="q39" />C. A government agency</label>
+        <label class="option"><input type="radio" name="q39" />D. The end consumer</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: B</strong><br />
+        Under VMI the supplier manages inventory levels at the buyer's location using shared data, reducing stockouts and the bullwhip effect. It requires trust and information sharing.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. In maintenance management, "predictive maintenance" relies on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Running equipment until it fails</label>
+        <label class="option"><input type="radio" name="q40" />B. Condition-monitoring data and analytics to service equipment just before likely failure</label>
+        <label class="option"><input type="radio" name="q40" />C. Fixed calendar-based servicing regardless of condition</label>
+        <label class="option"><input type="radio" name="q40" />D. Never servicing equipment</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: B</strong><br />
+        Predictive maintenance uses sensors, IoT, and analytics to anticipate failures, minimizing both downtime and unnecessary servicing. It is more efficient than purely reactive or time-based approaches.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. The "order qualifier" versus "order winner" distinction (Hill) means an order winner is a criterion that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. Merely lets a firm be considered by customers</label>
+        <label class="option"><input type="radio" name="q41" />B. Directly and decisively wins the customer's order over competitors</label>
+        <label class="option"><input type="radio" name="q41" />C. Is irrelevant to customers</label>
+        <label class="option"><input type="radio" name="q41" />D. Only applies to internal operations</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: B</strong><br />
+        Order qualifiers are minimum thresholds to compete; order winners are the factors that clinch the sale (e.g., price, speed, quality). Operations strategy should prioritize the order winners.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. Assertion (A): Increasing batch size can reduce setup costs per unit but increases inventory.<br />Reason (R): Larger batches spread fixed setup costs over more units while raising average inventory held.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q42" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q42" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q42" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: A</strong><br />
+        Larger batches dilute setup cost per unit but build more inventory, exactly the trade-off the reason describes. Reducing setup times (SMED) is the lean way to allow smaller economical batches.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. Single-Minute Exchange of Die (SMED) aims to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Increase changeover/setup times</label>
+        <label class="option"><input type="radio" name="q43" />B. Drastically reduce setup/changeover times to enable smaller batches and flexibility</label>
+        <label class="option"><input type="radio" name="q43" />C. Eliminate the need for products</label>
+        <label class="option"><input type="radio" name="q43" />D. Raise inventory levels</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: B</strong><br />
+        SMED (Shingo) converts internal setup steps to external ones to cut changeover time to single-digit minutes. Faster setups make small-lot, high-mix production economical.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. The main benefit of "postponement" (delayed differentiation) in supply chains is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. Customizing products as early as possible</label>
+        <label class="option"><input type="radio" name="q44" />B. Keeping products generic until late in the chain to improve flexibility and reduce forecast risk</label>
+        <label class="option"><input type="radio" name="q44" />C. Eliminating all inventory</label>
+        <label class="option"><input type="radio" name="q44" />D. Increasing the number of SKUs held in finished form</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: B</strong><br />
+        Postponement holds inventory in generic form and customizes near demand, pooling risk and improving responsiveness. It reduces the cost of forecast errors across variants.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. Green/sustainable operations increasingly emphasize the "circular economy," which focuses on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Linear take-make-dispose models</label>
+        <label class="option"><input type="radio" name="q45" />B. Reducing, reusing, recycling, and remanufacturing to keep resources in use longer</label>
+        <label class="option"><input type="radio" name="q45" />C. Maximizing single-use products</label>
+        <label class="option"><input type="radio" name="q45" />D. Ignoring product end-of-life</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: B</strong><br />
+        Circular economy designs out waste and keeps materials circulating via reuse, repair, and remanufacturing. It aligns operations with sustainability and tightening environmental regulation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. The transportation method (in linear programming) is used to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Schedule employee shifts</label>
+        <label class="option"><input type="radio" name="q46" />B. Minimize total shipping cost from multiple sources to multiple destinations</label>
+        <label class="option"><input type="radio" name="q46" />C. Forecast demand</label>
+        <label class="option"><input type="radio" name="q46" />D. Design product layouts</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: B</strong><br />
+        The transportation model allocates supply from origins to destinations at minimum cost, using methods like NWCM, least-cost, or VAM for an initial solution. MODI/stepping-stone optimizes it.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. In scheduling, the "shortest processing time" (SPT) priority rule tends to minimize:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. Maximum lateness only</label>
+        <label class="option"><input type="radio" name="q47" />B. Average flow time and average number of jobs in the system</label>
+        <label class="option"><input type="radio" name="q47" />C. Total setup cost only</label>
+        <label class="option"><input type="radio" name="q47" />D. Machine maintenance time</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: B</strong><br />
+        SPT minimizes mean flow time and average WIP by clearing short jobs first. However, it can delay long jobs excessively, so it is not best for due-date adherence.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. "Digital twin" technology in operations refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. A backup paper record</label>
+        <label class="option"><input type="radio" name="q48" />B. A virtual real-time replica of a physical asset/process used for simulation and optimization</label>
+        <label class="option"><input type="radio" name="q48" />C. Two identical factories</label>
+        <label class="option"><input type="radio" name="q48" />D. A duplicate employee roster</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: B</strong><br />
+        A digital twin mirrors a physical system using live data, enabling what-if analysis, predictive maintenance, and process optimization. It is a key Industry 4.0 capability.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. Match the inventory/operations terms:<br />List I: (P) Cycle stock, (Q) Safety stock, (R) Pipeline (in-transit) stock, (S) Anticipation stock<br />List II: (1) Held for expected future demand surges/seasonality, (2) Buffer against uncertainty, (3) Inventory in transit between locations, (4) Stock from normal order quantities</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. P-4, Q-2, R-3, S-1</label>
+        <label class="option"><input type="radio" name="q49" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q49" />C. P-4, Q-3, R-2, S-1</label>
+        <label class="option"><input type="radio" name="q49" />D. P-2, Q-4, R-3, S-1</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: A</strong><br />
+        Cycle stock = normal order quantities, safety stock = uncertainty buffer, pipeline = in-transit, anticipation = seasonal/surge. Option C wrongly swaps safety and pipeline stock.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. The use of advanced analytics and AI in operations in 2024–2026 most directly improves:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Only marketing slogans</label>
+        <label class="option"><input type="radio" name="q50" />B. Demand forecasting, predictive maintenance, and real-time supply chain visibility</label>
+        <label class="option"><input type="radio" name="q50" />C. The need for more manual paperwork</label>
+        <label class="option"><input type="radio" name="q50" />D. Random, ungoverned decision-making</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: B</strong><br />
+        AI/analytics sharpen forecasts, anticipate equipment failures, and provide end-to-end visibility for faster, data-driven decisions. These capabilities underpin resilient, efficient modern operations.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Management (Paper 2) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

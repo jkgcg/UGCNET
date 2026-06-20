@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Management (Paper 2) Practice - Human Resource Management</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --border: #dbe4ee;
+      --ok-bg: #ecfdf5;
+      --ok-border: #a7f3d0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 28px auto;
+      padding: 0 16px 28px;
+    }
+
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.3rem;
+      color: #0b3c5d;
+    }
+
+    .sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .question-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .q-title {
+      margin: 0 0 12px;
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .options {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    label.option {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      border: 1px solid #e5edf6;
+      border-radius: 8px;
+      padding: 10px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    label.option:hover {
+      background: #f8fbff;
+    }
+
+    .answer-box {
+      display: none;
+      border: 1px solid var(--ok-border);
+      background: var(--ok-bg);
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-top: 10px;
+      font-size: 0.95rem;
+    }
+
+    .answer-box strong {
+      color: #065f46;
+    }
+
+    .toggle-btn {
+      border: none;
+      background: var(--primary);
+      color: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+
+    .toggle-btn:hover {
+      background: var(--primary-dark);
+    }
+
+    footer {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        margin-top: 16px;
+      }
+      .question-card {
+        padding: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Management (Paper 2) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Human Resource Management | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Strategic HRM &amp; HR planning, job analysis/design &amp; competency mapping, recruitment &amp; selection (reliability/validity), training &amp; development (ADDIE, evaluation - Kirkpatrick), performance appraisal methods &amp; errors (360-degree, BARS, halo/leniency), compensation &amp; reward (job evaluation, incentives), industrial relations &amp; trade unions, employee engagement &amp; retention, HR metrics/analytics, labour laws (Industrial Relations/Wages/Social Security/OSH Codes), and recent themes: hybrid work, gig workforce, HR analytics &amp; AI in hiring, DEI, and well-being.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. Which sequence best reflects the strategic human resource management process in a dynamic business environment?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. Environmental scanning -> HR implementation -> HR vision -> Evaluation</label>
+        <label class="option"><input type="radio" name="q1" />B. HR mission and goals -> HR strategy formulation -> HR implementation -> HR evaluation and control</label>
+        <label class="option"><input type="radio" name="q1" />C. HR budgeting -> HR policy communication -> Corporate strategy -> HR metrics</label>
+        <label class="option"><input type="radio" name="q1" />D. Job analysis -> Selection -> Training -> Corporate strategy alignment</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1">
+        <strong>Correct Answer: B</strong><br />
+        SHRM starts with defining HR mission/goals aligned to business goals, followed by strategy formulation, implementation, and control. Option D is an operational HR sequence, not the full strategic cycle.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. A company wants to reduce first-year attrition among graduate hires. Which intervention is most consistent with realistic job preview theory?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. Provide only aspirational employer branding during campus recruitment</label>
+        <label class="option"><input type="radio" name="q2" />B. Share balanced role expectations, stress points, and growth pathways before joining</label>
+        <label class="option"><input type="radio" name="q2" />C. Delay role clarity until post-probation evaluation</label>
+        <label class="option"><input type="radio" name="q2" />D. Use compensation as the sole retention lever for first-year hires</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2">
+        <strong>Correct Answer: B</strong><br />
+        Realistic job preview reduces expectation mismatch by communicating both positives and challenges before entry. Option A may attract candidates but often increases turnover due to inflated expectations.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. In competency mapping, behavioral event interviews are primarily used to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. Estimate wage differentials across industries</label>
+        <label class="option"><input type="radio" name="q3" />B. Identify deep-level competencies associated with superior performance</label>
+        <label class="option"><input type="radio" name="q3" />C. Determine legal compliance for labor contracts</label>
+        <label class="option"><input type="radio" name="q3" />D. Replace all psychometric tools in recruitment</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3">
+        <strong>Correct Answer: B</strong><br />
+        Behavioral event interviews capture critical incidents and reveal competencies that distinguish high performers. Option D is incorrect because BEI complements, not replaces, other validated assessment tools.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. Assertion (A): In a forced distribution appraisal system, inter-rater consistency may improve.<br />Reason (R): The method compels managers to differentiate relative performance across a fixed curve.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q4" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q4" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q4" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4">
+        <strong>Correct Answer: A</strong><br />
+        Forced distribution enforces differentiation and reduces central tendency bias, often raising rating consistency across managers. However, it may still create perceived unfairness when teams are uniformly strong.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. Match the following HR analytics terms with their most appropriate description:<br />
+      List I: (P) Descriptive analytics, (Q) Diagnostic analytics, (R) Predictive analytics, (S) Prescriptive analytics<br />
+      List II: (1) What is likely to happen? (2) Why did it happen? (3) What should we do? (4) What has happened?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. P-4, Q-2, R-1, S-3</label>
+        <label class="option"><input type="radio" name="q5" />B. P-2, Q-4, R-3, S-1</label>
+        <label class="option"><input type="radio" name="q5" />C. P-1, Q-3, R-2, S-4</label>
+        <label class="option"><input type="radio" name="q5" />D. P-4, Q-1, R-2, S-3</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5">
+        <strong>Correct Answer: A</strong><br />
+        Descriptive asks what happened, diagnostic asks why, predictive estimates what is likely, and prescriptive suggests actions. Option D incorrectly swaps diagnostic and predictive roles.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. Which one best captures the distinction between training and development?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. Training is future-focused while development is present-task focused</label>
+        <label class="option"><input type="radio" name="q6" />B. Training addresses current job skill gaps; development builds long-term managerial capability</label>
+        <label class="option"><input type="radio" name="q6" />C. Training is for executives only; development is for non-managerial employees</label>
+        <label class="option"><input type="radio" name="q6" />D. There is no practical distinction in modern organizations</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6">
+        <strong>Correct Answer: B</strong><br />
+        Training is usually role-specific and immediate, whereas development is broader and future-oriented. Option A reverses this distinction and is therefore incorrect.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. A start-up uses a skill-based pay system instead of job-based pay. The most likely strategic advantage is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. Reduced need for workforce flexibility</label>
+        <label class="option"><input type="radio" name="q7" />B. Incentivizing multi-skilling and internal mobility</label>
+        <label class="option"><input type="radio" name="q7" />C. Complete elimination of performance appraisal</label>
+        <label class="option"><input type="radio" name="q7" />D. Guaranteed lower labor cost per unit output</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7">
+        <strong>Correct Answer: B</strong><br />
+        Skill-based pay rewards capability breadth, improving flexibility and redeployment. Option D is too absolute; multi-skilling can raise capability but not always reduce immediate labor cost.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. Under Herzberg's two-factor theory, which of the following is most likely a motivator (not merely a hygiene factor)?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Company policy clarity</label>
+        <label class="option"><input type="radio" name="q8" />B. Supervisory quality</label>
+        <label class="option"><input type="radio" name="q8" />C. Achievement and recognition</label>
+        <label class="option"><input type="radio" name="q8" />D. Working conditions</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8">
+        <strong>Correct Answer: C</strong><br />
+        Herzberg classified achievement and recognition as motivators that create satisfaction. Policy and working conditions are hygiene factors that prevent dissatisfaction but do not sustain high motivation.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. Which metric is most suitable for evaluating quality of hire after six months?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. Number of applicants per vacancy</label>
+        <label class="option"><input type="radio" name="q9" />B. Cost per hire only</label>
+        <label class="option"><input type="radio" name="q9" />C. New hire performance rating, retention, and hiring manager satisfaction composite</label>
+        <label class="option"><input type="radio" name="q9" />D. Percentage of offers accepted by candidates</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9">
+        <strong>Correct Answer: C</strong><br />
+        Quality of hire is multidimensional and is best measured through performance, retention, and stakeholder satisfaction. Option D reflects offer process success, not downstream hire quality.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. Assertion (A): 360-degree feedback is generally more effective for developmental purposes than for direct pay decisions.<br />Reason (R): Multi-source feedback can carry perception biases that make high-stakes compensation linkage contentious.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q10" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q10" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q10" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10">
+        <strong>Correct Answer: A</strong><br />
+        360-degree systems are designed to build self-awareness and leadership growth, not primarily to determine salary outcomes. Bias and anonymity concerns make direct compensation linkage risky.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. In expectancy theory, effort will remain low when employees believe that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. High performance may not lead to valued rewards</label>
+        <label class="option"><input type="radio" name="q11" />B. Rewards are distributed equally regardless of performance</label>
+        <label class="option"><input type="radio" name="q11" />C. Their effort cannot improve performance due to inadequate resources</label>
+        <label class="option"><input type="radio" name="q11" />D. Any one of the above expectancy chain failures occurs</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11">
+        <strong>Correct Answer: D</strong><br />
+        Expectancy, instrumentality, and valence must all be reasonably strong to sustain effort. Failure in any one link weakens motivation; options A-C each represent one such failure.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. Which practice best supports DEI outcomes without violating merit principles in hiring?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. Eliminating structured interviews to reduce process rigidity</label>
+        <label class="option"><input type="radio" name="q12" />B. Blind screening plus competency-based scoring rubrics</label>
+        <label class="option"><input type="radio" name="q12" />C. Reserving all leadership roles for internal referrals</label>
+        <label class="option"><input type="radio" name="q12" />D. Evaluating candidates only on cultural similarity with the panel</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12">
+        <strong>Correct Answer: B</strong><br />
+        Blind screening and structured rubrics reduce irrelevant biases while preserving merit-based evaluation. Option D reinforces homogeneity bias and weakens diversity goals.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. In the context of hybrid work (2023-2026), an outcome-based performance system primarily shifts managerial focus from:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. Deliverables to desk-time monitoring</label>
+        <label class="option"><input type="radio" name="q13" />B. Presence metrics to measurable outputs and milestones</label>
+        <label class="option"><input type="radio" name="q13" />C. Team objectives to individual attendance tracking only</label>
+        <label class="option"><input type="radio" name="q13" />D. KPI governance to subjective manager impressions</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13">
+        <strong>Correct Answer: B</strong><br />
+        Hybrid environments reward systems that assess outcomes and accountability rather than visibility. Option A is the opposite of the trend and tends to reduce trust and engagement.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. AI-enabled recruitment tools are most likely to remain legally and ethically defensible when organizations:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. Treat algorithm scores as final and non-reviewable</label>
+        <label class="option"><input type="radio" name="q14" />B. Conduct periodic bias audits and retain human oversight in final decisions</label>
+        <label class="option"><input type="radio" name="q14" />C. Avoid documenting model criteria to protect proprietary advantage</label>
+        <label class="option"><input type="radio" name="q14" />D. Use facial analysis as a mandatory predictor of personality fit</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14">
+        <strong>Correct Answer: B</strong><br />
+        Responsible AI hiring requires auditability, fairness checks, and accountable human decision-making. Option A creates opaque automation risk and weakens procedural justice.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. Match the following with the most suitable intervention in contemporary HR practice:<br />
+      List I: (P) Quiet quitting signals, (Q) Skills obsolescence risk, (R) Internal talent drain, (S) Burnout in hybrid teams<br />
+      List II: (1) Career lattice and internal gig marketplace, (2) Workload redesign and meeting hygiene, (3) Role clarity and meaningful goal setting, (4) Continuous reskilling pathways</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. P-3, Q-4, R-1, S-2</label>
+        <label class="option"><input type="radio" name="q15" />B. P-4, Q-1, R-3, S-2</label>
+        <label class="option"><input type="radio" name="q15" />C. P-2, Q-3, R-4, S-1</label>
+        <label class="option"><input type="radio" name="q15" />D. P-1, Q-2, R-3, S-4</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15">
+        <strong>Correct Answer: A</strong><br />
+        Quiet quitting often reflects low role meaning (P-3), skill obsolescence needs reskilling (Q-4), talent drain needs internal mobility (R-1), and burnout needs workload redesign (S-2). Option B mismatches these diagnostic links.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. Assertion (A): Skills-first hiring has gained traction in recent HR practice.<br />Reason (R): Organizations facing digital transformation need role-ready capability even when traditional degree filters are relaxed.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q16" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q16" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q16" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16">
+        <strong>Correct Answer: A</strong><br />
+        Skills-first models are increasingly used to widen talent pools and fill capability gaps faster. The reason correctly explains why firms reduce over-reliance on degree-based screening.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. Under the Human Capital ROI approach, which interpretation is most appropriate?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. It measures only total payroll growth year-on-year</label>
+        <label class="option"><input type="radio" name="q17" />B. It evaluates value created per rupee invested in people costs</label>
+        <label class="option"><input type="radio" name="q17" />C. It is identical to employee satisfaction score</label>
+        <label class="option"><input type="radio" name="q17" />D. It excludes operating expenses other than wages from analysis</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17">
+        <strong>Correct Answer: B</strong><br />
+        Human Capital ROI links organizational returns to investment in employee compensation and benefits. Option A is merely a cost movement indicator, not a productivity-return metric.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. Which statement is most accurate regarding grievance handling in industrial relations?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. Informal complaints should be ignored until collective action begins</label>
+        <label class="option"><input type="radio" name="q18" />B. A time-bound multi-step grievance process improves trust and reduces escalation</label>
+        <label class="option"><input type="radio" name="q18" />C. Grievance systems are relevant only in unionized organizations</label>
+        <label class="option"><input type="radio" name="q18" />D. Grievance redressal should be handled exclusively by line managers without HR involvement</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18">
+        <strong>Correct Answer: B</strong><br />
+        Effective grievance systems define levels, timelines, and appeal routes, which reduces conflict escalation. Option C is wrong because grievance mechanisms matter in both union and non-union contexts.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. A variable pay plan tied only to short-term sales can create which compensation risk?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. Stronger long-term customer relationship behavior by default</label>
+        <label class="option"><input type="radio" name="q19" />B. Balanced scorecard alignment across financial and non-financial goals</label>
+        <label class="option"><input type="radio" name="q19" />C. Goal displacement and neglect of quality or compliance indicators</label>
+        <label class="option"><input type="radio" name="q19" />D. Elimination of unethical selling pressure</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19">
+        <strong>Correct Answer: C</strong><br />
+        Overweighting short-term sales incentives can distort behavior and undercut quality, risk, and customer trust. Option B is desirable but requires broader KPI design, not single-metric incentives.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. In many ESG-linked executive compensation designs (2023 onward), which approach is most defensible?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. Use vague sustainability narratives without measurable targets</label>
+        <label class="option"><input type="radio" name="q20" />B. Link a defined compensation component to auditable ESG metrics with governance oversight</label>
+        <label class="option"><input type="radio" name="q20" />C. Replace all financial metrics with ESG metrics</label>
+        <label class="option"><input type="radio" name="q20" />D. Keep ESG targets confidential from shareholders and employees</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20">
+        <strong>Correct Answer: B</strong><br />
+        Best practice is calibrated ESG linkage with clear definitions, audit trails, and board-level oversight. Option A lacks measurability and may be viewed as symbolic rather than performance-linked.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. Which leadership pipeline practice best strengthens succession depth in volatile markets?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. Rely exclusively on external lateral hiring for senior roles</label>
+        <label class="option"><input type="radio" name="q21" />B. Build critical-role succession slates with readiness levels and targeted development plans</label>
+        <label class="option"><input type="radio" name="q21" />C. Limit succession planning to annual HR compliance reporting</label>
+        <label class="option"><input type="radio" name="q21" />D. Nominate successors only after leader exit</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21">
+        <strong>Correct Answer: B</strong><br />
+        Robust succession planning identifies critical roles, bench strength, and readiness progression with focused development. Option D is reactive and increases continuity risk.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. Assertion (A): Continuous listening platforms (pulse surveys) are replacing annual engagement surveys in many firms.<br />Reason (R): Rapid feedback loops support agile interventions on manager behavior, workload, and wellbeing.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q22" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q22" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q22" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22">
+        <strong>Correct Answer: A</strong><br />
+        Continuous listening gained momentum because it captures sentiment changes quickly and enables timely management action. Annual-only surveys often delay response and reduce practical value.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. In employer branding analytics, which indicator best reflects candidate experience quality?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. Candidate Net Promoter Score (cNPS) post recruitment cycle</label>
+        <label class="option"><input type="radio" name="q23" />B. Number of job advertisements released per quarter</label>
+        <label class="option"><input type="radio" name="q23" />C. Office floor area per employee</label>
+        <label class="option"><input type="radio" name="q23" />D. Share capital turnover ratio</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23">
+        <strong>Correct Answer: A</strong><br />
+        cNPS directly captures candidate willingness to recommend the hiring process and brand experience. Option B is an activity metric, not an experience-quality outcome.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. Which is the strongest rationale for integrating people analytics with business analytics dashboards?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. To isolate HR from strategic decision forums</label>
+        <label class="option"><input type="radio" name="q24" />B. To connect workforce indicators (attrition, capability, engagement) with productivity and profitability outcomes</label>
+        <label class="option"><input type="radio" name="q24" />C. To eliminate the need for leadership judgment</label>
+        <label class="option"><input type="radio" name="q24" />D. To reduce data governance obligations</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24">
+        <strong>Correct Answer: B</strong><br />
+        Integrated dashboards enable evidence-based links between people decisions and business results. Option C is flawed because analytics supports but does not replace managerial judgment.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. Which recent HR governance trend is most aligned with responsible use of employee monitoring technologies?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Silent deployment without communication to avoid resistance</label>
+        <label class="option"><input type="radio" name="q25" />B. Purpose limitation, transparency, proportionality, and data minimization</label>
+        <label class="option"><input type="radio" name="q25" />C. Storing all behavioral data indefinitely for potential future use</label>
+        <label class="option"><input type="radio" name="q25" />D. Using surveillance outputs as the sole basis for termination decisions</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25">
+        <strong>Correct Answer: B</strong><br />
+        Responsible monitoring frameworks emphasize lawful purpose, clear disclosure, minimal collection, and proportional use. Option A undermines trust and creates significant ethical and legal exposure.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. In competency-based interviewing, which question format has the highest predictive relevance?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. Hypothetical personality questions without context</label>
+        <label class="option"><input type="radio" name="q26" />B. Past behavior questions linked to role-critical competencies</label>
+        <label class="option"><input type="radio" name="q26" />C. Unstructured casual conversation only</label>
+        <label class="option"><input type="radio" name="q26" />D. Questions focused only on academic grades</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26">
+        <strong>Correct Answer: B</strong><br />
+        Past behavior is a stronger predictor of future behavior when mapped to target competencies. Option C may build rapport but gives inconsistent predictive evidence.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. Which statement best reflects the strategic use of workforce planning?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. It is limited to annual headcount approvals</label>
+        <label class="option"><input type="radio" name="q27" />B. It aligns future talent supply-demand with business strategy scenarios</label>
+        <label class="option"><input type="radio" name="q27" />C. It replaces succession planning entirely</label>
+        <label class="option"><input type="radio" name="q27" />D. It focuses only on layoffs during downturns</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27">
+        <strong>Correct Answer: B</strong><br />
+        Strategic workforce planning anticipates talent requirements under business growth and risk scenarios. Option A is administrative, not strategic.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. Assertion (A): Structured onboarding improves time-to-productivity and retention.<br />Reason (R): Early role clarity, social integration, and support reduce uncertainty and withdrawal.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q28" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q28" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q28" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28">
+        <strong>Correct Answer: A</strong><br />
+        Effective onboarding reduces ambiguity and accelerates role contribution through structured support. The reason directly explains the mechanism.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. Match the following talent concepts with the best definition:<br />
+      List I: (P) Potential, (Q) Performance, (R) Readiness, (S) Flight risk<br />
+      List II: (1) Probability of leaving, (2) Capacity to handle future complexity, (3) Current output against goals, (4) Ability to assume target role within a defined timeframe</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. P-2, Q-3, R-4, S-1</label>
+        <label class="option"><input type="radio" name="q29" />B. P-3, Q-2, R-4, S-1</label>
+        <label class="option"><input type="radio" name="q29" />C. P-2, Q-4, R-3, S-1</label>
+        <label class="option"><input type="radio" name="q29" />D. P-4, Q-3, R-2, S-1</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29">
+        <strong>Correct Answer: A</strong><br />
+        Potential concerns future capacity, performance is current delivery, readiness is role-time fit, and flight risk is attrition likelihood. Option B swaps potential and performance.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. Which compensation design best supports both fairness and external competitiveness?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. Flat pay without role evaluation or market reference</label>
+        <label class="option"><input type="radio" name="q30" />B. Job architecture with pay bands benchmarked to market percentiles</label>
+        <label class="option"><input type="radio" name="q30" />C. Negotiated pay based only on manager discretion</label>
+        <label class="option"><input type="radio" name="q30" />D. Variable pay with no fixed component</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30">
+        <strong>Correct Answer: B</strong><br />
+        Pay structures grounded in role architecture and market benchmarking improve internal equity and external alignment. Option C increases inconsistency risk.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. A learning program is evaluated using Kirkpatrick's model. "Behavior" level asks whether:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. Participants liked the program</label>
+        <label class="option"><input type="radio" name="q31" />B. Participants acquired knowledge in classroom tests</label>
+        <label class="option"><input type="radio" name="q31" />C. Learning is applied on the job</label>
+        <label class="option"><input type="radio" name="q31" />D. The program delivered financial ROI</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31">
+        <strong>Correct Answer: C</strong><br />
+        Kirkpatrick Level 3 evaluates behavior transfer in workplace settings. Option A is Level 1 reaction and Option B is Level 2 learning.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. In 2024-2026 HR practice, what is the main rationale for internal talent marketplaces?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. To replace managers completely in staffing decisions</label>
+        <label class="option"><input type="radio" name="q32" />B. To match projects with skills dynamically and retain capability internally</label>
+        <label class="option"><input type="radio" name="q32" />C. To eliminate need for external hiring in all situations</label>
+        <label class="option"><input type="radio" name="q32" />D. To reduce transparency in career movement</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32">
+        <strong>Correct Answer: B</strong><br />
+        Internal marketplaces improve skill visibility, mobility, and retention under rapid capability shifts. Option C is too absolute and operationally unrealistic.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. Which indicator is most useful for diagnosing regrettable attrition?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Total attrition percentage only</label>
+        <label class="option"><input type="radio" name="q33" />B. Attrition among high performers in critical roles</label>
+        <label class="option"><input type="radio" name="q33" />C. Number of exit interviews conducted</label>
+        <label class="option"><input type="radio" name="q33" />D. Average age of the workforce</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33">
+        <strong>Correct Answer: B</strong><br />
+        Regrettable attrition focuses on loss of strategically valuable talent segments. Option A masks whether exits are in critical or non-critical populations.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. Assertion (A): Pay transparency is increasingly discussed as a lever for equity and trust.<br />Reason (R): Clear pay criteria can reduce perceived arbitrariness and improve procedural fairness.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q34" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q34" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q34" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34">
+        <strong>Correct Answer: A</strong><br />
+        Transparency discussions have intensified as firms address equity expectations. The reason correctly identifies fairness and trust pathways.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. Which action best improves reliability of performance ratings?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Allow each manager to use personal rating criteria</label>
+        <label class="option"><input type="radio" name="q35" />B. Use calibration sessions with common behavioral anchors</label>
+        <label class="option"><input type="radio" name="q35" />C. Eliminate documentation to reduce bias</label>
+        <label class="option"><input type="radio" name="q35" />D. Restrict feedback to annual verbal comments only</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35">
+        <strong>Correct Answer: B</strong><br />
+        Calibration with shared anchors improves inter-rater consistency and rating defensibility. Option A amplifies subjectivity.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. Match the following with the correct labor relation concept:<br />
+      List I: (P) Collective bargaining, (Q) Conciliation, (R) Arbitration, (S) Adjudication<br />
+      List II: (1) Negotiated settlement between employer and union, (2) Third-party facilitation without binding award, (3) Third-party binding decision by agreement, (4) Statutory judicial determination</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q36" />B. P-2, Q-1, R-4, S-3</label>
+        <label class="option"><input type="radio" name="q36" />C. P-1, Q-3, R-2, S-4</label>
+        <label class="option"><input type="radio" name="q36" />D. P-4, Q-2, R-3, S-1</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36">
+        <strong>Correct Answer: A</strong><br />
+        Collective bargaining is direct negotiation, conciliation is non-binding facilitation, arbitration is binding by agreement, and adjudication is statutory decision. Option C swaps conciliation and arbitration.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. Which people metric best signals management span stress?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. Manager-to-employee ratio with manager workload indicators</label>
+        <label class="option"><input type="radio" name="q37" />B. Office parking occupancy</label>
+        <label class="option"><input type="radio" name="q37" />C. Number of social media posts by HR</label>
+        <label class="option"><input type="radio" name="q37" />D. Average resume length received</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37">
+        <strong>Correct Answer: A</strong><br />
+        Span stress is best diagnosed through team size per manager and associated managerial burden data. Other options are operationally irrelevant.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. In AI-assisted HR analytics, model governance is strongest when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. Model logic is fully opaque to HR leadership</label>
+        <label class="option"><input type="radio" name="q38" />B. Use-cases, thresholds, and override controls are documented and reviewed</label>
+        <label class="option"><input type="radio" name="q38" />C. Predictions are used without monitoring errors</label>
+        <label class="option"><input type="radio" name="q38" />D. Sensitive attributes are retained indefinitely without purpose</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38">
+        <strong>Correct Answer: B</strong><br />
+        Governance requires explicit controls, review protocols, and accountable intervention points. Option C creates unmanaged decision risk.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. Assertion (A): Employee wellbeing programs are more effective when manager capability is included.<br />Reason (R): Work design, workload, and team climate are strongly influenced by managerial behavior.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q39" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q39" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q39" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39">
+        <strong>Correct Answer: A</strong><br />
+        Wellbeing outcomes depend heavily on day-to-day team management and work design quality. The reason explains why manager capability is central.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. Which approach most strengthens internal equity in job evaluation?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Seniority-only ranking without factor analysis</label>
+        <label class="option"><input type="radio" name="q40" />B. Point-factor method using compensable factors and consistent weighting</label>
+        <label class="option"><input type="radio" name="q40" />C. Market pay matching without internal role comparison</label>
+        <label class="option"><input type="radio" name="q40" />D. Ad hoc manager negotiation by department</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40">
+        <strong>Correct Answer: B</strong><br />
+        Point-factor job evaluation provides systematic role comparison through defined compensable factors. Option C addresses external competitiveness, not internal equity.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. Which metric is most suitable for training effectiveness at organizational impact level?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. Course attendance percentage only</label>
+        <label class="option"><input type="radio" name="q41" />B. Improvement in target business KPI linked to trained population</label>
+        <label class="option"><input type="radio" name="q41" />C. Number of training slides delivered</label>
+        <label class="option"><input type="radio" name="q41" />D. Trainer popularity rating</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41">
+        <strong>Correct Answer: B</strong><br />
+        Organizational impact is demonstrated when training influences business-relevant outcomes. Option A is an input metric, not impact evidence.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. In 2024-2026, which DEI practice is increasingly emphasized in talent processes?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. Culture-fit-only hiring decisions</label>
+        <label class="option"><input type="radio" name="q42" />B. Structured skills-based assessments and inclusive interview panels</label>
+        <label class="option"><input type="radio" name="q42" />C. Eliminating accessibility accommodations in testing</label>
+        <label class="option"><input type="radio" name="q42" />D. Referrals as the exclusive source channel</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42">
+        <strong>Correct Answer: B</strong><br />
+        Inclusive, structured assessments improve fairness and signal quality while reducing bias pathways. Option A overweights similarity bias.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. Assertion (A): Employee listening programs are more useful when followed by visible action plans.<br />Reason (R): Survey credibility declines when feedback is collected but no meaningful changes follow.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q43" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q43" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q43" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43">
+        <strong>Correct Answer: A</strong><br />
+        Listening is effective only when it closes the loop through concrete interventions. The reason captures trust erosion when action is absent.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. Match the following HR measures with the closest definition:<br />
+      List I: (P) Time to fill, (Q) Time to productivity, (R) Offer acceptance rate, (S) Cost of vacancy<br />
+      List II: (1) Share of accepted offers, (2) Hiring cycle duration from requisition to joining, (3) Loss associated with unfilled role, (4) Duration for new hire to reach expected performance</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. P-2, Q-4, R-1, S-3</label>
+        <label class="option"><input type="radio" name="q44" />B. P-4, Q-2, R-1, S-3</label>
+        <label class="option"><input type="radio" name="q44" />C. P-2, Q-1, R-4, S-3</label>
+        <label class="option"><input type="radio" name="q44" />D. P-3, Q-4, R-1, S-2</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44">
+        <strong>Correct Answer: A</strong><br />
+        Time to fill tracks hiring cycle, time to productivity tracks ramp-up, acceptance rate is offer conversion, and cost of vacancy is unfilled-role impact. Option B swaps P and Q.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. Which leadership development method is best for building strategic judgment in uncertain contexts?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Only classroom lectures with no real projects</label>
+        <label class="option"><input type="radio" name="q45" />B. Stretch assignments with coaching and reflective debriefs</label>
+        <label class="option"><input type="radio" name="q45" />C. Compliance-only e-learning modules</label>
+        <label class="option"><input type="radio" name="q45" />D. One-time orientation sessions</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45">
+        <strong>Correct Answer: B</strong><br />
+        Strategic judgment develops through challenging assignments, guided feedback, and reflection. Option A lacks experiential transfer.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. A company wants to reduce attrition among early-career digital talent. Which intervention is likely most effective?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Rigid job scopes with no lateral movement</label>
+        <label class="option"><input type="radio" name="q46" />B. Skill pathways, project rotation, and transparent growth milestones</label>
+        <label class="option"><input type="radio" name="q46" />C. Delayed performance feedback until year-end</label>
+        <label class="option"><input type="radio" name="q46" />D. Uniform rewards independent of contribution</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46">
+        <strong>Correct Answer: B</strong><br />
+        Career visibility and capability growth are major retention drivers for early-career digital roles. Option A often accelerates disengagement.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. In ethics and compliance, which practice best supports speak-up culture?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. Anonymous channels with anti-retaliation enforcement and response tracking</label>
+        <label class="option"><input type="radio" name="q47" />B. Verbal complaints only through direct supervisors</label>
+        <label class="option"><input type="radio" name="q47" />C. Closure of all non-financial complaints</label>
+        <label class="option"><input type="radio" name="q47" />D. Reporting discouraged to protect team image</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47">
+        <strong>Correct Answer: A</strong><br />
+        Trustworthy speak-up systems require safe channels, anti-retaliation controls, and visible case handling discipline. Option B restricts psychological safety.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. Assertion (A): Hybrid organizations need explicit collaboration norms to maintain performance quality.<br />Reason (R): Coordination failures increase when teams rely on implicit communication assumptions.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q48" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q48" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q48" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48">
+        <strong>Correct Answer: A</strong><br />
+        Hybrid work requires codified norms for communication, decisions, and handoffs. The reason explains why implicit coordination is insufficient.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. Match the following HR technology terms with their closest use:<br />
+      List I: (P) ATS, (Q) LMS, (R) HCM suite, (S) People analytics platform<br />
+      List II: (1) Recruitment workflow management, (2) Learning delivery and tracking, (3) Core workforce records and transactions, (4) Insight generation from workforce data</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q49" />B. P-2, Q-1, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q49" />C. P-1, Q-3, R-2, S-4</label>
+        <label class="option"><input type="radio" name="q49" />D. P-4, Q-2, R-3, S-1</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49">
+        <strong>Correct Answer: A</strong><br />
+        ATS manages hiring pipeline, LMS handles learning, HCM manages core people data, and analytics platforms generate decision insights. Option B swaps ATS and LMS.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. Which talent strategy is most aligned with building long-term organizational capability in uncertain markets?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Freeze internal development and hire externally only</label>
+        <label class="option"><input type="radio" name="q50" />B. Build-and-buy approach combining reskilling, mobility, and selective external hiring</label>
+        <label class="option"><input type="radio" name="q50" />C. Focus only on short-term contractor substitution</label>
+        <label class="option"><input type="radio" name="q50" />D. Keep capability plans disconnected from business strategy</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50">
+        <strong>Correct Answer: B</strong><br />
+        A balanced build-and-buy model improves resilience by developing internal bench strength while filling gaps externally. Option A weakens long-term capability continuity.
+      </div>
+    </section>
+
+    <footer>
+      Practice set prepared for UGC NET Management (Paper 2) style revision.
+    </footer>
+  </div>
+
+  <script>
+    function toggleAnswer(id, btn) {
+      var box = document.getElementById(id);
+      var isHidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = isHidden ? "block" : "none";
+      btn.textContent = isHidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

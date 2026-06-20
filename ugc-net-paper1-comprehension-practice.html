@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Paper 1 Practice - Comprehension</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #0891b2; --primary-dark: #0e7490; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #e7f7fb 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #155e75; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .passage { background: #f0fbfd; border: 1px solid #bae6fd; border-left: 4px solid var(--primary);
+      border-radius: 10px; padding: 14px 16px; margin: 18px 0 12px; }
+    .passage h2 { margin: 0 0 8px; font-size: 1.02rem; color: var(--primary-dark); }
+    .passage p { margin: 0; font-size: 0.95rem; color: #334155; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Paper 1 (General Aptitude) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Comprehension | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">How to approach (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Read the passage for the central idea first; identify the author's tone and purpose; distinguish stated facts from inferences; locate the meaning of words in context; recognize the main idea vs. supporting details; and answer strictly from the passage, not outside knowledge. Ten short passages follow, each with five questions.</p>
+    </section>
+
+    <!-- PASSAGE 1 -->
+    <div class="passage">
+      <h2>Passage 1</h2>
+      <p>Education is not merely the acquisition of information; it is the cultivation of the mind to think critically and act responsibly. A truly educated person is not one who has memorized the greatest number of facts, but one who can evaluate evidence, question assumptions, and arrive at reasoned conclusions. In an age flooded with information, the ability to discriminate between what is reliable and what is misleading has become more valuable than the mere possession of knowledge.</p>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">1. The central idea of the passage is that education should primarily develop:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. The memorization of as many facts as possible</label>
+        <label class="option"><input type="radio" name="q1" />B. Critical thinking and responsible action</label>
+        <label class="option"><input type="radio" name="q1" />C. The ability to collect information rapidly</label>
+        <label class="option"><input type="radio" name="q1" />D. Obedience to authority</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: B</strong><br />
+        The passage stresses cultivating critical thinking and responsible action over mere fact accumulation. Memorization (A) is explicitly downplayed.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. According to the passage, what has become more valuable than possessing knowledge?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. Speed of reading</label>
+        <label class="option"><input type="radio" name="q2" />B. The ability to distinguish reliable from misleading information</label>
+        <label class="option"><input type="radio" name="q2" />C. The number of degrees earned</label>
+        <label class="option"><input type="radio" name="q2" />D. Memorizing definitions</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: B</strong><br />
+        The final sentence states that discriminating reliable from misleading information has become more valuable than mere possession of knowledge.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. In the passage, the word "discriminate" is closest in meaning to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. To treat unfairly</label>
+        <label class="option"><input type="radio" name="q3" />B. To distinguish or differentiate</label>
+        <label class="option"><input type="radio" name="q3" />C. To memorize</label>
+        <label class="option"><input type="radio" name="q3" />D. To ignore</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: B</strong><br />
+        In context, "discriminate between" means to distinguish or differentiate, not the negative sense of unfair treatment.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. The author's attitude toward rote memorization can best be described as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. Strongly approving</label>
+        <label class="option"><input type="radio" name="q4" />B. Critical / dismissive of it as the goal of education</label>
+        <label class="option"><input type="radio" name="q4" />C. Indifferent</label>
+        <label class="option"><input type="radio" name="q4" />D. Confused</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: B</strong><br />
+        The author downplays memorization ("not one who has memorized the greatest number of facts"), showing a critical stance toward it as education's purpose.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. Which phrase best captures the "age" the author describes?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. An age of scarce information</label>
+        <label class="option"><input type="radio" name="q5" />B. An age flooded with information</label>
+        <label class="option"><input type="radio" name="q5" />C. An age without education</label>
+        <label class="option"><input type="radio" name="q5" />D. An age of silence</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: B</strong><br />
+        The passage explicitly refers to "an age flooded with information," which makes discrimination of sources crucial.</div>
+    </section>
+
+    <!-- PASSAGE 2 -->
+    <div class="passage">
+      <h2>Passage 2</h2>
+      <p>Climate change is no longer a distant threat but a present reality. Rising global temperatures have intensified extreme weather events, disrupted agriculture, and threatened coastal communities. While technological solutions such as renewable energy are essential, they alone cannot solve the crisis. Equally important is a shift in human behaviour and values, for sustainability ultimately depends on the choices that individuals and societies make every day.</p>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">6. The main argument of the passage is that solving climate change requires:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. Only technological solutions</label>
+        <label class="option"><input type="radio" name="q6" />B. Both technology and a change in human behaviour and values</label>
+        <label class="option"><input type="radio" name="q6" />C. Ignoring the problem</label>
+        <label class="option"><input type="radio" name="q6" />D. Relocating coastal communities only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: B</strong><br />
+        The passage says technology is essential but "alone cannot solve the crisis," stressing behaviour and values too. Option A ignores this dual emphasis.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. According to the passage, climate change is described as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. A distant, future threat</label>
+        <label class="option"><input type="radio" name="q7" />B. A present reality</label>
+        <label class="option"><input type="radio" name="q7" />C. An imaginary concern</label>
+        <label class="option"><input type="radio" name="q7" />D. A purely local issue</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: B</strong><br />
+        The opening line states climate change is "no longer a distant threat but a present reality."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. The word "intensified" in the passage most nearly means:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Weakened</label>
+        <label class="option"><input type="radio" name="q8" />B. Made stronger or more severe</label>
+        <label class="option"><input type="radio" name="q8" />C. Eliminated</label>
+        <label class="option"><input type="radio" name="q8" />D. Delayed</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: B</strong><br />
+        "Intensified extreme weather events" means made them stronger/more severe, the opposite of weakened.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. Which of the following is NOT mentioned as an effect of rising temperatures?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. Intensified extreme weather</label>
+        <label class="option"><input type="radio" name="q9" />B. Disrupted agriculture</label>
+        <label class="option"><input type="radio" name="q9" />C. Threatened coastal communities</label>
+        <label class="option"><input type="radio" name="q9" />D. Increased literacy rates</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: D</strong><br />
+        Literacy is never mentioned; the passage lists weather, agriculture, and coastal communities as the impacts.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. The passage implies that sustainability ultimately depends on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. Daily choices of individuals and societies</label>
+        <label class="option"><input type="radio" name="q10" />B. Government alone</label>
+        <label class="option"><input type="radio" name="q10" />C. Technology alone</label>
+        <label class="option"><input type="radio" name="q10" />D. Weather patterns</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: A</strong><br />
+        The closing sentence states sustainability "depends on the choices that individuals and societies make every day."</div>
+    </section>
+
+    <!-- PASSAGE 3 -->
+    <div class="passage">
+      <h2>Passage 3</h2>
+      <p>The value of reading lies not only in the knowledge it imparts but in the imagination it awakens. A good book transports the reader to unfamiliar worlds, allowing one to experience lives and perspectives far removed from one's own. This capacity to empathize with others, nurtured by literature, is perhaps as important to a civilized society as scientific progress. A society that stops reading risks becoming narrow in vision and poor in compassion.</p>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">11. The passage suggests that the chief non-informational benefit of reading is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. Improving handwriting</label>
+        <label class="option"><input type="radio" name="q11" />B. Awakening imagination and empathy</label>
+        <label class="option"><input type="radio" name="q11" />C. Increasing reading speed</label>
+        <label class="option"><input type="radio" name="q11" />D. Memorizing plots</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: B</strong><br />
+        Beyond knowledge, the author emphasizes imagination and the capacity to empathize. These are presented as reading's deeper value.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. According to the author, the empathy nurtured by literature is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. Less important than scientific progress</label>
+        <label class="option"><input type="radio" name="q12" />B. Perhaps as important as scientific progress</label>
+        <label class="option"><input type="radio" name="q12" />C. Harmful to society</label>
+        <label class="option"><input type="radio" name="q12" />D. Irrelevant to civilization</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: B</strong><br />
+        The passage calls empathy "perhaps as important to a civilized society as scientific progress," placing them on comparable footing.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. The word "transports" in the passage is used to mean:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. Physically carries by vehicle</label>
+        <label class="option"><input type="radio" name="q13" />B. Mentally carries the reader to other worlds</label>
+        <label class="option"><input type="radio" name="q13" />C. Deletes</label>
+        <label class="option"><input type="radio" name="q13" />D. Sells</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: B</strong><br />
+        In context, "transports the reader to unfamiliar worlds" is figurative — carrying the mind/imagination elsewhere.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. A society that stops reading, the author warns, risks becoming:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. Wealthier and broader</label>
+        <label class="option"><input type="radio" name="q14" />B. Narrow in vision and poor in compassion</label>
+        <label class="option"><input type="radio" name="q14" />C. More scientific</label>
+        <label class="option"><input type="radio" name="q14" />D. More imaginative</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: B</strong><br />
+        The last sentence warns that ceasing to read risks a society "narrow in vision and poor in compassion."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. The tone of the passage is best described as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. Sarcastic and hostile</label>
+        <label class="option"><input type="radio" name="q15" />B. Reflective and appreciative</label>
+        <label class="option"><input type="radio" name="q15" />C. Angry and accusatory</label>
+        <label class="option"><input type="radio" name="q15" />D. Indifferent</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: B</strong><br />
+        The passage thoughtfully praises reading's value, reflecting an appreciative, reflective tone rather than hostility or indifference.</div>
+    </section>
+
+    <!-- PASSAGE 4 -->
+    <div class="passage">
+      <h2>Passage 4</h2>
+      <p>Scientific progress depends as much on the willingness to be wrong as on the desire to be right. Every hypothesis is, in a sense, an invitation to be tested and possibly refuted. The scientist who clings stubbornly to a favoured theory, ignoring contrary evidence, betrays the very spirit of inquiry. It is the readiness to revise one's beliefs in the light of new evidence that distinguishes genuine science from dogma.</p>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">16. The passage argues that scientific progress depends crucially on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. Never making mistakes</label>
+        <label class="option"><input type="radio" name="q16" />B. The willingness to be wrong and revise beliefs</label>
+        <label class="option"><input type="radio" name="q16" />C. Defending one's theory at all costs</label>
+        <label class="option"><input type="radio" name="q16" />D. Avoiding hypotheses</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: B</strong><br />
+        The author stresses openness to being wrong and to revising beliefs as central to science. Clinging to a theory (C) is criticized.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. According to the passage, every hypothesis is "an invitation to be":</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. Accepted without testing</label>
+        <label class="option"><input type="radio" name="q17" />B. Tested and possibly refuted</label>
+        <label class="option"><input type="radio" name="q17" />C. Hidden</label>
+        <label class="option"><input type="radio" name="q17" />D. Memorized</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: B</strong><br />
+        The passage states each hypothesis is "an invitation to be tested and possibly refuted," echoing falsifiability.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. The word "dogma" in the passage refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. Beliefs held rigidly, immune to evidence</label>
+        <label class="option"><input type="radio" name="q18" />B. A scientific experiment</label>
+        <label class="option"><input type="radio" name="q18" />C. A type of hypothesis</label>
+        <label class="option"><input type="radio" name="q18" />D. A measuring instrument</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: A</strong><br />
+        "Dogma" is contrasted with science as beliefs held rigidly regardless of evidence. Genuine science instead revises beliefs.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. The scientist who ignores contrary evidence is said to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. Uphold the spirit of inquiry</label>
+        <label class="option"><input type="radio" name="q19" />B. Betray the spirit of inquiry</label>
+        <label class="option"><input type="radio" name="q19" />C. Be the ideal scientist</label>
+        <label class="option"><input type="radio" name="q19" />D. Strengthen science</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: B</strong><br />
+        The passage says such a scientist "betrays the very spirit of inquiry."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. The passage primarily distinguishes science from dogma on the basis of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. The number of experiments</label>
+        <label class="option"><input type="radio" name="q20" />B. Readiness to revise beliefs in light of new evidence</label>
+        <label class="option"><input type="radio" name="q20" />C. The fame of the scientist</label>
+        <label class="option"><input type="radio" name="q20" />D. The cost of research</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: B</strong><br />
+        The closing line identifies "readiness to revise one's beliefs in the light of new evidence" as the distinguishing mark of genuine science.</div>
+    </section>
+
+    <!-- PASSAGE 5 -->
+    <div class="passage">
+      <h2>Passage 5</h2>
+      <p>Urbanization has brought undeniable benefits — employment, education, and access to services. Yet it has also strained the very systems meant to support it. Cities expand faster than their infrastructure, leaving millions in inadequate housing with limited sanitation. Planners now realize that growth without foresight is unsustainable; the challenge is not to halt urbanization but to manage it wisely, balancing economic opportunity with environmental and social well-being.</p>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">21. The passage's main point about urbanization is that it:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. Should be stopped entirely</label>
+        <label class="option"><input type="radio" name="q21" />B. Brings benefits but must be managed wisely</label>
+        <label class="option"><input type="radio" name="q21" />C. Has no drawbacks</label>
+        <label class="option"><input type="radio" name="q21" />D. Is purely harmful</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: B</strong><br />
+        The author acknowledges benefits and strains, concluding the challenge is to "manage it wisely," not halt it (A).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. Which benefit of urbanization is mentioned in the passage?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. Employment and education</label>
+        <label class="option"><input type="radio" name="q22" />B. Cleaner air automatically</label>
+        <label class="option"><input type="radio" name="q22" />C. Reduced population</label>
+        <label class="option"><input type="radio" name="q22" />D. Smaller cities</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: A</strong><br />
+        The passage lists "employment, education, and access to services" as benefits.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. The phrase "growth without foresight is unsustainable" implies that planning should be:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. Reactive and unplanned</label>
+        <label class="option"><input type="radio" name="q23" />B. Forward-looking and deliberate</label>
+        <label class="option"><input type="radio" name="q23" />C. Avoided altogether</label>
+        <label class="option"><input type="radio" name="q23" />D. Focused only on profit</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: B</strong><br />
+        "Foresight" implies planning ahead deliberately; unplanned, reactive growth is exactly what the passage criticizes.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. According to the passage, cities expand faster than their:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. Population</label>
+        <label class="option"><input type="radio" name="q24" />B. Infrastructure</label>
+        <label class="option"><input type="radio" name="q24" />C. Borders</label>
+        <label class="option"><input type="radio" name="q24" />D. Universities</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: B</strong><br />
+        The passage states "cities expand faster than their infrastructure," producing inadequate housing and sanitation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. The balance the passage calls for is between economic opportunity and:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Environmental and social well-being</label>
+        <label class="option"><input type="radio" name="q25" />B. Political power</label>
+        <label class="option"><input type="radio" name="q25" />C. Military strength</label>
+        <label class="option"><input type="radio" name="q25" />D. Tourism</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: A</strong><br />
+        The closing line calls for "balancing economic opportunity with environmental and social well-being."</div>
+    </section>
+
+    <!-- PASSAGE 6 -->
+    <div class="passage">
+      <h2>Passage 6</h2>
+      <p>Language is more than a tool of communication; it is the carrier of culture. Every language encodes a unique way of perceiving the world, embedding within its words and grammar the accumulated wisdom of a people. When a language dies, it is not merely sounds that are lost, but an entire worldview. The preservation of linguistic diversity, therefore, is as vital to humanity as the preservation of biological diversity.</p>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">26. The central claim of the passage is that language is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. Only a tool of communication</label>
+        <label class="option"><input type="radio" name="q26" />B. A carrier of culture and worldview</label>
+        <label class="option"><input type="radio" name="q26" />C. Unimportant to identity</label>
+        <label class="option"><input type="radio" name="q26" />D. Identical across all peoples</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: B</strong><br />
+        The opening sentence asserts language is "more than a tool of communication; it is the carrier of culture."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. According to the passage, when a language dies, what is lost?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. Merely some sounds</label>
+        <label class="option"><input type="radio" name="q27" />B. An entire worldview</label>
+        <label class="option"><input type="radio" name="q27" />C. Nothing significant</label>
+        <label class="option"><input type="radio" name="q27" />D. Only grammar rules</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: B</strong><br />
+        The passage says "not merely sounds that are lost, but an entire worldview."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. The author compares the preservation of linguistic diversity to the preservation of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Biological diversity</label>
+        <label class="option"><input type="radio" name="q28" />B. Financial reserves</label>
+        <label class="option"><input type="radio" name="q28" />C. Historical buildings</label>
+        <label class="option"><input type="radio" name="q28" />D. Military secrets</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: A</strong><br />
+        The passage equates linguistic diversity with "biological diversity" in importance to humanity.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. The word "encodes" in the passage most nearly means:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. Deletes</label>
+        <label class="option"><input type="radio" name="q29" />B. Contains/represents in a structured form</label>
+        <label class="option"><input type="radio" name="q29" />C. Translates poorly</label>
+        <label class="option"><input type="radio" name="q29" />D. Ignores</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: B</strong><br />
+        "Encodes a unique way of perceiving the world" means it contains/represents that worldview within its structure.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. Which statement would the author most likely agree with?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. Minor languages are dispensable</label>
+        <label class="option"><input type="radio" name="q30" />B. Protecting endangered languages preserves human heritage</label>
+        <label class="option"><input type="radio" name="q30" />C. All languages should merge into one</label>
+        <label class="option"><input type="radio" name="q30" />D. Culture is unrelated to language</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: B</strong><br />
+        Given the emphasis on language as culture's carrier, the author would support preserving endangered languages as heritage.</div>
+    </section>
+
+    <!-- PASSAGE 7 -->
+    <div class="passage">
+      <h2>Passage 7</h2>
+      <p>Leadership is often confused with authority, but the two are not the same. Authority is conferred by position; leadership is earned through trust. A manager may command obedience by virtue of rank, yet fail to inspire genuine commitment. True leaders influence not by coercion but by example, aligning people around a shared purpose. In times of crisis, it is this moral influence, rather than formal power, that holds an organization together.</p>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">31. The passage primarily distinguishes between:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. Authority and leadership</label>
+        <label class="option"><input type="radio" name="q31" />B. Profit and loss</label>
+        <label class="option"><input type="radio" name="q31" />C. Managers and customers</label>
+        <label class="option"><input type="radio" name="q31" />D. Crisis and stability</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: A</strong><br />
+        The passage contrasts authority (from position) with leadership (earned through trust).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. According to the passage, authority is conferred by ___ while leadership is earned through ___.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. trust; position</label>
+        <label class="option"><input type="radio" name="q32" />B. position; trust</label>
+        <label class="option"><input type="radio" name="q32" />C. wealth; fear</label>
+        <label class="option"><input type="radio" name="q32" />D. fear; rank</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: B</strong><br />
+        The passage states "Authority is conferred by position; leadership is earned through trust."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. True leaders, per the passage, influence others by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Coercion and threats</label>
+        <label class="option"><input type="radio" name="q33" />B. Example and shared purpose</label>
+        <label class="option"><input type="radio" name="q33" />C. Rank alone</label>
+        <label class="option"><input type="radio" name="q33" />D. Financial bribes</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: B</strong><br />
+        The passage says leaders influence "not by coercion but by example, aligning people around a shared purpose."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. The phrase "moral influence" in the passage contrasts with:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. Formal power</label>
+        <label class="option"><input type="radio" name="q34" />B. Shared purpose</label>
+        <label class="option"><input type="radio" name="q34" />C. Genuine commitment</label>
+        <label class="option"><input type="radio" name="q34" />D. Example</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: A</strong><br />
+        The passage contrasts "moral influence" with "formal power" as what holds an organization together in crisis.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. The passage implies that a manager with rank but no trust will:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Inspire deep commitment</label>
+        <label class="option"><input type="radio" name="q35" />B. Command obedience but not genuine commitment</label>
+        <label class="option"><input type="radio" name="q35" />C. Always lead a crisis well</label>
+        <label class="option"><input type="radio" name="q35" />D. Be an ideal leader</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: B</strong><br />
+        The passage says a manager "may command obedience by virtue of rank, yet fail to inspire genuine commitment."</div>
+    </section>
+
+    <!-- PASSAGE 8 -->
+    <div class="passage">
+      <h2>Passage 8</h2>
+      <p>Technology, for all its promise, is a double-edged sword. The same digital networks that connect distant friends can also spread misinformation at alarming speed. Automation that frees humans from drudgery may simultaneously displace workers from their livelihoods. The point is not that technology is good or bad in itself, but that its impact depends on how thoughtfully it is designed, regulated, and used. Wisdom, not mere innovation, must guide its deployment.</p>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">36. The metaphor "double-edged sword" suggests that technology:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. Is entirely beneficial</label>
+        <label class="option"><input type="radio" name="q36" />B. Has both positive and negative effects</label>
+        <label class="option"><input type="radio" name="q36" />C. Is entirely harmful</label>
+        <label class="option"><input type="radio" name="q36" />D. Has no effect</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: B</strong><br />
+        A "double-edged sword" cuts both ways — here, technology brings both benefits and harms.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. According to the passage, the impact of technology depends mainly on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. How thoughtfully it is designed, regulated, and used</label>
+        <label class="option"><input type="radio" name="q37" />B. Its cost</label>
+        <label class="option"><input type="radio" name="q37" />C. Its speed alone</label>
+        <label class="option"><input type="radio" name="q37" />D. The brand name</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: A</strong><br />
+        The passage states impact "depends on how thoughtfully it is designed, regulated, and used."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. The passage notes that automation may:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. Only create jobs</label>
+        <label class="option"><input type="radio" name="q38" />B. Free humans from drudgery yet displace workers</label>
+        <label class="option"><input type="radio" name="q38" />C. Have no effect on work</label>
+        <label class="option"><input type="radio" name="q38" />D. Eliminate all misinformation</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: B</strong><br />
+        The passage says automation "may simultaneously displace workers" even as it removes drudgery.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. The author concludes that what must guide technology's deployment is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. Mere innovation</label>
+        <label class="option"><input type="radio" name="q39" />B. Wisdom</label>
+        <label class="option"><input type="radio" name="q39" />C. Speed</label>
+        <label class="option"><input type="radio" name="q39" />D. Profit</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: B</strong><br />
+        The closing line states "Wisdom, not mere innovation, must guide its deployment."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. The author's stance toward technology is best described as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Uncritically enthusiastic</label>
+        <label class="option"><input type="radio" name="q40" />B. Balanced and cautious</label>
+        <label class="option"><input type="radio" name="q40" />C. Wholly rejecting</label>
+        <label class="option"><input type="radio" name="q40" />D. Completely indifferent</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: B</strong><br />
+        The author weighs benefits and harms and calls for thoughtful use, indicating a balanced, cautious view.</div>
+    </section>
+
+    <!-- PASSAGE 9 -->
+    <div class="passage">
+      <h2>Passage 9</h2>
+      <p>Happiness, the philosophers tell us, is not found in the relentless pursuit of pleasure but in the quiet satisfaction of a life well lived. Those who chase fleeting gratifications often find that each is quickly exhausted, leaving them hungrier than before. Lasting contentment grows instead from meaningful work, genuine relationships, and a sense of purpose. Paradoxically, the more directly one pursues happiness as a goal, the more it seems to recede.</p>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">41. The passage suggests that lasting contentment comes from:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. The relentless pursuit of pleasure</label>
+        <label class="option"><input type="radio" name="q41" />B. Meaningful work, relationships, and purpose</label>
+        <label class="option"><input type="radio" name="q41" />C. Fleeting gratifications</label>
+        <label class="option"><input type="radio" name="q41" />D. Material wealth alone</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: B</strong><br />
+        The passage locates lasting contentment in "meaningful work, genuine relationships, and a sense of purpose."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. The "paradox" the author notes is that pursuing happiness directly:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. Guarantees it</label>
+        <label class="option"><input type="radio" name="q42" />B. Makes it recede</label>
+        <label class="option"><input type="radio" name="q42" />C. Has no effect</label>
+        <label class="option"><input type="radio" name="q42" />D. Speeds it up</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: B</strong><br />
+        The passage states "the more directly one pursues happiness as a goal, the more it seems to recede."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. The phrase "fleeting gratifications" implies pleasures that are:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Permanent</label>
+        <label class="option"><input type="radio" name="q43" />B. Short-lived</label>
+        <label class="option"><input type="radio" name="q43" />C. Deeply meaningful</label>
+        <label class="option"><input type="radio" name="q43" />D. Free of cost</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: B</strong><br />
+        "Fleeting" means short-lived/quickly passing, consistent with being "quickly exhausted."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. Those who chase fleeting pleasures are described as ending up:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. Fully satisfied</label>
+        <label class="option"><input type="radio" name="q44" />B. Hungrier than before</label>
+        <label class="option"><input type="radio" name="q44" />C. Wealthier</label>
+        <label class="option"><input type="radio" name="q44" />D. Wiser instantly</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: B</strong><br />
+        The passage says each pleasure "is quickly exhausted, leaving them hungrier than before."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. The overall message of the passage is best summarized as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Pleasure is the highest goal</label>
+        <label class="option"><input type="radio" name="q45" />B. Deep happiness arises indirectly from a meaningful life</label>
+        <label class="option"><input type="radio" name="q45" />C. Happiness is impossible</label>
+        <label class="option"><input type="radio" name="q45" />D. Only wealth brings joy</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: B</strong><br />
+        The passage argues true happiness is a by-product of meaning and purpose, not a directly chased goal.</div>
+    </section>
+
+    <!-- PASSAGE 10 -->
+    <div class="passage">
+      <h2>Passage 10</h2>
+      <p>Democracy rests not only on the right to vote but on the willingness to listen. Elections express the people's will, yet between elections it is dialogue — the patient exchange of differing views — that keeps a society free. Where citizens stop listening to one another, suspicion replaces trust and division hardens into hostility. A healthy democracy, then, is measured less by the loudness of its debates than by the openness of its mind.</p>
+    </div>
+
+    <section class="question-card">
+      <p class="q-title">46. The passage argues that democracy rests on the right to vote and also on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. The willingness to listen</label>
+        <label class="option"><input type="radio" name="q46" />B. Military strength</label>
+        <label class="option"><input type="radio" name="q46" />C. Economic growth</label>
+        <label class="option"><input type="radio" name="q46" />D. Silence</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: A</strong><br />
+        The opening line pairs "the right to vote" with "the willingness to listen."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. Between elections, what keeps a society free, according to the passage?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. Dialogue and exchange of differing views</label>
+        <label class="option"><input type="radio" name="q47" />B. Frequent elections only</label>
+        <label class="option"><input type="radio" name="q47" />C. Strict censorship</label>
+        <label class="option"><input type="radio" name="q47" />D. Avoidance of debate</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: A</strong><br />
+        The passage says "it is dialogue — the patient exchange of differing views — that keeps a society free."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. When citizens stop listening, the passage warns that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. Trust deepens</label>
+        <label class="option"><input type="radio" name="q48" />B. Suspicion replaces trust and division hardens into hostility</label>
+        <label class="option"><input type="radio" name="q48" />C. Elections improve</label>
+        <label class="option"><input type="radio" name="q48" />D. Debate becomes calmer</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: B</strong><br />
+        The passage warns that without listening, "suspicion replaces trust and division hardens into hostility."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. A healthy democracy is measured, the author says, less by the loudness of debates than by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. The openness of its mind</label>
+        <label class="option"><input type="radio" name="q49" />B. The size of its army</label>
+        <label class="option"><input type="radio" name="q49" />C. The wealth of its leaders</label>
+        <label class="option"><input type="radio" name="q49" />D. The number of laws</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: A</strong><br />
+        The closing line measures democracy "by the openness of its mind," not the loudness of debate.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. The tone of the passage toward democratic dialogue is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Dismissive</label>
+        <label class="option"><input type="radio" name="q50" />B. Affirmative and value-laden</label>
+        <label class="option"><input type="radio" name="q50" />C. Hostile</label>
+        <label class="option"><input type="radio" name="q50" />D. Purely neutral and factual</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: B</strong><br />
+        The author affirms the value of listening and dialogue, taking an approving, value-laden tone.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Paper 1 (General Aptitude) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Paper 1 Practice - Logical Reasoning</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #4f46e5; --primary-dark: #3730a3; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #eceefe 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #312e81; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Paper 1 (General Aptitude) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Logical Reasoning | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Structure of arguments &amp; logical forms; deductive vs. inductive reasoning; categorical propositions (A, E, I, O) &amp; the square of opposition; syllogisms &amp; Venn diagrams; mood &amp; figure; analogies; venn diagram relations; Indian logic (Anumana/inference, Pramanas); fallacies; and connotation/denotation. Identify validity vs. truth carefully.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. Deductive reasoning moves from:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. Specific observations to a general conclusion</label>
+        <label class="option"><input type="radio" name="q1" />B. General premises to a specific, logically certain conclusion</label>
+        <label class="option"><input type="radio" name="q1" />C. No premises to a conclusion</label>
+        <label class="option"><input type="radio" name="q1" />D. Probability to certainty by guessing</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: B</strong><br />
+        Deduction reasons from general premises to a conclusion that necessarily follows. Induction, in contrast, moves from specifics to a probable generalization.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. In categorical logic, the proposition "All S are P" is of type:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. A (universal affirmative)</label>
+        <label class="option"><input type="radio" name="q2" />B. E (universal negative)</label>
+        <label class="option"><input type="radio" name="q2" />C. I (particular affirmative)</label>
+        <label class="option"><input type="radio" name="q2" />D. O (particular negative)</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: A</strong><br />
+        "All S are P" is the universal affirmative, type A. E = "No S is P," I = "Some S are P," O = "Some S are not P."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. A valid argument is one in which:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. The premises are always true</label>
+        <label class="option"><input type="radio" name="q3" />B. If the premises are true, the conclusion must be true</label>
+        <label class="option"><input type="radio" name="q3" />C. The conclusion is always factually true</label>
+        <label class="option"><input type="radio" name="q3" />D. The premises and conclusion are unrelated</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: B</strong><br />
+        Validity is about form: true premises guarantee a true conclusion. An argument can be valid yet have false premises, so validity ≠ factual truth.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. "All men are mortal; Socrates is a man; therefore Socrates is mortal." This is an example of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. An inductive generalization</label>
+        <label class="option"><input type="radio" name="q4" />B. A valid categorical syllogism</label>
+        <label class="option"><input type="radio" name="q4" />C. A logical fallacy</label>
+        <label class="option"><input type="radio" name="q4" />D. An analogy</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: B</strong><br />
+        This classic syllogism has two premises and a conclusion that validly follows. It is deductive, not inductive.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. The contradictory of "All S are P" (A proposition) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. No S is P (E)</label>
+        <label class="option"><input type="radio" name="q5" />B. Some S are P (I)</label>
+        <label class="option"><input type="radio" name="q5" />C. Some S are not P (O)</label>
+        <label class="option"><input type="radio" name="q5" />D. All P are S</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: C</strong><br />
+        In the square of opposition, A ("All S are P") and O ("Some S are not P") are contradictories — they cannot both be true or both false. E is the contrary, not the contradictory, of A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. Inductive reasoning yields conclusions that are:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. Always certain</label>
+        <label class="option"><input type="radio" name="q6" />B. Probable but not certain</label>
+        <label class="option"><input type="radio" name="q6" />C. Always false</label>
+        <label class="option"><input type="radio" name="q6" />D. Independent of evidence</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: B</strong><br />
+        Induction generalizes from observed cases, so its conclusions are probable, not logically certain. Even strong inductive arguments can have a false conclusion with true premises.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. Choose the analogy: Doctor : Patient :: Teacher : ?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. School</label>
+        <label class="option"><input type="radio" name="q7" />B. Student</label>
+        <label class="option"><input type="radio" name="q7" />C. Book</label>
+        <label class="option"><input type="radio" name="q7" />D. Lesson</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: B</strong><br />
+        A doctor serves a patient as a teacher serves a student (provider : recipient). "School" is a place, not the recipient of teaching.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. The fallacy of "ad hominem" occurs when one:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Attacks the person instead of the argument</label>
+        <label class="option"><input type="radio" name="q8" />B. Uses valid premises</label>
+        <label class="option"><input type="radio" name="q8" />C. Provides strong evidence</label>
+        <label class="option"><input type="radio" name="q8" />D. Defines terms clearly</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: A</strong><br />
+        Ad hominem attacks the arguer's character rather than addressing the argument itself. It is an informal fallacy of relevance.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. In Indian logic (Nyaya), "Anumana" is the means of knowledge known as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. Perception</label>
+        <label class="option"><input type="radio" name="q9" />B. Inference</label>
+        <label class="option"><input type="radio" name="q9" />C. Comparison</label>
+        <label class="option"><input type="radio" name="q9" />D. Testimony</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: B</strong><br />
+        Anumana means inference. The other pramanas are Pratyaksha (perception), Upamana (comparison), and Shabda (verbal testimony).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. The Nyaya syllogism (inference) classically has how many members (avayavas)?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. Three</label>
+        <label class="option"><input type="radio" name="q10" />B. Four</label>
+        <label class="option"><input type="radio" name="q10" />C. Five</label>
+        <label class="option"><input type="radio" name="q10" />D. Seven</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: C</strong><br />
+        The Nyaya inference has five members: Pratijna (proposition), Hetu (reason), Udaharana (example), Upanaya (application), and Nigamana (conclusion). The Western syllogism, by contrast, uses three.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. "Some students are athletes; all athletes are fit." A valid conclusion is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. All students are fit</label>
+        <label class="option"><input type="radio" name="q11" />B. Some students are fit</label>
+        <label class="option"><input type="radio" name="q11" />C. No student is fit</label>
+        <label class="option"><input type="radio" name="q11" />D. All fit people are students</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: B</strong><br />
+        Some students are athletes, and all athletes are fit, so those student-athletes are fit, giving "some students are fit." "All students are fit" does not follow.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. The "converse" of the proposition "All cats are animals" is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. All animals are cats</label>
+        <label class="option"><input type="radio" name="q12" />B. Some animals are cats</label>
+        <label class="option"><input type="radio" name="q12" />C. No cats are animals</label>
+        <label class="option"><input type="radio" name="q12" />D. Some cats are not animals</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: B</strong><br />
+        Conversion of an A proposition ("All S are P") yields the I proposition "Some P are S" (conversion by limitation). "All animals are cats" would be illicit conversion.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. A "sound" argument is one that is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. Valid with at least one false premise</label>
+        <label class="option"><input type="radio" name="q13" />B. Valid and has all true premises</label>
+        <label class="option"><input type="radio" name="q13" />C. Invalid but persuasive</label>
+        <label class="option"><input type="radio" name="q13" />D. Always inductive</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: B</strong><br />
+        Soundness = validity + all true premises, which guarantees a true conclusion. A valid argument with a false premise is not sound.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. The fallacy of "begging the question" (petitio principii) involves:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. Assuming the conclusion in the premises</label>
+        <label class="option"><input type="radio" name="q14" />B. Attacking the person</label>
+        <label class="option"><input type="radio" name="q14" />C. Appealing to emotion</label>
+        <label class="option"><input type="radio" name="q14" />D. Using a false analogy</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: A</strong><br />
+        Begging the question assumes what it is trying to prove, making the reasoning circular. The premise presupposes the truth of the conclusion.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. "Pratyaksha" in Indian epistemology refers to knowledge through:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. Inference</label>
+        <label class="option"><input type="radio" name="q15" />B. Direct perception by the senses</label>
+        <label class="option"><input type="radio" name="q15" />C. Verbal testimony</label>
+        <label class="option"><input type="radio" name="q15" />D. Analogy</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: B</strong><br />
+        Pratyaksha is direct sense perception, regarded as the most fundamental pramana. Anumana (inference) and Shabda (testimony) are other valid means.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. In a syllogism, the term that appears in both premises but not in the conclusion is the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. Major term</label>
+        <label class="option"><input type="radio" name="q16" />B. Minor term</label>
+        <label class="option"><input type="radio" name="q16" />C. Middle term</label>
+        <label class="option"><input type="radio" name="q16" />D. Predicate</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: C</strong><br />
+        The middle term links the two premises and is absent from the conclusion. The major and minor terms appear in the conclusion as predicate and subject.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. "No politicians are honest" is a proposition of type:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. A</label>
+        <label class="option"><input type="radio" name="q17" />B. E</label>
+        <label class="option"><input type="radio" name="q17" />C. I</label>
+        <label class="option"><input type="radio" name="q17" />D. O</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: B</strong><br />
+        "No S is P" is the universal negative, type E. It denies any overlap between the two classes.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. The fallacy "post hoc ergo propter hoc" assumes that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. Because B followed A, A caused B</label>
+        <label class="option"><input type="radio" name="q18" />B. Two things are unrelated</label>
+        <label class="option"><input type="radio" name="q18" />C. The premises are valid</label>
+        <label class="option"><input type="radio" name="q18" />D. The conclusion is general</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: A</strong><br />
+        This causal fallacy wrongly infers causation from mere temporal sequence ("after this, therefore because of this"). Correlation/sequence does not establish cause.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. If "Some A are B" is true, then "No A are B" is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. True</label>
+        <label class="option"><input type="radio" name="q19" />B. False</label>
+        <label class="option"><input type="radio" name="q19" />C. Uncertain</label>
+        <label class="option"><input type="radio" name="q19" />D. Equivalent</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: B</strong><br />
+        I ("Some A are B") and E ("No A are B") are contradictories, so if I is true, E must be false. They cannot both be true.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. Choose the analogy: Pen : Write :: Knife : ?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. Sharp</label>
+        <label class="option"><input type="radio" name="q20" />B. Cut</label>
+        <label class="option"><input type="radio" name="q20" />C. Metal</label>
+        <label class="option"><input type="radio" name="q20" />D. Kitchen</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: B</strong><br />
+        A pen is used to write as a knife is used to cut (tool : function). "Sharp" is a property, not the function.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. The structure of an argument consists essentially of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. Only a conclusion</label>
+        <label class="option"><input type="radio" name="q21" />B. Premises offered in support of a conclusion</label>
+        <label class="option"><input type="radio" name="q21" />C. Unrelated statements</label>
+        <label class="option"><input type="radio" name="q21" />D. Questions only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: B</strong><br />
+        An argument is a set of premises advanced to support a conclusion. Without premise-conclusion structure, statements are not an argument.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. "Shabda" pramana refers to valid knowledge gained from:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. Direct perception</label>
+        <label class="option"><input type="radio" name="q22" />B. Reliable verbal testimony / authoritative word</label>
+        <label class="option"><input type="radio" name="q22" />C. Inference alone</label>
+        <label class="option"><input type="radio" name="q22" />D. Guesswork</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: B</strong><br />
+        Shabda is knowledge from trustworthy testimony or authoritative verbal statements (e.g., the words of a reliable person or scripture). It is one of the four Nyaya pramanas.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. The fallacy of "false dilemma" occurs when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. Only two options are presented when more exist</label>
+        <label class="option"><input type="radio" name="q23" />B. All options are listed</label>
+        <label class="option"><input type="radio" name="q23" />C. The argument is valid</label>
+        <label class="option"><input type="radio" name="q23" />D. Premises are clearly true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: A</strong><br />
+        A false dilemma (either/or fallacy) presents only two choices when other alternatives exist. It artificially narrows the options.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. The conclusion "Some animals are not dogs" is a proposition of type:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. A</label>
+        <label class="option"><input type="radio" name="q24" />B. E</label>
+        <label class="option"><input type="radio" name="q24" />C. I</label>
+        <label class="option"><input type="radio" name="q24" />D. O</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: D</strong><br />
+        "Some S are not P" is the particular negative, type O. It asserts that part of S falls outside P.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. Assertion (A): A valid argument can have a false conclusion.<br />Reason (R): Validity guarantees a true conclusion only when all premises are true.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q25" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: A</strong><br />
+        A valid argument with a false premise can yield a false conclusion; validity only guarantees truth-preservation when premises are true — exactly the reason given. Hence R explains A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. "Upamana" pramana corresponds to knowledge through:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. Comparison / analogy</label>
+        <label class="option"><input type="radio" name="q26" />B. Perception</label>
+        <label class="option"><input type="radio" name="q26" />C. Inference</label>
+        <label class="option"><input type="radio" name="q26" />D. Testimony</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: A</strong><br />
+        Upamana is knowledge by comparison/analogy (recognizing a thing through its similarity to a known thing). It is distinct from perception, inference, and testimony.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. In the statement "If P then Q," P is the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. Consequent</label>
+        <label class="option"><input type="radio" name="q27" />B. Antecedent</label>
+        <label class="option"><input type="radio" name="q27" />C. Conclusion</label>
+        <label class="option"><input type="radio" name="q27" />D. Contradiction</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: B</strong><br />
+        In a conditional "If P then Q," P is the antecedent (condition) and Q is the consequent (result).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. "Modus ponens" is the valid form:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. If P then Q; P; therefore Q</label>
+        <label class="option"><input type="radio" name="q28" />B. If P then Q; not Q; therefore not P</label>
+        <label class="option"><input type="radio" name="q28" />C. If P then Q; Q; therefore P</label>
+        <label class="option"><input type="radio" name="q28" />D. If P then Q; not P; therefore not Q</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: A</strong><br />
+        Modus ponens affirms the antecedent: "If P then Q; P; therefore Q." Option B is modus tollens (also valid); C and D are fallacies.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. "Modus tollens" is the valid form:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. If P then Q; Q; therefore P</label>
+        <label class="option"><input type="radio" name="q29" />B. If P then Q; not Q; therefore not P</label>
+        <label class="option"><input type="radio" name="q29" />C. If P then Q; P; therefore not Q</label>
+        <label class="option"><input type="radio" name="q29" />D. If P then Q; not P; therefore Q</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: B</strong><br />
+        Modus tollens denies the consequent: "If P then Q; not Q; therefore not P." Affirming the consequent (A) is a fallacy.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. The fallacy of "appeal to authority" (irrelevant) occurs when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. A genuine expert is cited within their field</label>
+        <label class="option"><input type="radio" name="q30" />B. A claim is accepted only because an unqualified or irrelevant authority asserts it</label>
+        <label class="option"><input type="radio" name="q30" />C. Evidence is presented</label>
+        <label class="option"><input type="radio" name="q30" />D. The argument is valid</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: B</strong><br />
+        The fallacy arises when an irrelevant or unqualified "authority" is used to justify a claim. Citing a genuine expert within their domain is not fallacious.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. The contrary of "All S are P" (A) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. Some S are P (I)</label>
+        <label class="option"><input type="radio" name="q31" />B. No S is P (E)</label>
+        <label class="option"><input type="radio" name="q31" />C. Some S are not P (O)</label>
+        <label class="option"><input type="radio" name="q31" />D. All P are S</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: B</strong><br />
+        A and E are contraries: both cannot be true, but both can be false. O is the contradictory of A, not its contrary.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. Reasoning that draws a general rule from many specific cases is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. Deductive</label>
+        <label class="option"><input type="radio" name="q32" />B. Inductive</label>
+        <label class="option"><input type="radio" name="q32" />C. Circular</label>
+        <label class="option"><input type="radio" name="q32" />D. Invalid by definition</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: B</strong><br />
+        Generalizing a rule from many instances is inductive reasoning. Deduction would instead apply a general rule to a specific case.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. The "denotation" of a term refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. The set of objects to which the term applies</label>
+        <label class="option"><input type="radio" name="q33" />B. The emotional overtone of the term</label>
+        <label class="option"><input type="radio" name="q33" />C. The grammar of the term</label>
+        <label class="option"><input type="radio" name="q33" />D. The sound of the term</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: A</strong><br />
+        Denotation (extension) is the class of objects a term refers to; connotation (intension) is the set of attributes/qualities it implies. The two vary inversely.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. "All roses are flowers; some flowers fade quickly." Which conclusion necessarily follows?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. All roses fade quickly</label>
+        <label class="option"><input type="radio" name="q34" />B. Some roses fade quickly</label>
+        <label class="option"><input type="radio" name="q34" />C. No definite conclusion about roses fading follows</label>
+        <label class="option"><input type="radio" name="q34" />D. No flowers are roses</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: C</strong><br />
+        The "some flowers" that fade may not include any roses, so nothing definite about roses fading follows. Both A and B are therefore unwarranted.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. The "hetu" in a Nyaya inference corresponds to the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Conclusion</label>
+        <label class="option"><input type="radio" name="q35" />B. Reason / middle term (mark/sign)</label>
+        <label class="option"><input type="radio" name="q35" />C. Example</label>
+        <label class="option"><input type="radio" name="q35" />D. Application</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: B</strong><br />
+        Hetu is the reason/sign (e.g., "because there is smoke") functioning like the middle term. The standard example is inferring fire on a hill from smoke.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. "Affirming the consequent" (If P then Q; Q; therefore P) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. A valid form</label>
+        <label class="option"><input type="radio" name="q36" />B. A formal fallacy</label>
+        <label class="option"><input type="radio" name="q36" />C. Modus ponens</label>
+        <label class="option"><input type="radio" name="q36" />D. Modus tollens</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: B</strong><br />
+        Affirming the consequent is invalid because Q could be caused by something other than P. It is a classic formal fallacy.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. Choose the odd one out: Triangle, Square, Circle, Rectangle</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. Triangle</label>
+        <label class="option"><input type="radio" name="q37" />B. Square</label>
+        <label class="option"><input type="radio" name="q37" />C. Circle</label>
+        <label class="option"><input type="radio" name="q37" />D. Rectangle</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: C</strong><br />
+        A circle has no straight sides/vertices, while the others are polygons with straight edges. Hence the circle is the odd one out.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. An argument from analogy is "strong" when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. The compared cases share many relevant similarities</label>
+        <label class="option"><input type="radio" name="q38" />B. The cases differ in all respects</label>
+        <label class="option"><input type="radio" name="q38" />C. There is no comparison</label>
+        <label class="option"><input type="radio" name="q38" />D. The conclusion is unrelated</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: A</strong><br />
+        Analogical arguments are stronger when the cases share many relevant, material similarities. Superficial or irrelevant similarities weaken the analogy.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. The "subaltern" relation in the square of opposition holds between:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. A and O</label>
+        <label class="option"><input type="radio" name="q39" />B. A and I (and E and O)</label>
+        <label class="option"><input type="radio" name="q39" />C. A and E</label>
+        <label class="option"><input type="radio" name="q39" />D. I and O</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: B</strong><br />
+        Subalternation links a universal to its corresponding particular: A→I and E→O. If the universal is true, the particular is true.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. "Straw man" fallacy is committed when one:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Accurately represents the opponent's view</label>
+        <label class="option"><input type="radio" name="q40" />B. Misrepresents the opponent's argument to attack it more easily</label>
+        <label class="option"><input type="radio" name="q40" />C. Uses statistics</label>
+        <label class="option"><input type="radio" name="q40" />D. Cites a relevant expert</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: B</strong><br />
+        A straw man distorts or exaggerates the opponent's position, then refutes the distorted version. It does not engage the actual argument.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. Match the pramana with its meaning:<br />List I: (P) Pratyaksha, (Q) Anumana, (R) Upamana, (S) Shabda<br />List II: (1) Inference, (2) Testimony, (3) Perception, (4) Comparison</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. P-3, Q-1, R-4, S-2</label>
+        <label class="option"><input type="radio" name="q41" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q41" />C. P-3, Q-4, R-1, S-2</label>
+        <label class="option"><input type="radio" name="q41" />D. P-2, Q-1, R-4, S-3</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: A</strong><br />
+        Pratyaksha = perception, Anumana = inference, Upamana = comparison, Shabda = testimony. Option C wrongly swaps inference and comparison.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. If all valid syllogisms must have exactly three terms, an argument using four distinct terms commits the fallacy of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. Four terms (quaternio terminorum)</label>
+        <label class="option"><input type="radio" name="q42" />B. Undistributed middle</label>
+        <label class="option"><input type="radio" name="q42" />C. Illicit major</label>
+        <label class="option"><input type="radio" name="q42" />D. Affirming the consequent</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: A</strong><br />
+        Using four terms violates the three-term rule, giving the "fallacy of four terms." It often results from an ambiguous middle term used in two senses.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. The "undistributed middle" fallacy occurs when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. The middle term is distributed in at least one premise</label>
+        <label class="option"><input type="radio" name="q43" />B. The middle term is not distributed in either premise</label>
+        <label class="option"><input type="radio" name="q43" />C. The conclusion is universal</label>
+        <label class="option"><input type="radio" name="q43" />D. There are three terms</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: B</strong><br />
+        A valid syllogism requires the middle term to be distributed at least once; failing this gives the undistributed-middle fallacy. The premises then fail to connect the terms properly.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. "Connotation" of a term increases as its denotation:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. Increases</label>
+        <label class="option"><input type="radio" name="q44" />B. Decreases</label>
+        <label class="option"><input type="radio" name="q44" />C. Stays exactly the same</label>
+        <label class="option"><input type="radio" name="q44" />D. Becomes zero</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: B</strong><br />
+        Connotation (attributes) and denotation (objects) vary inversely: adding attributes narrows the class of objects. For example, "animal" has wider denotation than "dog."</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. "Some politicians are lawyers; all lawyers studied law." A valid conclusion is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. All politicians studied law</label>
+        <label class="option"><input type="radio" name="q45" />B. Some politicians studied law</label>
+        <label class="option"><input type="radio" name="q45" />C. No politician studied law</label>
+        <label class="option"><input type="radio" name="q45" />D. All who studied law are politicians</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: B</strong><br />
+        The politician-lawyers all studied law, so "some politicians studied law" follows. "All politicians" overreaches the premises.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. A "tautology" in logic is a statement that is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Always false</label>
+        <label class="option"><input type="radio" name="q46" />B. Always true regardless of the truth values of its components</label>
+        <label class="option"><input type="radio" name="q46" />C. Sometimes true</label>
+        <label class="option"><input type="radio" name="q46" />D. Meaningless</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: B</strong><br />
+        A tautology is true under every interpretation (e.g., "P or not P"). A contradiction, by contrast, is always false.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. The fallacy of "hasty generalization" results from:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. A large, representative sample</label>
+        <label class="option"><input type="radio" name="q47" />B. Drawing a broad conclusion from insufficient or unrepresentative evidence</label>
+        <label class="option"><input type="radio" name="q47" />C. Valid deduction</label>
+        <label class="option"><input type="radio" name="q47" />D. Careful sampling</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: B</strong><br />
+        Hasty generalization leaps to a general claim from too few or biased cases. Adequate, representative evidence is needed for a sound generalization.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. In the series of relations, "Brother : Sister :: Uncle : ?", the best fit is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. Father</label>
+        <label class="option"><input type="radio" name="q48" />B. Aunt</label>
+        <label class="option"><input type="radio" name="q48" />C. Cousin</label>
+        <label class="option"><input type="radio" name="q48" />D. Nephew</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: B</strong><br />
+        Brother and sister are male/female counterparts at the same relational level, as are uncle and aunt. "Nephew" is a different generation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. Assertion (A): "Truth" applies to statements, while "validity" applies to arguments.<br />Reason (R): A statement can be true or false, whereas an argument's form can be valid or invalid.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q49" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q49" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q49" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: A</strong><br />
+        Truth is a property of propositions; validity is a property of argument forms — exactly what the reason states. Hence R correctly explains A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. "Vyapti" in Indian logic refers to the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Conclusion of an inference</label>
+        <label class="option"><input type="radio" name="q50" />B. Invariable concomitance (universal relation) between the sign and the inferred object</label>
+        <label class="option"><input type="radio" name="q50" />C. The example used</label>
+        <label class="option"><input type="radio" name="q50" />D. Sense perception</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: B</strong><br />
+        Vyapti is the invariable, universal relation (e.g., "wherever there is smoke, there is fire") that grounds valid inference. Without established vyapti, the inference is unreliable.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Paper 1 (General Aptitude) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

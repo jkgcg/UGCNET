@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Management (Paper 2) Practice - Marketing Management</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --primary: #0b7285;
+      --primary-dark: #0a5c6b;
+      --border: #dbe3ef;
+      --ok-bg: #ecfeff;
+      --ok-border: #99f6e4;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #eef5ff 0%, var(--bg) 35%, #f8fbff 100%);
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 28px auto;
+      padding: 0 16px 28px;
+    }
+
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.3rem;
+      color: #09345b;
+    }
+
+    .sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .question-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .q-title {
+      margin: 0 0 12px;
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .options {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    label.option {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      border: 1px solid #e5edf6;
+      border-radius: 8px;
+      padding: 10px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    label.option:hover {
+      background: #f8fbff;
+    }
+
+    .answer-box {
+      display: none;
+      border: 1px solid var(--ok-border);
+      background: var(--ok-bg);
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-top: 10px;
+      font-size: 0.95rem;
+    }
+
+    .answer-box strong {
+      color: #0f766e;
+    }
+
+    .toggle-btn {
+      border: none;
+      background: var(--primary);
+      color: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+
+    .toggle-btn:hover {
+      background: var(--primary-dark);
+    }
+
+    footer {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        margin-top: 16px;
+      }
+
+      .question-card {
+        padding: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Management (Paper 2) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Marketing Management | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Marketing concepts &amp; orientations, STP (segmentation, targeting, positioning), marketing mix (4Ps/7Ps), product life cycle &amp; new product development, pricing strategies, distribution channels &amp; supply, IMC &amp; promotion, consumer behaviour &amp; buying decision process, branding &amp; brand equity (Keller/Aaker), services marketing (gaps model, SERVQUAL), marketing research, and recent themes: digital &amp; social media marketing, influencer/content marketing, CRM &amp; personalization, omnichannel, sustainability/green marketing, and AI-driven analytics.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. Which sequence best reflects the STP framework when launching a new consumer product line?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. Positioning -> Segmentation -> Targeting</label>
+        <label class="option"><input type="radio" name="q1" />B. Segmentation -> Targeting -> Positioning</label>
+        <label class="option"><input type="radio" name="q1" />C. Targeting -> Positioning -> Segmentation</label>
+        <label class="option"><input type="radio" name="q1" />D. Segmentation -> Positioning -> Targeting</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1">
+        <strong>Correct Answer: B</strong><br />
+        Firms first segment the market, then choose target segment(s), and finally design a clear position. Option D is close but positioning logically follows target selection, not vice versa.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. A premium coffee chain introduces a low-priced variant in mass retail. This is most likely to create:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. Forward integration</label>
+        <label class="option"><input type="radio" name="q2" />B. Channel conflict only</label>
+        <label class="option"><input type="radio" name="q2" />C. Brand dilution risk due to downward line extension</label>
+        <label class="option"><input type="radio" name="q2" />D. Pure market development with no positioning effect</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2">
+        <strong>Correct Answer: C</strong><br />
+        Downward extension can increase reach but may weaken premium associations if not carefully differentiated. Option B is partial; channel conflict can happen, but dilution is the sharper strategic concern.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. In BCG matrix terms, a business with high market growth and low relative market share is categorized as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. Cash Cow</label>
+        <label class="option"><input type="radio" name="q3" />B. Question Mark</label>
+        <label class="option"><input type="radio" name="q3" />C. Star</label>
+        <label class="option"><input type="radio" name="q3" />D. Dog</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3">
+        <strong>Correct Answer: B</strong><br />
+        Question Marks operate in high-growth markets but lack strong share leadership. Option C (Star) requires both high growth and high relative market share.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. Assertion (A): Perceptual mapping is useful in repositioning decisions.<br />Reason (R): It visually captures customer perceptions of competing brands across selected attributes.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q4" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q4" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q4" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4">
+        <strong>Correct Answer: A</strong><br />
+        Perceptual maps show brand positions in consumers' minds and reveal whitespace for repositioning. The reason directly explains why this tool is strategically relevant.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. Match the following pricing objectives with the most suitable description:<br />
+      List I: (P) Market skimming, (Q) Penetration pricing, (R) Survival pricing, (S) Value-based pricing<br />
+      List II: (1) Price linked to perceived customer value, (2) Low entry price for rapid adoption, (3) High initial price to recover investment from early adopters, (4) Price set to cover variable costs in crisis conditions</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. P-3, Q-2, R-4, S-1</label>
+        <label class="option"><input type="radio" name="q5" />B. P-2, Q-3, R-1, S-4</label>
+        <label class="option"><input type="radio" name="q5" />C. P-3, Q-1, R-2, S-4</label>
+        <label class="option"><input type="radio" name="q5" />D. P-4, Q-2, R-3, S-1</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5">
+        <strong>Correct Answer: A</strong><br />
+        Skimming uses high initial pricing, penetration uses low entry pricing, survival pricing prioritizes continuity, and value-based pricing aligns with perceived value. Option C misclassifies penetration and value-based logic.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. Which measure best captures brand loyalty behaviorally?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. Unaided awareness percentage</label>
+        <label class="option"><input type="radio" name="q6" />B. Repeat purchase rate over time</label>
+        <label class="option"><input type="radio" name="q6" />C. Ad reach impressions</label>
+        <label class="option"><input type="radio" name="q6" />D. Distribution breadth alone</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6">
+        <strong>Correct Answer: B</strong><br />
+        Repeat purchase reflects observed loyalty behavior rather than just cognition. Option A measures awareness, which can exist even without repeat buying.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. In services marketing, heterogeneity primarily implies that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. Services cannot be stored in inventory</label>
+        <label class="option"><input type="radio" name="q7" />B. Service quality may vary across employees, time, and context</label>
+        <label class="option"><input type="radio" name="q7" />C. Customers cannot evaluate service outcomes</label>
+        <label class="option"><input type="radio" name="q7" />D. Services are always bundled with physical goods</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7">
+        <strong>Correct Answer: B</strong><br />
+        Heterogeneity means variability in service delivery and perceived quality. Option A refers to perishability, a different core characteristic of services.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. A firm adopts omnichannel retailing. Which outcome is most directly expected when integration is effective?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Isolated inventory pools with separate pricing logic</label>
+        <label class="option"><input type="radio" name="q8" />B. Seamless customer journey across online and offline touchpoints</label>
+        <label class="option"><input type="radio" name="q8" />C. Lower need for customer data unification</label>
+        <label class="option"><input type="radio" name="q8" />D. Elimination of post-purchase service expectations</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8">
+        <strong>Correct Answer: B</strong><br />
+        Omnichannel strategy centers on continuity of experience across channels. Option A reflects multichannel silos, not true omnichannel integration.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. Which statement best describes the concept of customer lifetime value (CLV)?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. Revenue from the customer's first purchase only</label>
+        <label class="option"><input type="radio" name="q9" />B. Net present value of future contribution from a customer relationship</label>
+        <label class="option"><input type="radio" name="q9" />C. Total market size of the industry</label>
+        <label class="option"><input type="radio" name="q9" />D. Cost of attracting one social media follower</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9">
+        <strong>Correct Answer: B</strong><br />
+        CLV estimates discounted future value from an ongoing customer relationship. Option A is a transaction metric, not a relationship-value measure.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. Assertion (A): High market share does not always imply high profitability.<br />Reason (R): Profitability depends on cost structure, positioning, and customer mix, not share alone.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q10" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q10" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q10" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10">
+        <strong>Correct Answer: A</strong><br />
+        Share can support scale benefits, but margins depend on many strategic and operational factors. The reason correctly explains why share and profitability are not perfectly coupled.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. In recent digital advertising practice (2024-2026), cookie deprecation has primarily pushed marketers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. Depend exclusively on third-party data brokers</label>
+        <label class="option"><input type="radio" name="q11" />B. Strengthen first-party data strategy and consent-led personalization</label>
+        <label class="option"><input type="radio" name="q11" />C. Eliminate segmentation in favor of mass messaging</label>
+        <label class="option"><input type="radio" name="q11" />D. Stop measuring campaign effectiveness</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11">
+        <strong>Correct Answer: B</strong><br />
+        Privacy shifts are driving brands toward consented first-party data, contextual targeting, and stronger CRM integration. Option A is the opposite of current compliance-oriented direction.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. AI-based recommendation engines in e-commerce are most effective when they optimize:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. Only click volume irrespective of returns and satisfaction</label>
+        <label class="option"><input type="radio" name="q12" />B. Short-term discount dependency</label>
+        <label class="option"><input type="radio" name="q12" />C. Relevance, conversion quality, and long-term customer value</label>
+        <label class="option"><input type="radio" name="q12" />D. Randomized product ordering to maximize novelty</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12">
+        <strong>Correct Answer: C</strong><br />
+        Best-performing recommendation systems balance immediate conversion with retention and value outcomes. Option A can inflate vanity metrics while harming experience quality.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. Which metric is most appropriate for evaluating upper-funnel digital campaign effectiveness?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. Brand lift and ad recall</label>
+        <label class="option"><input type="radio" name="q13" />B. Cart abandonment rate only</label>
+        <label class="option"><input type="radio" name="q13" />C. Cost per fulfilled order only</label>
+        <label class="option"><input type="radio" name="q13" />D. Return on inventory employed</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13">
+        <strong>Correct Answer: A</strong><br />
+        Upper-funnel goals center on awareness and consideration, where brand lift and recall are suitable indicators. Option B is lower-funnel conversion behavior.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. A D2C brand reports high traffic but low conversion. Which diagnostic is most directly useful first?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. Price elasticity by micro-segment and checkout friction analysis</label>
+        <label class="option"><input type="radio" name="q14" />B. Office productivity audit</label>
+        <label class="option"><input type="radio" name="q14" />C. Competitor annual report cover design</label>
+        <label class="option"><input type="radio" name="q14" />D. Distributor margin benchmarking only</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14">
+        <strong>Correct Answer: A</strong><br />
+        Conversion issues often stem from value mismatch, pricing perception, and checkout/user experience barriers. Option D may matter later but is not the most immediate D2C funnel diagnosis.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. Match the following contemporary marketing themes with the closest strategic response:<br />
+      List I: (P) Creator economy growth, (Q) Retail media networks, (R) Short-form video dominance, (S) GenAI content adoption<br />
+      List II: (1) Governance for disclosure and authenticity controls, (2) Closed-loop measurement near point of purchase, (3) Community-led influence with niche trust clusters, (4) Fast creative testing and iteration</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. P-3, Q-2, R-4, S-1</label>
+        <label class="option"><input type="radio" name="q15" />B. P-2, Q-3, R-1, S-4</label>
+        <label class="option"><input type="radio" name="q15" />C. P-4, Q-1, R-2, S-3</label>
+        <label class="option"><input type="radio" name="q15" />D. P-3, Q-4, R-2, S-1</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15">
+        <strong>Correct Answer: A</strong><br />
+        Creator economy aligns with community trust (P-3), retail media with purchase-proximate measurement (Q-2), short video with rapid creative cycles (R-4), and GenAI with authenticity governance (S-1). Option D mismatches retail media and video dynamics.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. Assertion (A): Green marketing claims require stronger substantiation in current regulatory and consumer scrutiny contexts.<br />Reason (R): Unverified sustainability claims can lead to reputational damage and allegations of greenwashing.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q16" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q16" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q16" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16">
+        <strong>Correct Answer: A</strong><br />
+        Marketing communications around sustainability now face high scrutiny from regulators and stakeholders. The reason directly explains why evidence-backed claims are necessary.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. For a mature product category with intense competition, which strategy is typically more viable?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. Focus only on awareness expansion without differentiation</label>
+        <label class="option"><input type="radio" name="q17" />B. Micro-segmentation with differentiated value propositions and retention programs</label>
+        <label class="option"><input type="radio" name="q17" />C. Uniform pricing and communication for all customer groups</label>
+        <label class="option"><input type="radio" name="q17" />D. Withdraw all promotional efforts to protect margin</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17">
+        <strong>Correct Answer: B</strong><br />
+        Mature markets reward precision targeting, differentiated offers, and loyalty economics. Option C ignores heterogeneity and often weakens relevance.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. Which concept best explains why customers may prefer a known but slightly inferior brand?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. Cognitive dissonance reduction and perceived risk minimization</label>
+        <label class="option"><input type="radio" name="q18" />B. Perfect market information availability</label>
+        <label class="option"><input type="radio" name="q18" />C. Zero switching costs in all categories</label>
+        <label class="option"><input type="radio" name="q18" />D. Complete rational utility maximization with no heuristics</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18">
+        <strong>Correct Answer: A</strong><br />
+        Familiar brands can lower perceived purchase risk and post-purchase anxiety. Option D is unrealistic in most consumer contexts where heuristics are common.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. In account-based marketing (ABM) for B2B firms, success is most strongly tied to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. Large untargeted lead volume</label>
+        <label class="option"><input type="radio" name="q19" />B. Alignment between sales and marketing on high-value account plays</label>
+        <label class="option"><input type="radio" name="q19" />C. Replacing relationship management with programmatic ads only</label>
+        <label class="option"><input type="radio" name="q19" />D. Uniform messaging to all industries</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19">
+        <strong>Correct Answer: B</strong><br />
+        ABM relies on coordinated sales-marketing execution for selected strategic accounts. Option A fits broad demand generation, not ABM precision targeting.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. In 2024-2026 brand strategy discussions, what is a key implication of rising social commerce?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. Separation of content and commerce is increasing</label>
+        <label class="option"><input type="radio" name="q20" />B. Discovery-to-purchase journey is increasingly compressed within platform ecosystems</label>
+        <label class="option"><input type="radio" name="q20" />C. Influencer credibility is no longer relevant</label>
+        <label class="option"><input type="radio" name="q20" />D. Customer reviews have negligible impact on conversion</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20">
+        <strong>Correct Answer: B</strong><br />
+        Social commerce integrates inspiration, validation, and checkout in fewer steps. Option A is opposite to the observed convergence of content and transaction.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. A firm uses contribution-margin-based SKU rationalization. Which criterion is most suitable?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. Keep SKUs with high volume but persistently negative contribution</label>
+        <label class="option"><input type="radio" name="q21" />B. Prioritize SKUs with healthy contribution and strategic role in portfolio architecture</label>
+        <label class="option"><input type="radio" name="q21" />C. Eliminate all niche SKUs regardless of role</label>
+        <label class="option"><input type="radio" name="q21" />D. Optimize only based on packaging color preference surveys</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21">
+        <strong>Correct Answer: B</strong><br />
+        Portfolio decisions should consider both unit economics and strategic complementarity. Option A can destroy profitability if volume does not cover incremental cost.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. Assertion (A): Dynamic pricing can improve revenue efficiency in categories with fluctuating demand.<br />Reason (R): It allows price adaptation based on demand signals, inventory levels, and customer context.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q22" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q22" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q22" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22">
+        <strong>Correct Answer: A</strong><br />
+        Dynamic pricing supports yield optimization under variable demand and capacity conditions. The reason correctly states the mechanism that drives this advantage.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. Which KPI best reflects the efficiency of converting marketing spend into incremental sales value?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. Marketing ROI (incremental profit attributable to marketing / marketing investment)</label>
+        <label class="option"><input type="radio" name="q23" />B. Number of internal review meetings</label>
+        <label class="option"><input type="radio" name="q23" />C. Storefront wallpaper refresh frequency</label>
+        <label class="option"><input type="radio" name="q23" />D. Gross domestic product growth rate</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23">
+        <strong>Correct Answer: A</strong><br />
+        Marketing ROI links incremental financial outcome to marketing investment, making it a direct efficiency measure. Option D is macroeconomic context, not campaign performance.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. In contemporary brand safety governance, what is the most robust approach?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. Broad ad placement without exclusion criteria</label>
+        <label class="option"><input type="radio" name="q24" />B. Contextual controls, exclusion lists, and periodic independent verification</label>
+        <label class="option"><input type="radio" name="q24" />C. Rely only on platform self-certification with no audits</label>
+        <label class="option"><input type="radio" name="q24" />D. Shift all budget to unmeasured channels</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24">
+        <strong>Correct Answer: B</strong><br />
+        Strong brand safety requires proactive controls and verification beyond default platform settings. Option C may leave significant unmanaged exposure.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. Which recent trend best reflects the shift from campaign thinking to always-on marketing systems?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Annual one-time creative launch with no optimization</label>
+        <label class="option"><input type="radio" name="q25" />B. Continuous experimentation, rapid learning loops, and modular creative deployment</label>
+        <label class="option"><input type="radio" name="q25" />C. Eliminating marketing automation due to complexity</label>
+        <label class="option"><input type="radio" name="q25" />D. Treating attribution as unnecessary in digital channels</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25">
+        <strong>Correct Answer: B</strong><br />
+        Modern marketing operating models emphasize ongoing optimization instead of isolated campaign bursts. Option A represents a legacy model with low responsiveness.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. Which framework best helps prioritize target accounts in B2B marketing?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. Random lead selection based on volume</label>
+        <label class="option"><input type="radio" name="q26" />B. ICP fit, intent signals, and deal potential scoring</label>
+        <label class="option"><input type="radio" name="q26" />C. Social media followers count only</label>
+        <label class="option"><input type="radio" name="q26" />D. Geographic distance alone</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26">
+        <strong>Correct Answer: B</strong><br />
+        Account prioritization is strongest when firmographic fit and buying intent are combined with economic potential. Option A optimizes activity, not value.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. In brand portfolio strategy, a "fighter brand" is mainly introduced to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. Replace the flagship premium brand identity</label>
+        <label class="option"><input type="radio" name="q27" />B. Defend share in price-sensitive segments without diluting core flagship</label>
+        <label class="option"><input type="radio" name="q27" />C. Exit competitive categories rapidly</label>
+        <label class="option"><input type="radio" name="q27" />D. Eliminate channel partners</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27">
+        <strong>Correct Answer: B</strong><br />
+        Fighter brands protect core equity while addressing low-price competition through differentiated architecture. Option A risks harming flagship positioning.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. Assertion (A): Marketing attribution has shifted toward mixed methods in recent years.<br />Reason (R): Privacy limits and channel complexity make single-touch attribution increasingly unreliable.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q28" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q28" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q28" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28">
+        <strong>Correct Answer: A</strong><br />
+        Organizations increasingly combine MMM, experiments, and platform analytics for better signal quality. The reason explains why this shift is necessary.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. Match the following branding terms with their closest meaning:<br />
+      List I: (P) Brand salience, (Q) Brand imagery, (R) Brand resonance, (S) Brand performance<br />
+      List II: (1) Functional fulfillment and product quality, (2) Depth of psychological bond and loyalty, (3) Recall and recognition in buying situations, (4) Symbolic and experiential associations</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. P-3, Q-4, R-2, S-1</label>
+        <label class="option"><input type="radio" name="q29" />B. P-4, Q-3, R-2, S-1</label>
+        <label class="option"><input type="radio" name="q29" />C. P-3, Q-2, R-4, S-1</label>
+        <label class="option"><input type="radio" name="q29" />D. P-1, Q-4, R-2, S-3</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29">
+        <strong>Correct Answer: A</strong><br />
+        Salience is recall, imagery is symbolic meaning, performance is functional utility, and resonance reflects deep loyalty. Option B swaps salience and imagery.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. Which pricing tactic is most aligned with revenue management in constrained-capacity businesses?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. Uniform fixed pricing irrespective of demand patterns</label>
+        <label class="option"><input type="radio" name="q30" />B. Dynamic segmentation-based pricing using demand and time signals</label>
+        <label class="option"><input type="radio" name="q30" />C. Cost-plus pricing only without demand input</label>
+        <label class="option"><input type="radio" name="q30" />D. Free pricing for peak periods</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30">
+        <strong>Correct Answer: B</strong><br />
+        Revenue management depends on demand-aware pricing across time and segments. Option A cannot capture willingness-to-pay variation.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. Which metric best diagnoses whether discounts are eroding brand profitability?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. Gross margin after promotional spend by segment</label>
+        <label class="option"><input type="radio" name="q31" />B. Number of coupon codes created</label>
+        <label class="option"><input type="radio" name="q31" />C. Social likes per campaign</label>
+        <label class="option"><input type="radio" name="q31" />D. Website color palette consistency</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31">
+        <strong>Correct Answer: A</strong><br />
+        Post-promotion margin by segment reveals whether discount-led volume creates or destroys value. Option B is an activity metric without profitability insight.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. In 2024-2026, why are retail media networks strategically important for brands?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. They eliminate the need for creative quality</label>
+        <label class="option"><input type="radio" name="q32" />B. They combine first-party shopper data with near-purchase ad placement</label>
+        <label class="option"><input type="radio" name="q32" />C. They replace all upper-funnel channels permanently</label>
+        <label class="option"><input type="radio" name="q32" />D. They avoid measurement by design</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32">
+        <strong>Correct Answer: B</strong><br />
+        Retail media offers actionable audience data and high-intent context close to conversion. Option C is too absolute and strategically narrow.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. Which statement best distinguishes market penetration from market development?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Penetration targets new markets with new products</label>
+        <label class="option"><input type="radio" name="q33" />B. Penetration increases share in existing markets with existing products</label>
+        <label class="option"><input type="radio" name="q33" />C. Development means selling existing products to existing markets only</label>
+        <label class="option"><input type="radio" name="q33" />D. There is no meaningful distinction</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33">
+        <strong>Correct Answer: B</strong><br />
+        Market penetration deepens existing market presence with existing offerings. Market development, by contrast, seeks new markets for current products.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. Assertion (A): Brand communities can increase retention and advocacy.<br />Reason (R): Social identity and peer interaction raise perceived belonging and switching resistance.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q34" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q34" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q34" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34">
+        <strong>Correct Answer: A</strong><br />
+        Community-driven engagement often improves repeat behavior and referral intent. The reason captures psychological mechanisms behind these outcomes.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. Which insight is most useful for improving checkout completion in e-commerce?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Drop-off analysis by checkout step and payment mode</label>
+        <label class="option"><input type="radio" name="q35" />B. Number of employees in HR department</label>
+        <label class="option"><input type="radio" name="q35" />C. Gross national income trend only</label>
+        <label class="option"><input type="radio" name="q35" />D. Weekly email volume sent internally</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35">
+        <strong>Correct Answer: A</strong><br />
+        Step-level funnel analysis pinpoints friction and payment failure points that directly affect completion. Other options are unrelated to checkout optimization.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. Match the following with suitable channel strategy:<br />
+      List I: (P) Intensive distribution, (Q) Selective distribution, (R) Exclusive distribution, (S) Direct-to-consumer<br />
+      List II: (1) Broad availability through many outlets, (2) Limited authorized intermediaries, (3) Single/few channel partners with territorial control, (4) Brand sells directly to end customer</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q36" />B. P-2, Q-1, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q36" />C. P-1, Q-3, R-2, S-4</label>
+        <label class="option"><input type="radio" name="q36" />D. P-4, Q-2, R-3, S-1</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36">
+        <strong>Correct Answer: A</strong><br />
+        Intensive means maximum spread, selective means curated intermediaries, exclusive means controlled limited partners, and D2C means direct selling. Option B swaps P and Q.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. Which customer metric most strongly supports retention-led growth strategy?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. Churn rate segmented by cohort and value tier</label>
+        <label class="option"><input type="radio" name="q37" />B. Total ad impressions only</label>
+        <label class="option"><input type="radio" name="q37" />C. Number of press releases issued</label>
+        <label class="option"><input type="radio" name="q37" />D. Billboard count across cities</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37">
+        <strong>Correct Answer: A</strong><br />
+        Cohort-level churn analysis identifies retention weak points and high-value attrition risk. Impressions alone cannot diagnose retention leakage.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. In responsible marketing AI use, which control is most important for generated content?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. Publish outputs without review to maximize speed</label>
+        <label class="option"><input type="radio" name="q38" />B. Human review, disclosure policy, and factual validation workflow</label>
+        <label class="option"><input type="radio" name="q38" />C. Disable all brand guidelines</label>
+        <label class="option"><input type="radio" name="q38" />D. Remove legal approval in regulated categories</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38">
+        <strong>Correct Answer: B</strong><br />
+        Governance for GenAI marketing needs accuracy checks, policy compliance, and accountable review layers. Option A increases misinformation and legal risk.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. Assertion (A): Creator partnerships perform better when briefs preserve creator-native storytelling.<br />Reason (R): Over-scripted brand messaging can reduce authenticity signals and engagement quality.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q39" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q39" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q39" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39">
+        <strong>Correct Answer: A</strong><br />
+        Creator effectiveness depends on trust and perceived authenticity within audience norms. The reason correctly identifies why rigid scripts can underperform.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. Which positioning statement is strongest by design?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. For everyone, we are the best at everything</label>
+        <label class="option"><input type="radio" name="q40" />B. For [target], our [category] provides [distinct benefit] because [reason to believe]</label>
+        <label class="option"><input type="radio" name="q40" />C. We will change all markets at once</label>
+        <label class="option"><input type="radio" name="q40" />D. We are premium and value simultaneously without trade-off clarification</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40">
+        <strong>Correct Answer: B</strong><br />
+        Strong positioning explicitly states target, frame of reference, differentiated benefit, and supporting proof. Option A lacks focus and credibility.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. Which experiment design best estimates causal lift from a digital campaign?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. Before-after comparison without control group</label>
+        <label class="option"><input type="radio" name="q41" />B. Randomized holdout test with treatment and control cohorts</label>
+        <label class="option"><input type="radio" name="q41" />C. Creative preference poll among employees only</label>
+        <label class="option"><input type="radio" name="q41" />D. Competitor ad observation</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41">
+        <strong>Correct Answer: B</strong><br />
+        Randomized holdouts provide stronger causal inference than simple trend comparisons. Option A is vulnerable to confounding effects.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. In a subscription business, which pricing architecture often improves retention without deep discounting?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. Single inflexible plan for all users</label>
+        <label class="option"><input type="radio" name="q42" />B. Tiered plans aligned to usage intensity and value perception</label>
+        <label class="option"><input type="radio" name="q42" />C. Frequent random price changes without communication</label>
+        <label class="option"><input type="radio" name="q42" />D. Mandatory annual lock-in for all segments</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42">
+        <strong>Correct Answer: B</strong><br />
+        Tiered value-based pricing improves fit across customer needs while protecting willingness-to-pay. Option A ignores heterogeneity and can raise churn.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. Assertion (A): Marketing and finance alignment is critical for profitable growth decisions.<br />Reason (R): Campaign choices should be evaluated on incremental contribution, not only top-line volume.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q43" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q43" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q43" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43">
+        <strong>Correct Answer: A</strong><br />
+        Profitable growth requires integrated commercial and financial metrics. The reason explains why volume-only optimization can mislead strategy.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. Match the following with the closest metric interpretation:<br />
+      List I: (P) CAC, (Q) LTV:CAC ratio, (R) ROAS, (S) NPS<br />
+      List II: (1) Advocacy likelihood, (2) Acquisition cost per customer, (3) Return on ad spend, (4) Unit-economics balance of value vs acquisition cost</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. P-2, Q-4, R-3, S-1</label>
+        <label class="option"><input type="radio" name="q44" />B. P-4, Q-2, R-3, S-1</label>
+        <label class="option"><input type="radio" name="q44" />C. P-2, Q-3, R-4, S-1</label>
+        <label class="option"><input type="radio" name="q44" />D. P-1, Q-4, R-3, S-2</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44">
+        <strong>Correct Answer: A</strong><br />
+        CAC is acquisition cost, LTV:CAC indicates economic balance, ROAS evaluates ad returns, and NPS captures advocacy. Option C swaps Q and R.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. Which communication strategy is most suitable for high-involvement purchase categories?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Impulse-oriented messaging with no information depth</label>
+        <label class="option"><input type="radio" name="q45" />B. Content that supports comparison, risk reduction, and expert validation</label>
+        <label class="option"><input type="radio" name="q45" />C. Exclusive dependence on meme marketing</label>
+        <label class="option"><input type="radio" name="q45" />D. No post-purchase communication</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45">
+        <strong>Correct Answer: B</strong><br />
+        High-involvement buyers need reassurance through information quality and proof. Option A fits low-involvement impulse categories better.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. Which factor most strongly determines effectiveness of personalized email campaigns?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Sending frequency alone</label>
+        <label class="option"><input type="radio" name="q46" />B. Relevance of message triggered by behavior and lifecycle stage</label>
+        <label class="option"><input type="radio" name="q46" />C. Maximum subject line length always</label>
+        <label class="option"><input type="radio" name="q46" />D. Use of all-caps promotional text</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46">
+        <strong>Correct Answer: B</strong><br />
+        Personalization works when timing and content match customer context and intent. Frequency without relevance often increases unsubscribe risk.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. In category management, which action best improves shelf productivity?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. Allocate space equally across all SKUs</label>
+        <label class="option"><input type="radio" name="q47" />B. Optimize facings using demand elasticity and contribution data</label>
+        <label class="option"><input type="radio" name="q47" />C. Keep underperforming SKUs for visual variety only</label>
+        <label class="option"><input type="radio" name="q47" />D. Remove top sellers to increase novelty</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47">
+        <strong>Correct Answer: B</strong><br />
+        Shelf productivity improves when space is linked to demand response and margin contribution. Option A ignores category economics.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. Assertion (A): Consistent brand codes improve memory structures over time.<br />Reason (R): Repeated distinctive assets aid recognition under low attention conditions.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q48" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q48" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q48" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48">
+        <strong>Correct Answer: A</strong><br />
+        Distinctive brand assets build memory salience through repetition and consistency. The reason correctly explains this mechanism.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. Match the following sales promotion tools with primary objective:<br />
+      List I: (P) Coupons, (Q) Trade allowance, (R) Sampling, (S) Loyalty points<br />
+      List II: (1) Encourage trial, (2) Improve repeat purchase, (3) Stimulate retailer support, (4) Trigger short-term consumer response</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. P-4, Q-3, R-1, S-2</label>
+        <label class="option"><input type="radio" name="q49" />B. P-1, Q-3, R-4, S-2</label>
+        <label class="option"><input type="radio" name="q49" />C. P-4, Q-2, R-1, S-3</label>
+        <label class="option"><input type="radio" name="q49" />D. P-3, Q-4, R-1, S-2</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49">
+        <strong>Correct Answer: A</strong><br />
+        Coupons drive short-term consumer action, trade allowance supports channel push, sampling promotes trial, and loyalty points support repeat behavior. Option B swaps coupon and sampling goals.
+      </div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. Which strategic marketing principle is most suitable for sustainable long-term growth?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Optimize only for quarterly volume spikes</label>
+        <label class="option"><input type="radio" name="q50" />B. Balance brand building and performance marketing with clear measurement architecture</label>
+        <label class="option"><input type="radio" name="q50" />C. Remove all experimentation from campaigns</label>
+        <label class="option"><input type="radio" name="q50" />D. Focus solely on discount-led acquisition</label>
+      </div>
+      <button class="toggle-btn" onclick="toggleAnswer('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50">
+        <strong>Correct Answer: B</strong><br />
+        Durable growth requires both long-term brand demand creation and short-term conversion efficiency, governed by robust measurement. Option D can erode margins and brand equity.
+      </div>
+    </section>
+
+    <footer>
+      Practice set prepared for UGC NET Management (Paper 2) style revision.
+    </footer>
+  </div>
+
+  <script>
+    function toggleAnswer(id, btn) {
+      var box = document.getElementById(id);
+      var isHidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = isHidden ? "block" : "none";
+      btn.textContent = isHidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

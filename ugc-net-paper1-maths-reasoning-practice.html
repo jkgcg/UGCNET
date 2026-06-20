@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Paper 1 Practice - Mathematical Reasoning &amp; Aptitude</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #16a34a; --primary-dark: #15803d; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #e6f7ec 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #166534; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Paper 1 (General Aptitude) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Mathematical Reasoning &amp; Aptitude | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Number series &amp; patterns; ratio &amp; proportion; percentages, profit &amp; loss; averages; time-speed-distance &amp; work; simple &amp; compound interest; permutations &amp; combinations basics; letter/coding-decoding numbers; mathematical logic (statements, implications, quantifiers); sets &amp; Venn relations; and arithmetic reasoning. Work each problem step by step before checking the answer.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. Find the next number in the series: 2, 6, 12, 20, 30, ?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. 36</label>
+        <label class="option"><input type="radio" name="q1" />B. 40</label>
+        <label class="option"><input type="radio" name="q1" />C. 42</label>
+        <label class="option"><input type="radio" name="q1" />D. 44</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: C</strong><br />
+        Differences are 4, 6, 8, 10, then 12, so 30 + 12 = 42. Equivalently the terms are n(n+1): 1·2, 2·3, 3·4, …, 6·7 = 42.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. If the ratio of two numbers is 3 : 5 and their sum is 64, the larger number is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. 24</label>
+        <label class="option"><input type="radio" name="q2" />B. 36</label>
+        <label class="option"><input type="radio" name="q2" />C. 40</label>
+        <label class="option"><input type="radio" name="q2" />D. 45</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: C</strong><br />
+        Total parts = 3 + 5 = 8, so one part = 64 ÷ 8 = 8. The larger number = 5 × 8 = 40 (the smaller is 24).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. 25% of a number is 80. What is the number?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. 240</label>
+        <label class="option"><input type="radio" name="q3" />B. 320</label>
+        <label class="option"><input type="radio" name="q3" />C. 360</label>
+        <label class="option"><input type="radio" name="q3" />D. 400</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: B</strong><br />
+        If 25% = 80, then 100% = 80 × 4 = 320. Dividing 80 by 0.25 gives the same result.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. The average of 5 consecutive even numbers is 30. The largest of them is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. 32</label>
+        <label class="option"><input type="radio" name="q4" />B. 34</label>
+        <label class="option"><input type="radio" name="q4" />C. 36</label>
+        <label class="option"><input type="radio" name="q4" />D. 38</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: B</strong><br />
+        For consecutive numbers, the average is the middle term, so the numbers are 26, 28, 30, 32, 34. The largest is 34.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. A train travels 360 km in 4 hours. Its speed in km/h is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. 80</label>
+        <label class="option"><input type="radio" name="q5" />B. 85</label>
+        <label class="option"><input type="radio" name="q5" />C. 90</label>
+        <label class="option"><input type="radio" name="q5" />D. 95</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: C</strong><br />
+        Speed = distance ÷ time = 360 ÷ 4 = 90 km/h.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. If a shopkeeper sells an article for ₹240 at a 20% profit, the cost price was:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. ₹180</label>
+        <label class="option"><input type="radio" name="q6" />B. ₹192</label>
+        <label class="option"><input type="radio" name="q6" />C. ₹200</label>
+        <label class="option"><input type="radio" name="q6" />D. ₹210</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: C</strong><br />
+        SP = CP × 1.20, so CP = 240 ÷ 1.20 = ₹200. A profit of 20% on ₹200 gives ₹40, confirming SP = ₹240.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. Complete the series: 3, 9, 27, 81, ?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. 162</label>
+        <label class="option"><input type="radio" name="q7" />B. 216</label>
+        <label class="option"><input type="radio" name="q7" />C. 243</label>
+        <label class="option"><input type="radio" name="q7" />D. 729</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: C</strong><br />
+        Each term is multiplied by 3 (powers of 3): 3¹, 3², 3³, 3⁴, 3⁵ = 243.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. The simple interest on ₹5,000 at 8% per annum for 2 years is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. ₹600</label>
+        <label class="option"><input type="radio" name="q8" />B. ₹700</label>
+        <label class="option"><input type="radio" name="q8" />C. ₹800</label>
+        <label class="option"><input type="radio" name="q8" />D. ₹900</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: C</strong><br />
+        SI = (P × R × T) ÷ 100 = (5000 × 8 × 2) ÷ 100 = ₹800.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. If 5 workers build a wall in 12 days, how many days will 10 workers take (same rate)?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. 4 days</label>
+        <label class="option"><input type="radio" name="q9" />B. 6 days</label>
+        <label class="option"><input type="radio" name="q9" />C. 8 days</label>
+        <label class="option"><input type="radio" name="q9" />D. 24 days</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: B</strong><br />
+        Work is inversely proportional to workers: 5 × 12 = 60 worker-days. With 10 workers, days = 60 ÷ 10 = 6.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. What is 15% of 15% of 2000?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. 30</label>
+        <label class="option"><input type="radio" name="q10" />B. 45</label>
+        <label class="option"><input type="radio" name="q10" />C. 60</label>
+        <label class="option"><input type="radio" name="q10" />D. 300</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: B</strong><br />
+        15% of 2000 = 300; 15% of 300 = 45. (Note: 15% of 15% = 2.25% of 2000 = 45.)</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. In a certain code, if CAT = 24 (C=3, A=1, T=20; sum × 1), then DOG equals (D=4, O=15, G=7, sum):</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. 24</label>
+        <label class="option"><input type="radio" name="q11" />B. 26</label>
+        <label class="option"><input type="radio" name="q11" />C. 28</label>
+        <label class="option"><input type="radio" name="q11" />D. 30</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: B</strong><br />
+        Using position values, D+O+G = 4 + 15 + 7 = 26. (Check: C+A+T = 3+1+20 = 24, matching the given rule.)</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. The value of 2³ + 3² − 4¹ is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. 11</label>
+        <label class="option"><input type="radio" name="q12" />B. 12</label>
+        <label class="option"><input type="radio" name="q12" />C. 13</label>
+        <label class="option"><input type="radio" name="q12" />D. 14</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: C</strong><br />
+        2³ = 8, 3² = 9, 4¹ = 4, so 8 + 9 − 4 = 13.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. A sum doubles in 5 years at simple interest. The rate of interest per annum is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. 10%</label>
+        <label class="option"><input type="radio" name="q13" />B. 15%</label>
+        <label class="option"><input type="radio" name="q13" />C. 20%</label>
+        <label class="option"><input type="radio" name="q13" />D. 25%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: C</strong><br />
+        Doubling means interest equals the principal, so SI = P over 5 years. Rate = (100 × P) ÷ (P × 5) = 20% per annum.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. If the average of 10, 15, x, 25 is 20, then x equals:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. 25</label>
+        <label class="option"><input type="radio" name="q14" />B. 28</label>
+        <label class="option"><input type="radio" name="q14" />C. 30</label>
+        <label class="option"><input type="radio" name="q14" />D. 35</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: C</strong><br />
+        Sum must be 20 × 4 = 80. So x = 80 − (10 + 15 + 25) = 80 − 50 = 30.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. How many three-digit numbers can be formed using digits 1, 2, 3 without repetition?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. 3</label>
+        <label class="option"><input type="radio" name="q15" />B. 6</label>
+        <label class="option"><input type="radio" name="q15" />C. 9</label>
+        <label class="option"><input type="radio" name="q15" />D. 27</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: B</strong><br />
+        With no repetition, arrangements = 3! = 3 × 2 × 1 = 6. (With repetition allowed it would be 3³ = 27.)</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. The next term in the series 1, 4, 9, 16, 25, ? is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. 30</label>
+        <label class="option"><input type="radio" name="q16" />B. 36</label>
+        <label class="option"><input type="radio" name="q16" />C. 49</label>
+        <label class="option"><input type="radio" name="q16" />D. 64</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: B</strong><br />
+        These are perfect squares: 1², 2², 3², 4², 5², so the next is 6² = 36.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. A car covers a distance at 60 km/h and returns at 40 km/h. Its average speed for the whole journey is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. 48 km/h</label>
+        <label class="option"><input type="radio" name="q17" />B. 50 km/h</label>
+        <label class="option"><input type="radio" name="q17" />C. 52 km/h</label>
+        <label class="option"><input type="radio" name="q17" />D. 55 km/h</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: A</strong><br />
+        Average speed for equal distances = 2ab ÷ (a+b) = (2 × 60 × 40) ÷ 100 = 4800 ÷ 100 = 48 km/h. The simple mean (50) is incorrect here.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. If A is taller than B, and C is shorter than B, who is the shortest?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. A</label>
+        <label class="option"><input type="radio" name="q18" />B. B</label>
+        <label class="option"><input type="radio" name="q18" />C. C</label>
+        <label class="option"><input type="radio" name="q18" />D. Cannot be determined</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: C</strong><br />
+        A &gt; B and B &gt; C give the order A &gt; B &gt; C, so C is the shortest. The relations are fully determined.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. The compound interest on ₹1,000 at 10% per annum for 2 years (compounded annually) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. ₹200</label>
+        <label class="option"><input type="radio" name="q19" />B. ₹210</label>
+        <label class="option"><input type="radio" name="q19" />C. ₹220</label>
+        <label class="option"><input type="radio" name="q19" />D. ₹121</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: B</strong><br />
+        Amount = 1000 × (1.1)² = 1000 × 1.21 = ₹1,210, so CI = 1210 − 1000 = ₹210. Simple interest would be only ₹200, the difference being interest on interest.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. If "+" means "×", "×" means "−", "−" means "÷", and "÷" means "+", then 6 + 2 × 4 − 2 = ?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. 8</label>
+        <label class="option"><input type="radio" name="q20" />B. 10</label>
+        <label class="option"><input type="radio" name="q20" />C. 12</label>
+        <label class="option"><input type="radio" name="q20" />D. 14</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: B</strong><br />
+        Substituting: 6 × 2 − (4 ÷ 2) = 12 − 2 = 10. (Apply division before subtraction by BODMAS.)</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. The HCF of 12 and 18 is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. 2</label>
+        <label class="option"><input type="radio" name="q21" />B. 3</label>
+        <label class="option"><input type="radio" name="q21" />C. 6</label>
+        <label class="option"><input type="radio" name="q21" />D. 36</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: C</strong><br />
+        12 = 2²×3, 18 = 2×3²; common factors give HCF = 2×3 = 6. (Their LCM, by contrast, is 36.)</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. A man spends 75% of his income and saves ₹2,000. His income is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. ₹6,000</label>
+        <label class="option"><input type="radio" name="q22" />B. ₹8,000</label>
+        <label class="option"><input type="radio" name="q22" />C. ₹10,000</label>
+        <label class="option"><input type="radio" name="q22" />D. ₹12,000</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: B</strong><br />
+        Savings = 25% of income = ₹2,000, so income = 2000 ÷ 0.25 = ₹8,000.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. Find the odd one out: 2, 3, 5, 7, 9, 11</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. 3</label>
+        <label class="option"><input type="radio" name="q23" />B. 5</label>
+        <label class="option"><input type="radio" name="q23" />C. 9</label>
+        <label class="option"><input type="radio" name="q23" />D. 11</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: C</strong><br />
+        All except 9 are prime numbers; 9 = 3 × 3 is composite. Hence 9 is the odd one out.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. The product of two numbers is 96 and their HCF is 4. Their LCM is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. 12</label>
+        <label class="option"><input type="radio" name="q24" />B. 16</label>
+        <label class="option"><input type="radio" name="q24" />C. 24</label>
+        <label class="option"><input type="radio" name="q24" />D. 32</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: C</strong><br />
+        Product = HCF × LCM, so LCM = 96 ÷ 4 = 24.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. If 1 is added to both numerator and denominator of 2/3, the new fraction is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. 1/2</label>
+        <label class="option"><input type="radio" name="q25" />B. 3/4</label>
+        <label class="option"><input type="radio" name="q25" />C. 2/4</label>
+        <label class="option"><input type="radio" name="q25" />D. 3/5</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: B</strong><br />
+        (2+1)/(3+1) = 3/4.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. A clock shows 3:00. The angle between the hour and minute hands is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. 60°</label>
+        <label class="option"><input type="radio" name="q26" />B. 90°</label>
+        <label class="option"><input type="radio" name="q26" />C. 120°</label>
+        <label class="option"><input type="radio" name="q26" />D. 180°</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: B</strong><br />
+        Each hour mark = 30°. At 3:00 the hands are 3 marks apart = 3 × 30° = 90° (a right angle).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. The series 5, 11, 23, 47, ? follows the rule (×2 + 1). The next term is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. 93</label>
+        <label class="option"><input type="radio" name="q27" />B. 94</label>
+        <label class="option"><input type="radio" name="q27" />C. 95</label>
+        <label class="option"><input type="radio" name="q27" />D. 96</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: C</strong><br />
+        Each term = previous × 2 + 1: 47 × 2 + 1 = 95. (Check: 5→11→23→47 all follow the same rule.)</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. In a class of 40 students, 60% are girls. The number of boys is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. 14</label>
+        <label class="option"><input type="radio" name="q28" />B. 16</label>
+        <label class="option"><input type="radio" name="q28" />C. 18</label>
+        <label class="option"><input type="radio" name="q28" />D. 24</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: B</strong><br />
+        Girls = 60% of 40 = 24, so boys = 40 − 24 = 16 (i.e., 40% of 40).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. The logical negation of "All students passed" is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. No student passed</label>
+        <label class="option"><input type="radio" name="q29" />B. At least one student did not pass</label>
+        <label class="option"><input type="radio" name="q29" />C. All students failed</label>
+        <label class="option"><input type="radio" name="q29" />D. Some students passed</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: B</strong><br />
+        The negation of "all passed" is "not all passed," i.e., at least one did not pass. "No student passed" (A) is a stronger, different statement.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. If P : Q = 2 : 3 and Q : R = 4 : 5, then P : R equals:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. 8 : 15</label>
+        <label class="option"><input type="radio" name="q30" />B. 2 : 5</label>
+        <label class="option"><input type="radio" name="q30" />C. 8 : 12</label>
+        <label class="option"><input type="radio" name="q30" />D. 6 : 5</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: A</strong><br />
+        P:Q = 2:3 = 8:12, Q:R = 4:5 = 12:15, so P:R = 8:15 (making Q common at 12).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. The square root of 1,296 is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. 34</label>
+        <label class="option"><input type="radio" name="q31" />B. 36</label>
+        <label class="option"><input type="radio" name="q31" />C. 38</label>
+        <label class="option"><input type="radio" name="q31" />D. 46</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: B</strong><br />
+        36 × 36 = 1,296, so √1296 = 36.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. A bag has 4 red and 6 blue balls. The probability of drawing a red ball is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. 2/5</label>
+        <label class="option"><input type="radio" name="q32" />B. 3/5</label>
+        <label class="option"><input type="radio" name="q32" />C. 1/2</label>
+        <label class="option"><input type="radio" name="q32" />D. 4/6</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: A</strong><br />
+        Probability = favourable ÷ total = 4 ÷ (4 + 6) = 4/10 = 2/5.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. The series 1, 1, 2, 3, 5, 8, ? (Fibonacci) continues with:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. 11</label>
+        <label class="option"><input type="radio" name="q33" />B. 12</label>
+        <label class="option"><input type="radio" name="q33" />C. 13</label>
+        <label class="option"><input type="radio" name="q33" />D. 15</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: C</strong><br />
+        Each term is the sum of the previous two: 5 + 8 = 13.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. If 20% of a number is added to it, the result is 144. The original number is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. 110</label>
+        <label class="option"><input type="radio" name="q34" />B. 115</label>
+        <label class="option"><input type="radio" name="q34" />C. 120</label>
+        <label class="option"><input type="radio" name="q34" />D. 125</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: C</strong><br />
+        Number × 1.20 = 144, so number = 144 ÷ 1.2 = 120.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. The mathematical statement "If it rains, the ground gets wet" — the contrapositive is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. If the ground is wet, it rained</label>
+        <label class="option"><input type="radio" name="q35" />B. If the ground is not wet, it did not rain</label>
+        <label class="option"><input type="radio" name="q35" />C. If it does not rain, the ground is not wet</label>
+        <label class="option"><input type="radio" name="q35" />D. It rains and the ground is wet</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: B</strong><br />
+        The contrapositive of "If P then Q" is "If not Q then not P," which is logically equivalent. Option A is the converse, and C is the inverse.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. 0.25 expressed as a fraction in lowest terms is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. 1/2</label>
+        <label class="option"><input type="radio" name="q36" />B. 1/4</label>
+        <label class="option"><input type="radio" name="q36" />C. 1/5</label>
+        <label class="option"><input type="radio" name="q36" />D. 2/5</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: B</strong><br />
+        0.25 = 25/100 = 1/4.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. A father is 3 times as old as his son. In 12 years, he will be twice as old. The son's present age is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. 10 years</label>
+        <label class="option"><input type="radio" name="q37" />B. 12 years</label>
+        <label class="option"><input type="radio" name="q37" />C. 14 years</label>
+        <label class="option"><input type="radio" name="q37" />D. 16 years</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: B</strong><br />
+        Let son = x, father = 3x. Then 3x + 12 = 2(x + 12) → 3x + 12 = 2x + 24 → x = 12. So the son is 12 (father 36).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. The next letter-number pair: A1, C3, E5, G7, ?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. H8</label>
+        <label class="option"><input type="radio" name="q38" />B. I9</label>
+        <label class="option"><input type="radio" name="q38" />C. J10</label>
+        <label class="option"><input type="radio" name="q38" />D. K11</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: B</strong><br />
+        Letters skip one (A, C, E, G, I) and numbers are odd (1, 3, 5, 7, 9), giving I9.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. The percentage increase from 80 to 100 is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. 20%</label>
+        <label class="option"><input type="radio" name="q39" />B. 25%</label>
+        <label class="option"><input type="radio" name="q39" />C. 30%</label>
+        <label class="option"><input type="radio" name="q39" />D. 40%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: B</strong><br />
+        Increase = 20 on a base of 80, so (20 ÷ 80) × 100 = 25%. The base for "increase" is the original value, 80.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. If the day before yesterday was Wednesday, what day will it be the day after tomorrow?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Saturday</label>
+        <label class="option"><input type="radio" name="q40" />B. Sunday</label>
+        <label class="option"><input type="radio" name="q40" />C. Monday</label>
+        <label class="option"><input type="radio" name="q40" />D. Tuesday</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: B</strong><br />
+        Day before yesterday = Wednesday → yesterday = Thursday → today = Friday → tomorrow = Saturday → day after tomorrow = Sunday. Hence the answer is Sunday.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. A number when divided by 7 leaves remainder 4. What is the remainder when twice the number is divided by 7?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. 0</label>
+        <label class="option"><input type="radio" name="q41" />B. 1</label>
+        <label class="option"><input type="radio" name="q41" />C. 4</label>
+        <label class="option"><input type="radio" name="q41" />D. 6</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: B</strong><br />
+        Twice the number leaves remainder 2 × 4 = 8, and 8 mod 7 = 1. So the remainder is 1.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. The arithmetic mean of the first five natural numbers is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. 2</label>
+        <label class="option"><input type="radio" name="q42" />B. 2.5</label>
+        <label class="option"><input type="radio" name="q42" />C. 3</label>
+        <label class="option"><input type="radio" name="q42" />D. 3.5</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: C</strong><br />
+        (1 + 2 + 3 + 4 + 5) ÷ 5 = 15 ÷ 5 = 3.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. If 8 men can do a job in 10 days, the number of men needed to finish it in 5 days is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. 12</label>
+        <label class="option"><input type="radio" name="q43" />B. 14</label>
+        <label class="option"><input type="radio" name="q43" />C. 16</label>
+        <label class="option"><input type="radio" name="q43" />D. 20</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: C</strong><br />
+        Total = 8 × 10 = 80 man-days; to finish in 5 days, men = 80 ÷ 5 = 16.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. The statement "Some A are B" logically implies:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. All A are B</label>
+        <label class="option"><input type="radio" name="q44" />B. At least one A is B</label>
+        <label class="option"><input type="radio" name="q44" />C. No A is B</label>
+        <label class="option"><input type="radio" name="q44" />D. All B are A</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: B</strong><br />
+        "Some A are B" means at least one A is a B; it does not guarantee "all." It also does not state anything about all B being A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. 12 is what percent of 80?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. 12%</label>
+        <label class="option"><input type="radio" name="q45" />B. 15%</label>
+        <label class="option"><input type="radio" name="q45" />C. 18%</label>
+        <label class="option"><input type="radio" name="q45" />D. 20%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: B</strong><br />
+        (12 ÷ 80) × 100 = 15%.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. The next term in 100, 90, 81, 73, ? (differences decreasing by 1) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. 64</label>
+        <label class="option"><input type="radio" name="q46" />B. 66</label>
+        <label class="option"><input type="radio" name="q46" />C. 68</label>
+        <label class="option"><input type="radio" name="q46" />D. 70</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: B</strong><br />
+        Differences are −10, −9, −8, then −7: 73 − 7 = 66.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. The sum of the angles of a triangle is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. 90°</label>
+        <label class="option"><input type="radio" name="q47" />B. 180°</label>
+        <label class="option"><input type="radio" name="q47" />C. 270°</label>
+        <label class="option"><input type="radio" name="q47" />D. 360°</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: B</strong><br />
+        The interior angles of any triangle sum to 180°. (A quadrilateral, by contrast, sums to 360°.)</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. If x : 12 = 3 : 4, then x equals:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. 6</label>
+        <label class="option"><input type="radio" name="q48" />B. 8</label>
+        <label class="option"><input type="radio" name="q48" />C. 9</label>
+        <label class="option"><input type="radio" name="q48" />D. 16</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: C</strong><br />
+        Cross-multiplying: 4x = 36, so x = 9.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. The average of 6 numbers is 18. If one number is removed, the average becomes 20. The removed number is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. 6</label>
+        <label class="option"><input type="radio" name="q49" />B. 8</label>
+        <label class="option"><input type="radio" name="q49" />C. 10</label>
+        <label class="option"><input type="radio" name="q49" />D. 12</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: B</strong><br />
+        Sum of 6 = 108; sum of remaining 5 = 100. Removed number = 108 − 100 = 8.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. In a row of 20 students, a boy is 7th from the left. His position from the right is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. 13th</label>
+        <label class="option"><input type="radio" name="q50" />B. 14th</label>
+        <label class="option"><input type="radio" name="q50" />C. 15th</label>
+        <label class="option"><input type="radio" name="q50" />D. 12th</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: B</strong><br />
+        Position from right = total − position from left + 1 = 20 − 7 + 1 = 14th.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Paper 1 (General Aptitude) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Paper 1 Practice - ICT</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #0284c7; --primary-dark: #0369a1; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #e3f2fc 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #075985; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Paper 1 (General Aptitude) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Information &amp; Communication Technology (ICT) | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">ICT meaning &amp; abbreviations/full forms; generations of computers; hardware/software, memory units &amp; number systems; input/output devices; internet, WWW, protocols (HTTP, FTP, TCP/IP), URL, IP; email &amp; web basics; e-governance initiatives (DigiLocker, SWAYAM, UGC e-resources, NDLI, e-PG Pathshala); digital initiatives &amp; cyber security; and recent themes: AI, cloud, IoT, and digital India / data privacy.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. ICT stands for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. Internet and Computer Technology</label>
+        <label class="option"><input type="radio" name="q1" />B. Information and Communication Technology</label>
+        <label class="option"><input type="radio" name="q1" />C. Integrated Computer Technique</label>
+        <label class="option"><input type="radio" name="q1" />D. Information and Coding Technology</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: B</strong><br />
+        ICT = Information and Communication Technology, covering tools to create, store, transmit, and use information. It integrates computing and communication systems.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. 1 byte equals how many bits?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. 4</label>
+        <label class="option"><input type="radio" name="q2" />B. 8</label>
+        <label class="option"><input type="radio" name="q2" />C. 16</label>
+        <label class="option"><input type="radio" name="q2" />D. 32</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: B</strong><br />
+        One byte = 8 bits. Larger units follow: 1 KB = 1024 bytes, 1 MB = 1024 KB, and so on.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. Which of the following is an output device?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. Keyboard</label>
+        <label class="option"><input type="radio" name="q3" />B. Mouse</label>
+        <label class="option"><input type="radio" name="q3" />C. Printer</label>
+        <label class="option"><input type="radio" name="q3" />D. Scanner</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: C</strong><br />
+        A printer outputs information from the computer. Keyboard, mouse, and scanner are input devices.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. The "brain" of the computer, which performs processing, is the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. RAM</label>
+        <label class="option"><input type="radio" name="q4" />B. CPU</label>
+        <label class="option"><input type="radio" name="q4" />C. Hard disk</label>
+        <label class="option"><input type="radio" name="q4" />D. Monitor</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: B</strong><br />
+        The CPU (Central Processing Unit) executes instructions and is the computer's "brain." RAM is temporary memory, and the hard disk is storage.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. RAM is a type of memory that is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. Non-volatile and permanent</label>
+        <label class="option"><input type="radio" name="q5" />B. Volatile — its contents are lost when power is off</label>
+        <label class="option"><input type="radio" name="q5" />C. Read-only</label>
+        <label class="option"><input type="radio" name="q5" />D. An input device</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: B</strong><br />
+        RAM (Random Access Memory) is volatile; data are lost on power-off. ROM, by contrast, is non-volatile and read-only.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. The binary number system uses which digits?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. 0 to 9</label>
+        <label class="option"><input type="radio" name="q6" />B. 0 and 1</label>
+        <label class="option"><input type="radio" name="q6" />C. 1 to 10</label>
+        <label class="option"><input type="radio" name="q6" />D. 0 to 7</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: B</strong><br />
+        Binary uses only 0 and 1 (base 2). Octal uses 0–7 and decimal uses 0–9.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. "WWW" stands for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. World Wide Web</label>
+        <label class="option"><input type="radio" name="q7" />B. Wide Web World</label>
+        <label class="option"><input type="radio" name="q7" />C. Web World Wide</label>
+        <label class="option"><input type="radio" name="q7" />D. World Web Wide</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: A</strong><br />
+        WWW = World Wide Web, a system of interlinked hypertext documents accessed via the internet. It was proposed by Tim Berners-Lee.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. The protocol used for transferring web pages on the internet is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. FTP</label>
+        <label class="option"><input type="radio" name="q8" />B. HTTP</label>
+        <label class="option"><input type="radio" name="q8" />C. SMTP</label>
+        <label class="option"><input type="radio" name="q8" />D. POP</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: B</strong><br />
+        HTTP (HyperText Transfer Protocol) transfers web pages. FTP transfers files and SMTP sends email.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. In an email address, the part after the "@" symbol denotes the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. User name</label>
+        <label class="option"><input type="radio" name="q9" />B. Domain / host name</label>
+        <label class="option"><input type="radio" name="q9" />C. Password</label>
+        <label class="option"><input type="radio" name="q9" />D. Subject line</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: B</strong><br />
+        The portion after "@" is the domain/host name (e.g., gmail.com). The part before it is the username.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. "Cc" in an email stands for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. Carbon copy</label>
+        <label class="option"><input type="radio" name="q10" />B. Computer code</label>
+        <label class="option"><input type="radio" name="q10" />C. Common channel</label>
+        <label class="option"><input type="radio" name="q10" />D. Confidential copy</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: A</strong><br />
+        Cc = Carbon copy, sending a visible copy to additional recipients. Bcc (Blind carbon copy) hides those recipients from others.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. Match the abbreviation with its full form:<br />List I: (P) URL, (Q) IP, (R) HTML, (S) PDF<br />List II: (1) Internet Protocol, (2) Portable Document Format, (3) Uniform Resource Locator, (4) HyperText Markup Language</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. P-3, Q-1, R-4, S-2</label>
+        <label class="option"><input type="radio" name="q11" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q11" />C. P-3, Q-4, R-1, S-2</label>
+        <label class="option"><input type="radio" name="q11" />D. P-2, Q-1, R-4, S-3</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: A</strong><br />
+        URL = Uniform Resource Locator, IP = Internet Protocol, HTML = HyperText Markup Language, PDF = Portable Document Format. Option C wrongly swaps IP and HTML.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. The first generation of computers was based on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. Transistors</label>
+        <label class="option"><input type="radio" name="q12" />B. Vacuum tubes</label>
+        <label class="option"><input type="radio" name="q12" />C. Integrated circuits</label>
+        <label class="option"><input type="radio" name="q12" />D. Microprocessors</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: B</strong><br />
+        First-generation computers used vacuum tubes. Later generations used transistors, integrated circuits, and microprocessors respectively.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. "SWAYAM" is an Indian initiative for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. Online banking</label>
+        <label class="option"><input type="radio" name="q13" />B. Massive Open Online Courses (MOOCs) and e-learning</label>
+        <label class="option"><input type="radio" name="q13" />C. E-commerce</label>
+        <label class="option"><input type="radio" name="q13" />D. Weather forecasting</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: B</strong><br />
+        SWAYAM is a government platform offering MOOCs/online courses for free. It supports the digital education mission and credit transfer.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. The National Digital Library of India (NDLI) primarily provides:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. A single physical library building</label>
+        <label class="option"><input type="radio" name="q14" />B. A digital repository of learning resources accessible online</label>
+        <label class="option"><input type="radio" name="q14" />C. A social media platform</label>
+        <label class="option"><input type="radio" name="q14" />D. An e-commerce site</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: B</strong><br />
+        NDLI is a digital repository aggregating educational content (books, articles, videos) accessible online. It is hosted by IIT Kharagpur.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. "DigiLocker" is a government platform used for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. Storing and accessing digital documents/certificates securely</label>
+        <label class="option"><input type="radio" name="q15" />B. Online gaming</label>
+        <label class="option"><input type="radio" name="q15" />C. Video conferencing</label>
+        <label class="option"><input type="radio" name="q15" />D. Sending bulk emails</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: A</strong><br />
+        DigiLocker provides secure cloud-based storage and access to official documents and certificates. It is part of the Digital India programme.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. Which is system software?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. MS Word</label>
+        <label class="option"><input type="radio" name="q16" />B. Operating system (e.g., Windows, Linux)</label>
+        <label class="option"><input type="radio" name="q16" />C. A web browser game</label>
+        <label class="option"><input type="radio" name="q16" />D. A spreadsheet</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: B</strong><br />
+        An operating system is system software managing hardware and resources. MS Word and spreadsheets are application software.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. The largest unit among the following is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. Kilobyte</label>
+        <label class="option"><input type="radio" name="q17" />B. Megabyte</label>
+        <label class="option"><input type="radio" name="q17" />C. Gigabyte</label>
+        <label class="option"><input type="radio" name="q17" />D. Terabyte</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: D</strong><br />
+        Order (ascending): KB &lt; MB &lt; GB &lt; TB. A terabyte is the largest among these.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. A "firewall" in computing is used primarily to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. Cool the processor</label>
+        <label class="option"><input type="radio" name="q18" />B. Monitor and control network traffic for security</label>
+        <label class="option"><input type="radio" name="q18" />C. Increase RAM</label>
+        <label class="option"><input type="radio" name="q18" />D. Print documents</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: B</strong><br />
+        A firewall filters incoming/outgoing network traffic to protect against unauthorized access. It is a key network security tool.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. "Phishing" is a cyber threat in which attackers:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. Physically steal computers</label>
+        <label class="option"><input type="radio" name="q19" />B. Trick users into revealing sensitive data via fake messages/sites</label>
+        <label class="option"><input type="radio" name="q19" />C. Improve internet speed</label>
+        <label class="option"><input type="radio" name="q19" />D. Repair software bugs</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: B</strong><br />
+        Phishing uses fraudulent emails/websites posing as trusted entities to steal passwords or financial data. Awareness and verification are key defences.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. The "cloud" in cloud computing refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. Weather data centres</label>
+        <label class="option"><input type="radio" name="q20" />B. Remote servers accessed over the internet for storage/processing</label>
+        <label class="option"><input type="radio" name="q20" />C. A type of monitor</label>
+        <label class="option"><input type="radio" name="q20" />D. A printer network</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: B</strong><br />
+        Cloud computing delivers storage, computing, and services over the internet from remote data centres. Examples include Google Drive and AWS.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. "e-PG Pathshala" is a portal offering:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. E-content for postgraduate courses</label>
+        <label class="option"><input type="radio" name="q21" />B. Railway tickets</label>
+        <label class="option"><input type="radio" name="q21" />C. Online shopping</label>
+        <label class="option"><input type="radio" name="q21" />D. Banking services</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: A</strong><br />
+        e-PG Pathshala (by UGC/INFLIBNET) provides high-quality, curriculum-based e-content for postgraduate subjects. It supports digital higher education.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. The file extension ".pptx" is associated with:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. A spreadsheet</label>
+        <label class="option"><input type="radio" name="q22" />B. A presentation</label>
+        <label class="option"><input type="radio" name="q22" />C. An image</label>
+        <label class="option"><input type="radio" name="q22" />D. A video</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: B</strong><br />
+        ".pptx" is a Microsoft PowerPoint presentation file. ".xlsx" is a spreadsheet and ".docx" is a word document.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. "TCP/IP" is best described as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. A spreadsheet formula</label>
+        <label class="option"><input type="radio" name="q23" />B. The fundamental suite of protocols governing internet communication</label>
+        <label class="option"><input type="radio" name="q23" />C. A type of printer</label>
+        <label class="option"><input type="radio" name="q23" />D. A word processor</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: B</strong><br />
+        TCP/IP (Transmission Control Protocol/Internet Protocol) is the core protocol suite that enables data transfer across the internet. It handles addressing and reliable delivery.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. "Open source" software is software that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. Cannot be modified</label>
+        <label class="option"><input type="radio" name="q24" />B. Has source code freely available to view, modify, and distribute</label>
+        <label class="option"><input type="radio" name="q24" />C. Is always paid</label>
+        <label class="option"><input type="radio" name="q24" />D. Works offline only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: B</strong><br />
+        Open-source software (e.g., Linux, LibreOffice) makes its source code openly available for use and modification. Proprietary software keeps its code closed.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. Assertion (A): ICT has transformed teaching and learning.<br />Reason (R): It enables access to digital resources, online courses, and interactive content.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q25" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: A</strong><br />
+        ICT transforms education precisely by enabling digital resources, online courses, and interactivity — exactly the reason given. Hence R explains A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. A "search engine" such as Google is used to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. Create documents</label>
+        <label class="option"><input type="radio" name="q26" />B. Find information on the web by keyword queries</label>
+        <label class="option"><input type="radio" name="q26" />C. Send physical mail</label>
+        <label class="option"><input type="radio" name="q26" />D. Edit videos only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: B</strong><br />
+        A search engine indexes web content and returns relevant pages for keyword queries. Examples include Google, Bing, and DuckDuckGo.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. The decimal equivalent of the binary number 1010 is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. 8</label>
+        <label class="option"><input type="radio" name="q27" />B. 10</label>
+        <label class="option"><input type="radio" name="q27" />C. 12</label>
+        <label class="option"><input type="radio" name="q27" />D. 14</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: B</strong><br />
+        1010₂ = 1×8 + 0×4 + 1×2 + 0×1 = 8 + 2 = 10.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. "Malware" is a general term for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Helpful utility software</label>
+        <label class="option"><input type="radio" name="q28" />B. Malicious software like viruses, worms, and trojans</label>
+        <label class="option"><input type="radio" name="q28" />C. A type of hardware</label>
+        <label class="option"><input type="radio" name="q28" />D. An operating system</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: B</strong><br />
+        Malware (malicious software) includes viruses, worms, trojans, ransomware, and spyware designed to harm or exploit systems. Antivirus tools help defend against it.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. The "URL" of a website is best described as its:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. Web address</label>
+        <label class="option"><input type="radio" name="q29" />B. Password</label>
+        <label class="option"><input type="radio" name="q29" />C. File size</label>
+        <label class="option"><input type="radio" name="q29" />D. Processor speed</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: A</strong><br />
+        A URL (Uniform Resource Locator) is the web address that identifies a resource on the internet (e.g., https://www.ugc.ac.in). It specifies protocol, domain, and path.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. "IoT" (Internet of Things) refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. Only smartphones</label>
+        <label class="option"><input type="radio" name="q30" />B. A network of physical devices/sensors connected and exchanging data over the internet</label>
+        <label class="option"><input type="radio" name="q30" />C. A spreadsheet function</label>
+        <label class="option"><input type="radio" name="q30" />D. A printing technology</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: B</strong><br />
+        IoT connects everyday devices and sensors to the internet so they can collect and exchange data. Examples include smart homes and wearable devices.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. Which key combination is commonly used to copy selected text?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. Ctrl + V</label>
+        <label class="option"><input type="radio" name="q31" />B. Ctrl + C</label>
+        <label class="option"><input type="radio" name="q31" />C. Ctrl + X</label>
+        <label class="option"><input type="radio" name="q31" />D. Ctrl + Z</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: B</strong><br />
+        Ctrl + C copies, Ctrl + V pastes, Ctrl + X cuts, and Ctrl + Z undoes the last action.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. A "LAN" is a network that covers:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. A small, local area like a building or campus</label>
+        <label class="option"><input type="radio" name="q32" />B. An entire country</label>
+        <label class="option"><input type="radio" name="q32" />C. The whole globe</label>
+        <label class="option"><input type="radio" name="q32" />D. Only a single computer</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: A</strong><br />
+        A LAN (Local Area Network) connects devices over a limited area such as a building or campus. A WAN (Wide Area Network) spans large geographic regions.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. "INFLIBNET" mainly supports:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Library and information networking among universities</label>
+        <label class="option"><input type="radio" name="q33" />B. Mobile phone manufacturing</label>
+        <label class="option"><input type="radio" name="q33" />C. Online ticket booking</label>
+        <label class="option"><input type="radio" name="q33" />D. Food delivery</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: A</strong><br />
+        INFLIBNET (Information and Library Network) connects university libraries and provides digital resources like Shodhganga and e-content. It is a UGC inter-university centre.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. "Shodhganga" is a repository of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. Indian theses and dissertations</label>
+        <label class="option"><input type="radio" name="q34" />B. Music files</label>
+        <label class="option"><input type="radio" name="q34" />C. Movies</label>
+        <label class="option"><input type="radio" name="q34" />D. Software games</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: A</strong><br />
+        Shodhganga is a digital repository of Indian electronic theses and dissertations maintained by INFLIBNET. It promotes open access to research.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. The process of converting data into a coded form to prevent unauthorized access is called:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Compression</label>
+        <label class="option"><input type="radio" name="q35" />B. Encryption</label>
+        <label class="option"><input type="radio" name="q35" />C. Formatting</label>
+        <label class="option"><input type="radio" name="q35" />D. Defragmentation</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: B</strong><br />
+        Encryption encodes data so only authorized parties with the key can read it. Compression instead reduces file size.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. The full form of "PDF" is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. Personal Data File</label>
+        <label class="option"><input type="radio" name="q36" />B. Portable Document Format</label>
+        <label class="option"><input type="radio" name="q36" />C. Printed Document File</label>
+        <label class="option"><input type="radio" name="q36" />D. Public Data Format</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: B</strong><br />
+        PDF = Portable Document Format, a file format preserving layout across devices. It was developed by Adobe.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. "Cache memory" is used to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. Permanently store the operating system</label>
+        <label class="option"><input type="radio" name="q37" />B. Provide fast access to frequently used data for the CPU</label>
+        <label class="option"><input type="radio" name="q37" />C. Print documents</label>
+        <label class="option"><input type="radio" name="q37" />D. Connect to the internet</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: B</strong><br />
+        Cache is a small, very fast memory close to the CPU that stores frequently accessed data to speed up processing. It bridges the speed gap between CPU and RAM.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. A "MOOC" is best described as a:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. Massive Open Online Course</label>
+        <label class="option"><input type="radio" name="q38" />B. Mobile Office Operating Code</label>
+        <label class="option"><input type="radio" name="q38" />C. Manual Online Operation Course</label>
+        <label class="option"><input type="radio" name="q38" />D. Multiple Output Optical Channel</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: A</strong><br />
+        MOOC = Massive Open Online Course, offering large-scale online learning to anyone. SWAYAM, Coursera, and edX are MOOC platforms.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. The device that connects a local network to the internet and routes data is a:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. Monitor</label>
+        <label class="option"><input type="radio" name="q39" />B. Router</label>
+        <label class="option"><input type="radio" name="q39" />C. Keyboard</label>
+        <label class="option"><input type="radio" name="q39" />D. Speaker</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: B</strong><br />
+        A router directs data packets between networks and connects a LAN to the internet. It is central to network communication.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. "Artificial Intelligence" (AI) in education is increasingly used for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Personalized/adaptive learning and intelligent tutoring</label>
+        <label class="option"><input type="radio" name="q40" />B. Replacing the internet</label>
+        <label class="option"><input type="radio" name="q40" />C. Manufacturing chalk</label>
+        <label class="option"><input type="radio" name="q40" />D. Reducing all digital content</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: A</strong><br />
+        AI enables adaptive learning, automated feedback, and intelligent tutoring systems tailored to learners. Its growth (2024–2026) also raises ethics and data-privacy considerations.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. "Bcc" in an email is used to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. Send a copy whose recipient is hidden from others</label>
+        <label class="option"><input type="radio" name="q41" />B. Delete the email</label>
+        <label class="option"><input type="radio" name="q41" />C. Encrypt the message body</label>
+        <label class="option"><input type="radio" name="q41" />D. Attach a file</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: A</strong><br />
+        Bcc (Blind carbon copy) sends a copy to recipients whose addresses are hidden from all others. Cc recipients, by contrast, are visible.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. The "Digital India" programme aims primarily to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. Transform India into a digitally empowered society and knowledge economy</label>
+        <label class="option"><input type="radio" name="q42" />B. Ban computers</label>
+        <label class="option"><input type="radio" name="q42" />C. Reduce internet access</label>
+        <label class="option"><input type="radio" name="q42" />D. Promote only paper records</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: A</strong><br />
+        Digital India seeks to deliver e-governance, digital infrastructure, and digital literacy to empower citizens. DigiLocker and UMANG are part of it.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. The extension ".xlsx" denotes a:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Word document</label>
+        <label class="option"><input type="radio" name="q43" />B. Spreadsheet (Excel) file</label>
+        <label class="option"><input type="radio" name="q43" />C. Presentation</label>
+        <label class="option"><input type="radio" name="q43" />D. Compressed archive</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: B</strong><br />
+        ".xlsx" is a Microsoft Excel spreadsheet file. ".docx" is a Word document and ".pptx" is a presentation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. "Wi-Fi" is a technology that provides:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. Wireless local network connectivity</label>
+        <label class="option"><input type="radio" name="q44" />B. Wired-only connection</label>
+        <label class="option"><input type="radio" name="q44" />C. A type of printer ink</label>
+        <label class="option"><input type="radio" name="q44" />D. A spreadsheet feature</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: A</strong><br />
+        Wi-Fi enables wireless networking, letting devices connect to a network/internet without cables. It uses radio waves over short ranges.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. The "operating system" function of allocating CPU time to processes is called:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Encryption</label>
+        <label class="option"><input type="radio" name="q45" />B. Process scheduling</label>
+        <label class="option"><input type="radio" name="q45" />C. Compilation</label>
+        <label class="option"><input type="radio" name="q45" />D. Formatting</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: B</strong><br />
+        Process (CPU) scheduling allocates processor time among competing processes. It is a core OS responsibility for multitasking.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. "Open Educational Resources (OER)" available via ICT are typically:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Expensive and restricted</label>
+        <label class="option"><input type="radio" name="q46" />B. Freely accessible and openly licensed</label>
+        <label class="option"><input type="radio" name="q46" />C. Available only in print</label>
+        <label class="option"><input type="radio" name="q46" />D. For teachers only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: B</strong><br />
+        OER are freely accessible, openly licensed educational materials anyone can use and adapt. ICT platforms greatly expand their reach.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. A "byte" can represent how many distinct values?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. 16</label>
+        <label class="option"><input type="radio" name="q47" />B. 64</label>
+        <label class="option"><input type="radio" name="q47" />C. 128</label>
+        <label class="option"><input type="radio" name="q47" />D. 256</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: D</strong><br />
+        A byte has 8 bits, so it can represent 2⁸ = 256 distinct values (0 to 255).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. "Plagiarism-detection software" (e.g., Urkund/Ouriginal) is used in academics to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. Write theses automatically</label>
+        <label class="option"><input type="radio" name="q48" />B. Check text similarity against existing sources</label>
+        <label class="option"><input type="radio" name="q48" />C. Encrypt emails</label>
+        <label class="option"><input type="radio" name="q48" />D. Speed up the CPU</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: B</strong><br />
+        Such tools compare submitted text with databases to flag similarity and potential plagiarism. UGC mandates similarity checks for theses.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. The "G" in 5G/4G networks stands for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. Gigabyte</label>
+        <label class="option"><input type="radio" name="q49" />B. Generation</label>
+        <label class="option"><input type="radio" name="q49" />C. Graphics</label>
+        <label class="option"><input type="radio" name="q49" />D. Gateway</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: B</strong><br />
+        In 4G/5G, "G" means Generation of mobile network technology. 5G offers higher speeds and lower latency than previous generations.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. With increasing data collection (2024–2026), "data privacy" laws such as India's Digital Personal Data Protection Act aim to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Allow unlimited misuse of personal data</label>
+        <label class="option"><input type="radio" name="q50" />B. Protect individuals' personal data and regulate its processing</label>
+        <label class="option"><input type="radio" name="q50" />C. Ban all internet use</label>
+        <label class="option"><input type="radio" name="q50" />D. Remove consent requirements</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: B</strong><br />
+        Data-protection laws safeguard personal data, require consent, and regulate how organizations process information. India's DPDP Act 2023 is a key example.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Paper 1 (General Aptitude) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

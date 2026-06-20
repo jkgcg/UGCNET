@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Paper 1 Practice - People, Development &amp; Environment</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #65a30d; --primary-dark: #4d7c0f; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #eef6e0 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #3f6212; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Paper 1 (General Aptitude) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> People, Development &amp; Environment | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Development &amp; environment interaction; human/sustainable development &amp; HDI; pollution types — sources, effects, control; solid/hazardous waste; natural &amp; energy resources (renewable/non-renewable); climate change, global warming, ozone depletion; natural hazards &amp; disaster management; international agreements (Stockholm, Rio, Kyoto, Montreal, Paris); environmental laws &amp; SDGs; and recent themes: net-zero, COP summits, and renewable energy targets.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. "Sustainable development" is best defined as development that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. Maximizes present consumption regardless of the future</label>
+        <label class="option"><input type="radio" name="q1" />B. Meets present needs without compromising future generations' ability to meet theirs</label>
+        <label class="option"><input type="radio" name="q1" />C. Ignores environmental concerns</label>
+        <label class="option"><input type="radio" name="q1" />D. Focuses only on economic growth</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: B</strong><br />
+        The Brundtland Commission (1987) defined sustainable development as meeting present needs without compromising future generations. It balances economy, society, and environment.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. The Human Development Index (HDI) is composed of which three dimensions?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. Income, education, and health (longevity)</label>
+        <label class="option"><input type="radio" name="q2" />B. Population, area, and military strength</label>
+        <label class="option"><input type="radio" name="q2" />C. Exports, imports, and currency</label>
+        <label class="option"><input type="radio" name="q2" />D. Rainfall, forests, and minerals</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: A</strong><br />
+        HDI combines a long and healthy life (life expectancy), knowledge (education), and a decent standard of living (income/GNI). It is published by UNDP.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. The main gas responsible for the "greenhouse effect" and global warming is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. Oxygen</label>
+        <label class="option"><input type="radio" name="q3" />B. Nitrogen</label>
+        <label class="option"><input type="radio" name="q3" />C. Carbon dioxide</label>
+        <label class="option"><input type="radio" name="q3" />D. Argon</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: C</strong><br />
+        Carbon dioxide (CO₂) is the principal greenhouse gas driving global warming. Others include methane, nitrous oxide, and water vapour.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. The depletion of the ozone layer is mainly caused by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. Carbon dioxide</label>
+        <label class="option"><input type="radio" name="q4" />B. Chlorofluorocarbons (CFCs)</label>
+        <label class="option"><input type="radio" name="q4" />C. Oxygen</label>
+        <label class="option"><input type="radio" name="q4" />D. Methane</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: B</strong><br />
+        CFCs release chlorine that destroys stratospheric ozone. The Montreal Protocol (1987) phased out CFCs to protect the ozone layer.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. Which of the following is a renewable source of energy?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. Coal</label>
+        <label class="option"><input type="radio" name="q5" />B. Petroleum</label>
+        <label class="option"><input type="radio" name="q5" />C. Solar energy</label>
+        <label class="option"><input type="radio" name="q5" />D. Natural gas</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: C</strong><br />
+        Solar energy is renewable and inexhaustible on a human timescale. Coal, petroleum, and natural gas are non-renewable fossil fuels.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. The "Montreal Protocol" is associated with:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. Protection of the ozone layer</label>
+        <label class="option"><input type="radio" name="q6" />B. Wetland conservation</label>
+        <label class="option"><input type="radio" name="q6" />C. Trade in endangered species</label>
+        <label class="option"><input type="radio" name="q6" />D. Nuclear disarmament</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: A</strong><br />
+        The Montreal Protocol (1987) targets ozone-depleting substances like CFCs. The Ramsar Convention deals with wetlands and CITES with endangered species.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. The "Paris Agreement" (2015) primarily aims to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. Limit global average temperature rise to well below 2°C above pre-industrial levels</label>
+        <label class="option"><input type="radio" name="q7" />B. Ban international trade</label>
+        <label class="option"><input type="radio" name="q7" />C. Protect only marine life</label>
+        <label class="option"><input type="radio" name="q7" />D. Promote nuclear weapons</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: A</strong><br />
+        The Paris Agreement seeks to hold warming well below 2°C, pursuing efforts to limit it to 1.5°C. It was adopted at COP21 under the UNFCCC.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. The primary cause of "acid rain" is the emission of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Carbon dioxide and oxygen</label>
+        <label class="option"><input type="radio" name="q8" />B. Sulphur dioxide and nitrogen oxides</label>
+        <label class="option"><input type="radio" name="q8" />C. Methane and argon</label>
+        <label class="option"><input type="radio" name="q8" />D. Helium and neon</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: B</strong><br />
+        SO₂ and NOₓ react with atmospheric moisture to form sulphuric and nitric acids, causing acid rain. These come largely from burning fossil fuels.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. The unit commonly used to measure noise (sound) pollution is the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. Decibel (dB)</label>
+        <label class="option"><input type="radio" name="q9" />B. Hertz</label>
+        <label class="option"><input type="radio" name="q9" />C. Lumen</label>
+        <label class="option"><input type="radio" name="q9" />D. Pascal</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: A</strong><br />
+        Noise level is measured in decibels (dB). Hertz measures frequency, not loudness.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. "BOD" (Biochemical Oxygen Demand) is an indicator of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. Air quality</label>
+        <label class="option"><input type="radio" name="q10" />B. Organic pollution in water</label>
+        <label class="option"><input type="radio" name="q10" />C. Soil fertility</label>
+        <label class="option"><input type="radio" name="q10" />D. Noise levels</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: B</strong><br />
+        High BOD indicates a large amount of biodegradable organic matter, signalling water pollution. Higher BOD means lower water quality.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. Match the convention/summit with its focus:<br />List I: (P) Kyoto Protocol, (Q) Ramsar, (R) CITES, (S) Montreal Protocol<br />List II: (1) Wetlands, (2) Ozone layer, (3) Greenhouse-gas reduction, (4) Endangered species trade</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. P-3, Q-1, R-4, S-2</label>
+        <label class="option"><input type="radio" name="q11" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q11" />C. P-2, Q-1, R-4, S-3</label>
+        <label class="option"><input type="radio" name="q11" />D. P-3, Q-4, R-1, S-2</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: A</strong><br />
+        Kyoto = GHG reduction, Ramsar = wetlands, CITES = endangered-species trade, Montreal = ozone. Option C wrongly assigns Kyoto to ozone.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. The "Stockholm Conference" of 1972 is significant because it was the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. First major UN conference on the human environment</label>
+        <label class="option"><input type="radio" name="q12" />B. First trade summit</label>
+        <label class="option"><input type="radio" name="q12" />C. First space conference</label>
+        <label class="option"><input type="radio" name="q12" />D. First health summit</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: A</strong><br />
+        The 1972 UN Conference on the Human Environment (Stockholm) marked the start of global environmental governance and led to UNEP. World Environment Day (June 5) commemorates it.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. The "Earth Summit" of 1992 was held at:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. Rio de Janeiro</label>
+        <label class="option"><input type="radio" name="q13" />B. Kyoto</label>
+        <label class="option"><input type="radio" name="q13" />C. Paris</label>
+        <label class="option"><input type="radio" name="q13" />D. Johannesburg</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: A</strong><br />
+        The 1992 Earth Summit (UNCED) was held in Rio de Janeiro and produced Agenda 21 and the UNFCCC. Johannesburg hosted the 2002 summit.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. "Biodiversity" refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. The variety of life forms (species, genes, ecosystems)</label>
+        <label class="option"><input type="radio" name="q14" />B. Only the number of trees</label>
+        <label class="option"><input type="radio" name="q14" />C. The amount of rainfall</label>
+        <label class="option"><input type="radio" name="q14" />D. The total human population</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: A</strong><br />
+        Biodiversity is the variety of life at genetic, species, and ecosystem levels. It underpins ecosystem stability and services.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. The number of Sustainable Development Goals (SDGs) adopted by the UN in 2015 is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. 8</label>
+        <label class="option"><input type="radio" name="q15" />B. 15</label>
+        <label class="option"><input type="radio" name="q15" />C. 17</label>
+        <label class="option"><input type="radio" name="q15" />D. 20</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: C</strong><br />
+        The 2030 Agenda has 17 SDGs with 169 targets. They succeeded the 8 Millennium Development Goals (MDGs).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. The "carbon footprint" of an activity measures:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. The total greenhouse gases emitted, expressed as CO₂ equivalent</label>
+        <label class="option"><input type="radio" name="q16" />B. The land area of a forest</label>
+        <label class="option"><input type="radio" name="q16" />C. The amount of water used only</label>
+        <label class="option"><input type="radio" name="q16" />D. The noise generated</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: A</strong><br />
+        A carbon footprint sums the GHGs (as CO₂-equivalent) caused by an activity, person, or product. Reducing it is central to climate action.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. Which of the following is a non-renewable resource?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. Wind</label>
+        <label class="option"><input type="radio" name="q17" />B. Solar</label>
+        <label class="option"><input type="radio" name="q17" />C. Coal</label>
+        <label class="option"><input type="radio" name="q17" />D. Tidal</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: C</strong><br />
+        Coal is a fossil fuel that forms over millions of years and is non-renewable. Wind, solar, and tidal are renewable.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. The phenomenon where a city is significantly warmer than its rural surroundings is called the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. Greenhouse effect</label>
+        <label class="option"><input type="radio" name="q18" />B. Urban heat island effect</label>
+        <label class="option"><input type="radio" name="q18" />C. El Niño</label>
+        <label class="option"><input type="radio" name="q18" />D. Acid rain</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: B</strong><br />
+        The urban heat island effect arises from concrete, asphalt, and reduced vegetation retaining heat in cities. It raises local temperatures and energy demand.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. "Eutrophication" of a water body is caused mainly by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. Excess nutrients (nitrogen, phosphorus) leading to algal blooms</label>
+        <label class="option"><input type="radio" name="q19" />B. Excess oxygen</label>
+        <label class="option"><input type="radio" name="q19" />C. Low temperature</label>
+        <label class="option"><input type="radio" name="q19" />D. Lack of sunlight</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: A</strong><br />
+        Nutrient enrichment (from fertilizers/sewage) triggers algal blooms that deplete oxygen and harm aquatic life. This degrades water quality.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. Which Indian Act is the principal "umbrella" legislation for environmental protection?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. The Environment (Protection) Act, 1986</label>
+        <label class="option"><input type="radio" name="q20" />B. The Companies Act, 2013</label>
+        <label class="option"><input type="radio" name="q20" />C. The Indian Penal Code</label>
+        <label class="option"><input type="radio" name="q20" />D. The RTI Act, 2005</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: A</strong><br />
+        The Environment (Protection) Act, 1986 is the umbrella law enacted after the Bhopal disaster. It empowers the central government to protect and improve the environment.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. "Renewable energy" target setting and "net-zero" pledges relate to reducing:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. Net greenhouse-gas emissions to balance out emissions and removals</label>
+        <label class="option"><input type="radio" name="q21" />B. Internet usage</label>
+        <label class="option"><input type="radio" name="q21" />C. Population growth only</label>
+        <label class="option"><input type="radio" name="q21" />D. Water levels in oceans</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: A</strong><br />
+        "Net-zero" means balancing emitted GHGs with an equivalent amount removed. India has pledged net-zero by 2070 (announced at COP26).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. An "earthquake" is an example of a:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. Man-made hazard</label>
+        <label class="option"><input type="radio" name="q22" />B. Natural hazard</label>
+        <label class="option"><input type="radio" name="q22" />C. Biological hazard only</label>
+        <label class="option"><input type="radio" name="q22" />D. Chemical hazard</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: B</strong><br />
+        Earthquakes are natural geological hazards caused by tectonic movements. Industrial accidents, by contrast, are man-made.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. The Richter scale is used to measure the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. Intensity of rainfall</label>
+        <label class="option"><input type="radio" name="q23" />B. Magnitude of earthquakes</label>
+        <label class="option"><input type="radio" name="q23" />C. Speed of wind</label>
+        <label class="option"><input type="radio" name="q23" />D. Level of air pollution</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: B</strong><br />
+        The Richter scale quantifies earthquake magnitude (energy released). Wind speed uses the Beaufort scale.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. The national authority for disaster management in India is the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. NDMA (National Disaster Management Authority)</label>
+        <label class="option"><input type="radio" name="q24" />B. RBI</label>
+        <label class="option"><input type="radio" name="q24" />C. SEBI</label>
+        <label class="option"><input type="radio" name="q24" />D. UGC</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: A</strong><br />
+        The NDMA, set up under the Disaster Management Act 2005, is the apex body for disaster management in India. It is chaired by the Prime Minister.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. Assertion (A): Deforestation contributes to climate change.<br />Reason (R): Trees absorb carbon dioxide, so removing them reduces carbon sequestration.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q25" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: A</strong><br />
+        Forests act as carbon sinks; cutting them down reduces CO₂ absorption and raises atmospheric carbon — exactly the reason given. Hence R correctly explains A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. "Smog" is a combination of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. Smoke and fog</label>
+        <label class="option"><input type="radio" name="q26" />B. Sand and water</label>
+        <label class="option"><input type="radio" name="q26" />C. Snow and gas</label>
+        <label class="option"><input type="radio" name="q26" />D. Soil and grass</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: A</strong><br />
+        "Smog" is a portmanteau of smoke and fog, a form of air pollution common in cities. Photochemical smog forms from vehicle emissions and sunlight.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. The Air Quality Index (AQI) is used to communicate:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. How polluted the air currently is and associated health concerns</label>
+        <label class="option"><input type="radio" name="q27" />B. The temperature of water bodies</label>
+        <label class="option"><input type="radio" name="q27" />C. Soil moisture</label>
+        <label class="option"><input type="radio" name="q27" />D. Wind direction only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: A</strong><br />
+        AQI summarizes pollutant levels (e.g., PM2.5, PM10, NO₂) into a single value indicating air quality and health risk. Higher AQI means worse air.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. "PM2.5" refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Particulate matter ≤ 2.5 microns in diameter</label>
+        <label class="option"><input type="radio" name="q28" />B. A type of plastic</label>
+        <label class="option"><input type="radio" name="q28" />C. A noise unit</label>
+        <label class="option"><input type="radio" name="q28" />D. A radio frequency</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: A</strong><br />
+        PM2.5 are fine particles ≤ 2.5 micrometres that penetrate deep into the lungs and bloodstream. They are a major health hazard in polluted cities.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. Which energy source is associated with harnessing heat from within the Earth?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. Geothermal energy</label>
+        <label class="option"><input type="radio" name="q29" />B. Solar energy</label>
+        <label class="option"><input type="radio" name="q29" />C. Wind energy</label>
+        <label class="option"><input type="radio" name="q29" />D. Tidal energy</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: A</strong><br />
+        Geothermal energy uses the Earth's internal heat for power and heating. It is renewable and relatively continuous.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. The "3 Rs" of waste management are:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. Reduce, Reuse, Recycle</label>
+        <label class="option"><input type="radio" name="q30" />B. Read, Write, Recall</label>
+        <label class="option"><input type="radio" name="q30" />C. Remove, Replace, Repair</label>
+        <label class="option"><input type="radio" name="q30" />D. Run, Rest, Return</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: A</strong><br />
+        The waste hierarchy emphasizes Reduce, Reuse, and Recycle to minimize waste. Reducing is the most preferred option.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. Burning of fossil fuels primarily contributes to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. Increased atmospheric CO₂ and air pollution</label>
+        <label class="option"><input type="radio" name="q31" />B. Reduced global temperatures</label>
+        <label class="option"><input type="radio" name="q31" />C. Ozone formation in the stratosphere</label>
+        <label class="option"><input type="radio" name="q31" />D. Higher biodiversity</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: A</strong><br />
+        Fossil-fuel combustion releases CO₂ and pollutants, driving warming and poor air quality. Shifting to renewables reduces these emissions.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. "Biodegradable waste" is waste that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. Can be broken down by natural organisms</label>
+        <label class="option"><input type="radio" name="q32" />B. Never decomposes</label>
+        <label class="option"><input type="radio" name="q32" />C. Is always toxic</label>
+        <label class="option"><input type="radio" name="q32" />D. Is only metal</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: A</strong><br />
+        Biodegradable waste (e.g., food, paper) decomposes naturally through microorganisms. Plastics and metals are largely non-biodegradable.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. The "ecological footprint" measures:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Human demand on nature relative to Earth's capacity to regenerate</label>
+        <label class="option"><input type="radio" name="q33" />B. The size of a person's shoe</label>
+        <label class="option"><input type="radio" name="q33" />C. The depth of the ocean</label>
+        <label class="option"><input type="radio" name="q33" />D. The number of species only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: A</strong><br />
+        The ecological footprint estimates the biologically productive area needed to support human consumption. When it exceeds biocapacity, resources are overused.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. "COP" in climate negotiations stands for:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. Conference of the Parties</label>
+        <label class="option"><input type="radio" name="q34" />B. Committee of Pollution</label>
+        <label class="option"><input type="radio" name="q34" />C. Council of Population</label>
+        <label class="option"><input type="radio" name="q34" />D. Centre of Planning</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: A</strong><br />
+        COP = Conference of the Parties, the annual UNFCCC climate summit. COP28 (2023, Dubai) advanced the "loss and damage" fund.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. A "carbon sink" is a natural or artificial reservoir that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Absorbs more carbon than it releases</label>
+        <label class="option"><input type="radio" name="q35" />B. Only emits carbon</label>
+        <label class="option"><input type="radio" name="q35" />C. Stores water</label>
+        <label class="option"><input type="radio" name="q35" />D. Generates electricity</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: A</strong><br />
+        Carbon sinks (forests, oceans, soil) absorb and store more carbon than they emit, helping offset emissions. A carbon source does the opposite.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. "Rainwater harvesting" is mainly practised to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. Conserve water and recharge groundwater</label>
+        <label class="option"><input type="radio" name="q36" />B. Increase air pollution</label>
+        <label class="option"><input type="radio" name="q36" />C. Generate electricity from coal</label>
+        <label class="option"><input type="radio" name="q36" />D. Produce plastics</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: A</strong><br />
+        Rainwater harvesting collects and stores rain to conserve water and recharge aquifers. It helps address water scarcity.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. The "Kyoto Protocol" (1997) committed which countries to binding emission cuts?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. Mainly developed (industrialized) nations</label>
+        <label class="option"><input type="radio" name="q37" />B. Only developing nations</label>
+        <label class="option"><input type="radio" name="q37" />C. No country at all</label>
+        <label class="option"><input type="radio" name="q37" />D. Only island nations</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: A</strong><br />
+        Kyoto set binding GHG-reduction targets primarily for developed (Annex I) countries, reflecting "common but differentiated responsibilities." Developing nations had no binding caps.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. Which of the following is the most significant impact of rising global temperatures?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. Melting glaciers and rising sea levels</label>
+        <label class="option"><input type="radio" name="q38" />B. Permanent decline in CO₂ levels</label>
+        <label class="option"><input type="radio" name="q38" />C. Cooler oceans</label>
+        <label class="option"><input type="radio" name="q38" />D. Thicker ozone layer</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: A</strong><br />
+        Warming melts glaciers and ice sheets, raising sea levels and threatening coastal areas. It also intensifies extreme weather events.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. "Solid waste" segregation typically separates waste into:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. Biodegradable (wet) and non-biodegradable (dry)</label>
+        <label class="option"><input type="radio" name="q39" />B. Hot and cold</label>
+        <label class="option"><input type="radio" name="q39" />C. Big and small only</label>
+        <label class="option"><input type="radio" name="q39" />D. Cheap and expensive</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: A</strong><br />
+        Source segregation separates wet (biodegradable) from dry (recyclable/non-biodegradable) waste for efficient processing. It is central to solid-waste management rules.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. The "polluter pays principle" holds that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Those who cause pollution should bear the cost of managing it</label>
+        <label class="option"><input type="radio" name="q40" />B. The government alone pays for all pollution</label>
+        <label class="option"><input type="radio" name="q40" />C. Pollution is free of cost</label>
+        <label class="option"><input type="radio" name="q40" />D. Only consumers pay</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: A</strong><br />
+        Under this principle, polluters are responsible for the costs of preventing and remedying pollution. It is a key tenet of environmental law and the Rio Declaration.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. Which of these is a "primary" air pollutant (emitted directly)?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. Carbon monoxide</label>
+        <label class="option"><input type="radio" name="q41" />B. Ground-level ozone formed by reactions</label>
+        <label class="option"><input type="radio" name="q41" />C. Acid rain</label>
+        <label class="option"><input type="radio" name="q41" />D. Smog</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: A</strong><br />
+        Carbon monoxide is emitted directly from combustion (a primary pollutant). Ground-level ozone is a secondary pollutant formed by atmospheric reactions.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. "Afforestation" refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. Planting trees on land that was not previously forested</label>
+        <label class="option"><input type="radio" name="q42" />B. Cutting down forests</label>
+        <label class="option"><input type="radio" name="q42" />C. Building cities</label>
+        <label class="option"><input type="radio" name="q42" />D. Mining minerals</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: A</strong><br />
+        Afforestation establishes forests on previously non-forested land, while reforestation replants cleared forest. Both increase carbon sequestration.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. The "Chipko Movement" in India was associated with:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Forest/tree conservation</label>
+        <label class="option"><input type="radio" name="q43" />B. River water sharing</label>
+        <label class="option"><input type="radio" name="q43" />C. Industrial development</label>
+        <label class="option"><input type="radio" name="q43" />D. Nuclear power</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: A</strong><br />
+        The Chipko Movement (1970s) involved villagers hugging trees to prevent felling, championing forest conservation. It became a symbol of environmental activism.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. "Environmental Impact Assessment (EIA)" is conducted to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. Evaluate the likely environmental effects of a proposed project</label>
+        <label class="option"><input type="radio" name="q44" />B. Calculate company profits</label>
+        <label class="option"><input type="radio" name="q44" />C. Measure employee performance</label>
+        <label class="option"><input type="radio" name="q44" />D. Set product prices</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: A</strong><br />
+        EIA assesses the potential environmental consequences of a project before approval, enabling informed decision-making. It is legally required for many projects in India.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. Which is the most abundant greenhouse gas by quantity in the atmosphere (though largely natural)?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Water vapour</label>
+        <label class="option"><input type="radio" name="q45" />B. Methane</label>
+        <label class="option"><input type="radio" name="q45" />C. CFCs</label>
+        <label class="option"><input type="radio" name="q45" />D. Nitrous oxide</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: A</strong><br />
+        Water vapour is the most abundant greenhouse gas and a strong natural contributor, but CO₂ is the key driver of human-caused warming. Methane, though potent, is far less abundant.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. "Green building" design primarily aims to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Minimize environmental impact and improve energy efficiency</label>
+        <label class="option"><input type="radio" name="q46" />B. Use maximum electricity</label>
+        <label class="option"><input type="radio" name="q46" />C. Increase waste generation</label>
+        <label class="option"><input type="radio" name="q46" />D. Avoid natural light</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: A</strong><br />
+        Green buildings reduce energy/water use, emissions, and waste while improving indoor environments. Rating systems like LEED and GRIHA certify them.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. The depletion of groundwater is mainly due to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. Over-extraction exceeding natural recharge</label>
+        <label class="option"><input type="radio" name="q47" />B. Excessive rainfall</label>
+        <label class="option"><input type="radio" name="q47" />C. Reduced population</label>
+        <label class="option"><input type="radio" name="q47" />D. Afforestation</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: A</strong><br />
+        Pumping groundwater faster than it recharges lowers the water table and depletes aquifers. Recharge measures and efficient use help counter this.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. Assertion (A): Use of renewable energy helps mitigate climate change.<br />Reason (R): Renewable sources like solar and wind emit little to no greenhouse gases during operation.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q48" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q48" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q48" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: A</strong><br />
+        Renewables mitigate climate change precisely because they emit minimal GHGs in operation — the reason directly explains the assertion. Hence R explains A.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. A "biosphere reserve" is established mainly to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. Conserve biodiversity along with sustainable use by local communities</label>
+        <label class="option"><input type="radio" name="q49" />B. Build industries</label>
+        <label class="option"><input type="radio" name="q49" />C. Mine resources freely</label>
+        <label class="option"><input type="radio" name="q49" />D. Promote deforestation</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: A</strong><br />
+        Biosphere reserves protect ecosystems and biodiversity while allowing sustainable human activity in buffer/transition zones. They are recognized under UNESCO's MAB programme.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. India's "Panchamrit" climate commitments (announced at COP26, 2021) include a net-zero target by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. 2030</label>
+        <label class="option"><input type="radio" name="q50" />B. 2050</label>
+        <label class="option"><input type="radio" name="q50" />C. 2060</label>
+        <label class="option"><input type="radio" name="q50" />D. 2070</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: D</strong><br />
+        India pledged to reach net-zero emissions by 2070 as part of its "Panchamrit" goals at COP26. Many developed nations target 2050.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Paper 1 (General Aptitude) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

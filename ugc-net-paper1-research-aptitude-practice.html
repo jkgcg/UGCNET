@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Paper 1 Practice - Research Aptitude</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #7c3aed; --primary-dark: #5b21b6; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #f1ecfe 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #4c1d95; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Paper 1 (General Aptitude) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Research Aptitude | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Meaning, types &amp; characteristics of research; research approaches (quantitative, qualitative, mixed); steps of research; hypothesis &amp; variables; sampling methods (probability &amp; non-probability); data collection tools &amp; scales of measurement; methods (experimental, descriptive, survey, case study, ex post facto); thesis/dissertation &amp; research report writing; referencing styles; research ethics &amp; plagiarism; and recent themes: research/publication ethics (UGC-CARE), impact factor/citation indices, and AI in research.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. The primary purpose of basic (fundamental) research is to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. Solve an immediate practical problem</label>
+        <label class="option"><input type="radio" name="q1" />B. Develop or expand theory and add to the body of knowledge</label>
+        <label class="option"><input type="radio" name="q1" />C. Increase a company's sales</label>
+        <label class="option"><input type="radio" name="q1" />D. Test a commercial product</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: B</strong><br />
+        Basic research seeks to advance theoretical understanding without an immediate application in view. Applied research, in contrast, targets a specific practical problem.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. A hypothesis that predicts no relationship or no difference between variables is called the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. Alternative hypothesis</label>
+        <label class="option"><input type="radio" name="q2" />B. Null hypothesis</label>
+        <label class="option"><input type="radio" name="q2" />C. Directional hypothesis</label>
+        <label class="option"><input type="radio" name="q2" />D. Research hypothesis</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: B</strong><br />
+        The null hypothesis (H₀) states there is no effect or relationship and is the statement actually tested. The alternative hypothesis asserts that a relationship exists.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. In an experiment, the variable that is manipulated by the researcher is the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. Dependent variable</label>
+        <label class="option"><input type="radio" name="q3" />B. Independent variable</label>
+        <label class="option"><input type="radio" name="q3" />C. Extraneous variable</label>
+        <label class="option"><input type="radio" name="q3" />D. Confounding variable</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: B</strong><br />
+        The independent variable is deliberately varied to observe its effect on the dependent variable. Extraneous variables are unwanted influences the researcher tries to control.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. Which sampling method gives every member of the population an equal and independent chance of selection?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. Quota sampling</label>
+        <label class="option"><input type="radio" name="q4" />B. Simple random sampling</label>
+        <label class="option"><input type="radio" name="q4" />C. Purposive sampling</label>
+        <label class="option"><input type="radio" name="q4" />D. Convenience sampling</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: B</strong><br />
+        Simple random sampling ensures equal and independent selection probability, supporting generalizability. The other options are non-probability methods with selection bias.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. Stratified random sampling is most appropriate when the population:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. Is completely homogeneous</label>
+        <label class="option"><input type="radio" name="q5" />B. Has distinct subgroups (strata) that should each be represented</label>
+        <label class="option"><input type="radio" name="q5" />C. Cannot be defined</label>
+        <label class="option"><input type="radio" name="q5" />D. Is too small to sample</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: B</strong><br />
+        Stratified sampling divides the population into homogeneous strata and samples each, improving representativeness and precision. It is useful when subgroup differences matter.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. Assertion (A): Qualitative research is well suited to exploring meanings and experiences.<br />Reason (R): It typically uses small, purposive samples and non-numeric data such as interviews.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q6" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q6" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q6" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: A</strong><br />
+        Qualitative research explores meaning in depth, enabled by purposive sampling and rich non-numeric data, which the reason correctly explains. Quantitative research instead emphasizes measurement and generalization.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. The correct general sequence of the research process is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. Data collection → Problem formulation → Hypothesis → Conclusion</label>
+        <label class="option"><input type="radio" name="q7" />B. Problem identification → Literature review → Hypothesis → Design → Data collection → Analysis → Conclusion</label>
+        <label class="option"><input type="radio" name="q7" />C. Conclusion → Hypothesis → Problem → Data collection</label>
+        <label class="option"><input type="radio" name="q7" />D. Hypothesis → Conclusion → Problem → Analysis</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: B</strong><br />
+        Research proceeds logically from identifying the problem and reviewing literature to forming hypotheses, designing, collecting and analyzing data, and drawing conclusions. The order is essential to validity.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. A "literature review" in research mainly helps to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Avoid reading any prior work</label>
+        <label class="option"><input type="radio" name="q8" />B. Identify gaps, avoid duplication, and build a theoretical framework</label>
+        <label class="option"><input type="radio" name="q8" />C. Inflate the page count only</label>
+        <label class="option"><input type="radio" name="q8" />D. Replace the need for data</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: B</strong><br />
+        A literature review situates the study, reveals research gaps, prevents duplication, and informs the conceptual framework. It is a foundation for justifying the research problem.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. Which of the following is a "primary" source of data?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. A textbook summarizing earlier studies</label>
+        <label class="option"><input type="radio" name="q9" />B. Data collected first-hand through a survey conducted by the researcher</label>
+        <label class="option"><input type="radio" name="q9" />C. A review article</label>
+        <label class="option"><input type="radio" name="q9" />D. An encyclopedia entry</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: B</strong><br />
+        Primary data are gathered first-hand by the researcher for the specific study (e.g., surveys, experiments). Textbooks and reviews are secondary sources compiling existing work.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. The "Likert scale" is an example of which level of measurement (as commonly treated)?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. Nominal</label>
+        <label class="option"><input type="radio" name="q10" />B. Ordinal (often treated as interval-like)</label>
+        <label class="option"><input type="radio" name="q10" />C. Ratio with a true zero</label>
+        <label class="option"><input type="radio" name="q10" />D. Categorical with no order</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: B</strong><br />
+        A Likert scale captures ordered agreement levels (ordinal), though researchers often treat summed scales as interval-like. It lacks a true zero, so it is not a ratio scale.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. Match the research method with its description:<br />List I: (P) Experimental, (Q) Case study, (R) Ex post facto, (S) Survey<br />List II: (1) In-depth study of a single unit, (2) Manipulating variables under control, (3) Studying effects after the cause has occurred, (4) Collecting data from a sample via questionnaire</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. P-2, Q-1, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q11" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q11" />C. P-2, Q-3, R-1, S-4</label>
+        <label class="option"><input type="radio" name="q11" />D. P-4, Q-1, R-3, S-2</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: A</strong><br />
+        Experimental = controlled manipulation, case study = in-depth single unit, ex post facto = after-the-fact causal study, survey = questionnaire-based. Option C wrongly swaps case study and ex post facto.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. "Reliability" of a research instrument refers to its:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. Ability to measure the intended construct</label>
+        <label class="option"><input type="radio" name="q12" />B. Consistency and stability of measurement over repeated use</label>
+        <label class="option"><input type="radio" name="q12" />C. Length</label>
+        <label class="option"><input type="radio" name="q12" />D. Cost</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: B</strong><br />
+        Reliability is about consistency (e.g., test-retest, internal consistency via Cronbach's alpha). Validity, by contrast, concerns whether the tool measures what it claims.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. A "directional" (one-tailed) hypothesis specifies:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. Only that a difference exists, without direction</label>
+        <label class="option"><input type="radio" name="q13" />B. The specific direction of the expected relationship or difference</label>
+        <label class="option"><input type="radio" name="q13" />C. That no relationship exists</label>
+        <label class="option"><input type="radio" name="q13" />D. That the sample is biased</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: B</strong><br />
+        A directional hypothesis predicts the direction (e.g., "group A scores higher than group B"). A non-directional hypothesis only predicts that a difference exists.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. The main advantage of a "pilot study" before the main research is to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. Replace the main study</label>
+        <label class="option"><input type="radio" name="q14" />B. Test feasibility and refine tools/procedures before full-scale data collection</label>
+        <label class="option"><input type="radio" name="q14" />C. Finalize conclusions</label>
+        <label class="option"><input type="radio" name="q14" />D. Avoid ethical clearance</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: B</strong><br />
+        A pilot study checks feasibility, clarity of instruments, and procedures on a small scale, allowing refinement. It reduces the risk of costly errors in the main study.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. Plagiarism in research is best defined as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. Citing sources correctly</label>
+        <label class="option"><input type="radio" name="q15" />B. Using others' work or ideas without proper acknowledgment</label>
+        <label class="option"><input type="radio" name="q15" />C. Conducting original experiments</label>
+        <label class="option"><input type="radio" name="q15" />D. Reviewing literature</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: B</strong><br />
+        Plagiarism is presenting another's words or ideas as one's own without attribution. UGC's anti-plagiarism regulations prescribe similarity thresholds and penalties.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. The UGC regulations on academic integrity set similarity-based penalty levels. Up to what similarity percentage is generally treated as "minor / no penalty" (Level 0)?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. Up to 10%</label>
+        <label class="option"><input type="radio" name="q16" />B. 10% to 40%</label>
+        <label class="option"><input type="radio" name="q16" />C. 40% to 60%</label>
+        <label class="option"><input type="radio" name="q16" />D. Above 60%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: A</strong><br />
+        Under the UGC (Promotion of Academic Integrity) Regulations 2018, similarity up to 10% is Level 0 (no penalty). Higher bands (Level 1: 10–40%, Level 2: 40–60%, Level 3: &gt;60%) carry escalating penalties.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. A "variable" that influences the relationship between independent and dependent variables, changing its strength or direction, is a:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. Moderator variable</label>
+        <label class="option"><input type="radio" name="q17" />B. Constant</label>
+        <label class="option"><input type="radio" name="q17" />C. Dependent variable</label>
+        <label class="option"><input type="radio" name="q17" />D. Control variable held fixed</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: A</strong><br />
+        A moderator variable affects the strength/direction of the IV-DV relationship. A mediator, by contrast, explains the mechanism through which the IV affects the DV.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. Which is a "non-probability" sampling technique?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. Systematic sampling</label>
+        <label class="option"><input type="radio" name="q18" />B. Snowball sampling</label>
+        <label class="option"><input type="radio" name="q18" />C. Stratified random sampling</label>
+        <label class="option"><input type="radio" name="q18" />D. Cluster sampling</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: B</strong><br />
+        Snowball sampling recruits participants through referrals and is non-probability, useful for hard-to-reach populations. Systematic, stratified, and cluster sampling are probability methods.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. The "impact factor" of a journal is a measure of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. The number of pages per issue</label>
+        <label class="option"><input type="radio" name="q19" />B. The average number of citations to recent articles published in that journal</label>
+        <label class="option"><input type="radio" name="q19" />C. The subscription price</label>
+        <label class="option"><input type="radio" name="q19" />D. The number of editors</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: B</strong><br />
+        The impact factor reflects the average citations per article over a defined period, indicating a journal's influence. The h-index, by contrast, measures an author's productivity and citation impact.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. "Triangulation" in research refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. Using only one data source</label>
+        <label class="option"><input type="radio" name="q20" />B. Using multiple methods, sources, or theories to enhance validity</label>
+        <label class="option"><input type="radio" name="q20" />C. Drawing triangles in graphs</label>
+        <label class="option"><input type="radio" name="q20" />D. Reducing the sample to three</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: B</strong><br />
+        Triangulation combines multiple methods, data sources, investigators, or theories to corroborate findings and strengthen validity. It is common in mixed-methods and qualitative research.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. A "research design" primarily provides:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. The final conclusions</label>
+        <label class="option"><input type="radio" name="q21" />B. A blueprint for collecting, measuring, and analyzing data</label>
+        <label class="option"><input type="radio" name="q21" />C. The literature review</label>
+        <label class="option"><input type="radio" name="q21" />D. The journal's impact factor</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: B</strong><br />
+        Research design is the overall plan/strategy linking the research questions to data and analysis. It ensures evidence gathered can address the problem effectively.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. In hypothesis testing, a Type I error occurs when the researcher:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. Accepts a true null hypothesis</label>
+        <label class="option"><input type="radio" name="q22" />B. Rejects a true null hypothesis (false positive)</label>
+        <label class="option"><input type="radio" name="q22" />C. Rejects a false null hypothesis</label>
+        <label class="option"><input type="radio" name="q22" />D. Collects too much data</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: B</strong><br />
+        A Type I error (α) is rejecting a true null hypothesis — a false positive. A Type II error (β) is failing to reject a false null hypothesis.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. Which referencing style is most commonly used in social sciences and education?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. APA style</label>
+        <label class="option"><input type="radio" name="q23" />B. A style with no rules</label>
+        <label class="option"><input type="radio" name="q23" />C. Random citation</label>
+        <label class="option"><input type="radio" name="q23" />D. No citation at all</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: A</strong><br />
+        APA (American Psychological Association) style is widely used in social sciences and education. Others include MLA (humanities), Chicago, and IEEE (engineering).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. Action research is best characterized as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. Large-scale theoretical research with no practical aim</label>
+        <label class="option"><input type="radio" name="q24" />B. Practitioner-led research to solve an immediate local problem and improve practice</label>
+        <label class="option"><input type="radio" name="q24" />C. Research that avoids reflection</label>
+        <label class="option"><input type="radio" name="q24" />D. Pure laboratory experimentation</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: B</strong><br />
+        Action research is cyclical (plan-act-observe-reflect), carried out by practitioners to improve their own practice and solve local problems. It is common in education.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. Assertion (A): A larger, well-drawn sample generally reduces sampling error.<br />Reason (R): Larger random samples better represent the population's characteristics.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q25" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q25" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: A</strong><br />
+        Larger random samples reduce sampling error by representing the population more faithfully, which is exactly the reason given. Note, however, that size cannot fix a biased sampling method.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. The "abstract" of a research paper primarily provides:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. The full data set</label>
+        <label class="option"><input type="radio" name="q26" />B. A concise summary of purpose, method, results, and conclusions</label>
+        <label class="option"><input type="radio" name="q26" />C. Only the references</label>
+        <label class="option"><input type="radio" name="q26" />D. The acknowledgements</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: B</strong><br />
+        An abstract briefly summarizes the objective, methodology, key findings, and conclusions so readers can judge relevance. It is typically written last though it appears first.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. A "double-blind" study is one in which:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. Only the researcher knows group assignments</label>
+        <label class="option"><input type="radio" name="q27" />B. Neither participants nor those administering the treatment know group assignments</label>
+        <label class="option"><input type="radio" name="q27" />C. Only participants know group assignments</label>
+        <label class="option"><input type="radio" name="q27" />D. No data is recorded</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: B</strong><br />
+        Double-blinding hides group allocation from both participants and administrators to reduce expectancy and observer bias. It strengthens internal validity, especially in trials.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. Content analysis is a research technique used mainly to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Conduct chemical experiments</label>
+        <label class="option"><input type="radio" name="q28" />B. Systematically analyze the content of texts, media, or communication</label>
+        <label class="option"><input type="radio" name="q28" />C. Measure physical distances</label>
+        <label class="option"><input type="radio" name="q28" />D. Replace sampling</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: B</strong><br />
+        Content analysis objectively and systematically categorizes and quantifies the content of documents, speeches, or media. It can be qualitative or quantitative.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. The "operational definition" of a variable specifies:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. A vague conceptual meaning</label>
+        <label class="option"><input type="radio" name="q29" />B. How the variable will be measured or manipulated in the study</label>
+        <label class="option"><input type="radio" name="q29" />C. The researcher's opinion</label>
+        <label class="option"><input type="radio" name="q29" />D. Nothing measurable</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: B</strong><br />
+        An operational definition translates an abstract concept into measurable, observable terms (e.g., defining "intelligence" as an IQ test score). It ensures clarity and replicability.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. Which of the following enhances the "external validity" of a study?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. A highly artificial setting unlike the real world</label>
+        <label class="option"><input type="radio" name="q30" />B. A representative sample and conditions that generalize to other settings/populations</label>
+        <label class="option"><input type="radio" name="q30" />C. A biased, narrow sample</label>
+        <label class="option"><input type="radio" name="q30" />D. Ignoring the target population</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: B</strong><br />
+        External validity is the extent to which results generalize beyond the study; representative samples and realistic conditions improve it. Internal validity, by contrast, concerns causal certainty within the study.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. A questionnaire with "closed-ended" questions is advantageous because it:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. Allows unlimited free responses that are hard to code</label>
+        <label class="option"><input type="radio" name="q31" />B. Produces easily quantifiable and comparable responses</label>
+        <label class="option"><input type="radio" name="q31" />C. Cannot be analyzed</label>
+        <label class="option"><input type="radio" name="q31" />D. Always yields qualitative depth</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: B</strong><br />
+        Closed-ended items give fixed options, easing coding, comparison, and statistical analysis. Open-ended questions provide depth but are harder to quantify.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. "Inductive" reasoning in research moves from:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. General theory to specific observations</label>
+        <label class="option"><input type="radio" name="q32" />B. Specific observations to broader generalizations/theory</label>
+        <label class="option"><input type="radio" name="q32" />C. Conclusion to hypothesis only</label>
+        <label class="option"><input type="radio" name="q32" />D. No observations at all</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: B</strong><br />
+        Induction builds general conclusions from specific instances (bottom-up), common in qualitative/grounded research. Deduction works top-down, from theory to testable hypotheses.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. "Grounded theory" methodology aims to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Test a pre-existing theory deductively</label>
+        <label class="option"><input type="radio" name="q33" />B. Generate theory inductively from systematically collected and analyzed data</label>
+        <label class="option"><input type="radio" name="q33" />C. Avoid data collection</label>
+        <label class="option"><input type="radio" name="q33" />D. Use only numerical data</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: B</strong><br />
+        Grounded theory (Glaser &amp; Strauss) develops theory from data through constant comparison and coding, rather than testing prior theory. It is a key qualitative approach.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. The chief ethical requirement of "informed consent" is that participants:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. Are coerced into participating</label>
+        <label class="option"><input type="radio" name="q34" />B. Voluntarily agree after being told the study's purpose, risks, and their rights</label>
+        <label class="option"><input type="radio" name="q34" />C. Are kept unaware of all risks</label>
+        <label class="option"><input type="radio" name="q34" />D. Cannot withdraw</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: B</strong><br />
+        Informed consent requires voluntary participation based on full understanding of purpose, risks, benefits, and the right to withdraw. It is a cornerstone of research ethics.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. Cluster sampling differs from stratified sampling in that, in cluster sampling:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Each stratum is internally homogeneous and all are sampled</label>
+        <label class="option"><input type="radio" name="q35" />B. The population is divided into clusters and entire selected clusters are studied</label>
+        <label class="option"><input type="radio" name="q35" />C. No grouping occurs</label>
+        <label class="option"><input type="radio" name="q35" />D. Sampling is non-random</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: B</strong><br />
+        In cluster sampling, naturally occurring groups (clusters) are randomly selected and studied wholly or partly, ideal when a full list is impractical. Clusters are ideally internally heterogeneous, unlike homogeneous strata.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. A "review of related literature" that critically evaluates and synthesizes prior studies is called a:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. Random list of citations</label>
+        <label class="option"><input type="radio" name="q36" />B. Systematic / critical literature review</label>
+        <label class="option"><input type="radio" name="q36" />C. Bibliography only</label>
+        <label class="option"><input type="radio" name="q36" />D. Footnote</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: B</strong><br />
+        A systematic/critical review appraises and integrates findings to map what is known and unknown, beyond merely listing sources. It often follows transparent search and inclusion criteria.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. The "p-value" in statistical testing indicates:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. The probability that the research is funded</label>
+        <label class="option"><input type="radio" name="q37" />B. The probability of obtaining the observed result (or more extreme) if the null hypothesis is true</label>
+        <label class="option"><input type="radio" name="q37" />C. The sample size</label>
+        <label class="option"><input type="radio" name="q37" />D. The number of variables</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: B</strong><br />
+        The p-value is the probability of the data (or more extreme) under the null hypothesis; a small p (e.g., &lt;0.05) suggests evidence against H₀. It is not the probability that H₀ is true.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. "UGC-CARE" list is intended to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. Rank universities</label>
+        <label class="option"><input type="radio" name="q38" />B. Identify credible, quality journals and curb predatory publishing</label>
+        <label class="option"><input type="radio" name="q38" />C. Provide research funding</label>
+        <label class="option"><input type="radio" name="q38" />D. Conduct examinations</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: B</strong><br />
+        UGC-CARE (Consortium for Academic and Research Ethics) maintains a list of recommended quality journals to discourage publication in predatory/dubious outlets. It promotes research integrity.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. In a normal distribution, approximately what percentage of values lie within one standard deviation of the mean?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. About 50%</label>
+        <label class="option"><input type="radio" name="q39" />B. About 68%</label>
+        <label class="option"><input type="radio" name="q39" />C. About 95%</label>
+        <label class="option"><input type="radio" name="q39" />D. About 99.7%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: B</strong><br />
+        By the empirical rule, ~68% of values fall within ±1 SD, ~95% within ±2 SD, and ~99.7% within ±3 SD of the mean. This underlies many statistical inferences.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. "Mixed-methods" research is best described as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Using only qualitative data</label>
+        <label class="option"><input type="radio" name="q40" />B. Combining quantitative and qualitative approaches in a single study</label>
+        <label class="option"><input type="radio" name="q40" />C. Avoiding all data analysis</label>
+        <label class="option"><input type="radio" name="q40" />D. Using only secondary data</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: B</strong><br />
+        Mixed-methods research integrates quantitative breadth and qualitative depth to address complex questions. It leverages the strengths of both paradigms.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. The "mode" of a data set is the value that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. Lies in the middle when ordered</label>
+        <label class="option"><input type="radio" name="q41" />B. Occurs most frequently</label>
+        <label class="option"><input type="radio" name="q41" />C. Is the arithmetic average</label>
+        <label class="option"><input type="radio" name="q41" />D. Is the largest value</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: B</strong><br />
+        The mode is the most frequently occurring value, the median is the middle value, and the mean is the average. Each is a measure of central tendency suited to different data.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. Match the term with its meaning:<br />List I: (P) Population, (Q) Sample, (R) Parameter, (S) Statistic<br />List II: (1) A numerical measure describing a sample, (2) The entire group of interest, (3) A subset selected for study, (4) A numerical measure describing a population</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. P-2, Q-3, R-4, S-1</label>
+        <label class="option"><input type="radio" name="q42" />B. P-3, Q-2, R-1, S-4</label>
+        <label class="option"><input type="radio" name="q42" />C. P-2, Q-3, R-1, S-4</label>
+        <label class="option"><input type="radio" name="q42" />D. P-1, Q-4, R-2, S-3</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: A</strong><br />
+        Population = whole group, sample = subset, parameter = population measure, statistic = sample measure. Option C wrongly swaps parameter and statistic.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. "Fabrication" in research misconduct means:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Reporting data honestly</label>
+        <label class="option"><input type="radio" name="q43" />B. Making up data or results that were never collected</label>
+        <label class="option"><input type="radio" name="q43" />C. Citing sources properly</label>
+        <label class="option"><input type="radio" name="q43" />D. Peer reviewing a paper</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: B</strong><br />
+        Fabrication is inventing data/results, while falsification is manipulating or altering data. Both, with plagiarism, are the major forms of research misconduct (FFP).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. The most appropriate measure of central tendency for highly skewed income data is the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. Mean</label>
+        <label class="option"><input type="radio" name="q44" />B. Median</label>
+        <label class="option"><input type="radio" name="q44" />C. Range</label>
+        <label class="option"><input type="radio" name="q44" />D. Standard deviation</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: B</strong><br />
+        The median is robust to extreme values, making it preferable for skewed data like income. The mean is pulled toward outliers and can misrepresent the typical value.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. A "conceptual framework" in research:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Lists only the references</label>
+        <label class="option"><input type="radio" name="q45" />B. Maps the key concepts and their presumed relationships guiding the study</label>
+        <label class="option"><input type="radio" name="q45" />C. Is the same as the abstract</label>
+        <label class="option"><input type="radio" name="q45" />D. Has no role in design</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: B</strong><br />
+        A conceptual framework visually or narratively links concepts/variables and their hypothesized relationships, guiding data collection and analysis. It often derives from theory and the literature review.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. "Citation indexing" databases such as Scopus and Web of Science are used to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Sell books</label>
+        <label class="option"><input type="radio" name="q46" />B. Track citations and assess research output/impact</label>
+        <label class="option"><input type="radio" name="q46" />C. Conduct examinations</label>
+        <label class="option"><input type="radio" name="q46" />D. Replace journals</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: B</strong><br />
+        Scopus and Web of Science index publications and citations, enabling bibliometric analysis of impact and trends. They underpin metrics like the h-index and journal rankings.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. Assertion (A): Correlation does not imply causation.<br />Reason (R): A third (confounding) variable may explain the association between two correlated variables.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q47" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q47" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q47" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: A</strong><br />
+        Correlation can arise from confounding, reverse causation, or coincidence, so it does not establish cause — exactly what the reason explains. Causation requires controlled or carefully designed studies.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. The most suitable design to establish a cause-effect relationship is the:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. Descriptive survey</label>
+        <label class="option"><input type="radio" name="q48" />B. True experimental design with random assignment and control</label>
+        <label class="option"><input type="radio" name="q48" />C. Case study</label>
+        <label class="option"><input type="radio" name="q48" />D. Content analysis</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: B</strong><br />
+        True experiments with randomization and control groups best isolate causal effects by ruling out alternative explanations. Surveys and case studies describe but rarely establish causation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. "Saturation" in qualitative research refers to the point at which:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. The researcher runs out of funds</label>
+        <label class="option"><input type="radio" name="q49" />B. New data no longer yield new themes or insights</label>
+        <label class="option"><input type="radio" name="q49" />C. All participants refuse to answer</label>
+        <label class="option"><input type="radio" name="q49" />D. The sample becomes infinite</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: B</strong><br />
+        Data saturation is reached when additional data add no new codes or themes, guiding when to stop sampling. It is a key criterion for sample adequacy in qualitative work.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. The growing use of AI tools in research (2024–2026) raises which key integrity concern?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Faster literature searches only</label>
+        <label class="option"><input type="radio" name="q50" />B. Undisclosed AI-generated content, fabricated references, and authorship/accountability issues</label>
+        <label class="option"><input type="radio" name="q50" />C. The end of peer review</label>
+        <label class="option"><input type="radio" name="q50" />D. Elimination of citations</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: B</strong><br />
+        Generative AI can speed up work but risks undisclosed AI text, "hallucinated" (fake) references, and unclear authorship responsibility. Journals now require transparent disclosure of AI use and retention of human accountability.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Paper 1 (General Aptitude) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Management (Paper 2) Practice - Organizational Behaviour</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #6d28d9; --primary-dark: #5b21b6; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #f3eeff 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #4c1d95; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Management (Paper 2) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Organizational Behaviour | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Personality (Big Five, locus of control, self-efficacy), motivation theories (Maslow, Herzberg, Vroom, Adams, Locke, McClelland, ERG), perception &amp; attribution errors, leadership (Fiedler, path-goal, transformational vs transactional, servant), group dynamics (Tuckman, groupthink), power &amp; conflict (French-Raven, Thomas-Kilmann), culture (Schein), change management (Lewin, OD), job design (JCM, enrichment), and recent themes: hybrid work, quiet quitting, psychological safety, engagement &amp; well-being.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. Organizational Behaviour is best described as an applied field that draws primarily from:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. Only economics and accounting</label>
+        <label class="option"><input type="radio" name="q1" />B. Psychology, sociology, social psychology, and anthropology</label>
+        <label class="option"><input type="radio" name="q1" />C. Only engineering and operations research</label>
+        <label class="option"><input type="radio" name="q1" />D. Pure mathematics and statistics</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: B</strong><br />
+        OB is interdisciplinary, integrating psychology (individual), sociology and anthropology (group/organization), and social psychology. This multi-level lens distinguishes it from single-discipline approaches.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. According to the "Big Five" personality model, the trait most consistently linked to overall job performance across roles is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. Openness to experience</label>
+        <label class="option"><input type="radio" name="q2" />B. Conscientiousness</label>
+        <label class="option"><input type="radio" name="q2" />C. Neuroticism</label>
+        <label class="option"><input type="radio" name="q2" />D. Agreeableness</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: B</strong><br />
+        Meta-analyses show conscientiousness (diligence, organization, reliability) predicts performance most broadly. Other traits matter for specific roles but are less universal.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. Maslow's hierarchy differs from Herzberg's two-factor theory in that Herzberg argues:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. All needs are arranged in a strict order</label>
+        <label class="option"><input type="radio" name="q3" />B. Hygiene factors prevent dissatisfaction but do not motivate; motivators drive satisfaction</label>
+        <label class="option"><input type="radio" name="q3" />C. Only pay motivates employees</label>
+        <label class="option"><input type="radio" name="q3" />D. Self-actualization is irrelevant to work</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: B</strong><br />
+        Herzberg separates hygiene factors (pay, conditions) from motivators (achievement, recognition, growth). Removing dissatisfiers is not the same as creating motivation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. Vroom's expectancy theory states that motivation is a function of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. Expectancy × Instrumentality × Valence</label>
+        <label class="option"><input type="radio" name="q4" />B. Ability + Opportunity only</label>
+        <label class="option"><input type="radio" name="q4" />C. Equity − Effort</label>
+        <label class="option"><input type="radio" name="q4" />D. Need for achievement alone</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: A</strong><br />
+        Motivation = E × I × V; if any term is near zero, motivation collapses. Expectancy links effort to performance, instrumentality links performance to reward, valence is reward value.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. Adams' equity theory predicts that an employee who perceives under-reward inequity will most likely:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. Increase effort to match higher-paid peers</label>
+        <label class="option"><input type="radio" name="q5" />B. Reduce effort, seek a raise, or psychologically distort comparisons</label>
+        <label class="option"><input type="radio" name="q5" />C. Always quit immediately</label>
+        <label class="option"><input type="radio" name="q5" />D. Become indifferent to fairness</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: B</strong><br />
+        Under-rewarded employees restore equity by lowering inputs, demanding more outcomes, changing the referent, or rationalizing. Quitting is only one extreme response.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. Assertion (A): Goal-setting theory suggests specific and challenging goals improve performance.<br />Reason (R): Feedback and goal commitment are necessary conditions for goals to enhance performance.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q6" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q6" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q6" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: B</strong><br />
+        Both statements are true, but R describes moderating conditions rather than explaining why specific/challenging goals work. The core mechanism is direction and effort intensity, so R is not the explanation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. The "halo effect" in perception refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. Judging a person on one trait and generalizing it to all traits</label>
+        <label class="option"><input type="radio" name="q7" />B. Attributing one's own traits to others</label>
+        <label class="option"><input type="radio" name="q7" />C. Evaluating people relative to others recently seen</label>
+        <label class="option"><input type="radio" name="q7" />D. Ignoring all first impressions</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: A</strong><br />
+        The halo effect lets a single favorable (or unfavorable) trait color the overall judgment. Option C describes the contrast effect, a different perceptual error.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. The fundamental attribution error involves:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Overestimating situational causes of others' behavior</label>
+        <label class="option"><input type="radio" name="q8" />B. Overestimating dispositional causes and underestimating situational causes of others' behavior</label>
+        <label class="option"><input type="radio" name="q8" />C. Blaming oneself for all outcomes</label>
+        <label class="option"><input type="radio" name="q8" />D. Ignoring personality entirely</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: B</strong><br />
+        We tend to attribute others' actions to their character while underweighting context. Self-serving bias is the related tendency for one's own outcomes.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. In the Tuckman model of group development, the stage where conflict over roles and leadership emerges is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. Forming</label>
+        <label class="option"><input type="radio" name="q9" />B. Storming</label>
+        <label class="option"><input type="radio" name="q9" />C. Norming</label>
+        <label class="option"><input type="radio" name="q9" />D. Performing</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: B</strong><br />
+        Storming features conflict over roles, power, and direction before norms settle. Norming then establishes cohesion and shared expectations.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. Groupthink is most likely to occur when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. The group is highly cohesive, insulated, and under directive leadership</label>
+        <label class="option"><input type="radio" name="q10" />B. Members openly debate and a devil's advocate is encouraged</label>
+        <label class="option"><input type="radio" name="q10" />C. The group is diverse and decentralized</label>
+        <label class="option"><input type="radio" name="q10" />D. Time pressure is completely absent</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: A</strong><br />
+        Cohesion, insulation, directive leaders, and stress promote conformity and suppress dissent. Encouraging dissent (option B) is a recognized antidote.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. Match the leadership theories with their core idea:<br />List I: (P) Fiedler's contingency, (Q) Path-goal, (R) Transformational, (S) Transactional<br />List II: (1) Exchange of rewards for performance, (2) Inspiring and elevating followers' goals, (3) Leader clears paths and provides support, (4) Effectiveness depends on leader-situation match</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. P-4, Q-3, R-2, S-1</label>
+        <label class="option"><input type="radio" name="q11" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q11" />C. P-4, Q-2, R-3, S-1</label>
+        <label class="option"><input type="radio" name="q11" />D. P-3, Q-4, R-1, S-2</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: A</strong><br />
+        Fiedler = leader-situation match, path-goal = clearing paths, transformational = inspiration, transactional = reward exchange. Option C wrongly swaps path-goal and transformational.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. Transformational leadership is typically characterized by all of the following EXCEPT:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. Idealized influence (charisma)</label>
+        <label class="option"><input type="radio" name="q12" />B. Inspirational motivation</label>
+        <label class="option"><input type="radio" name="q12" />C. Contingent reward as the primary lever</label>
+        <label class="option"><input type="radio" name="q12" />D. Intellectual stimulation and individualized consideration</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: C</strong><br />
+        Contingent reward is a transactional component, not transformational. The four "I"s (idealized influence, inspirational motivation, intellectual stimulation, individualized consideration) define transformational leadership.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. Emotional intelligence, as popularized by Goleman, does NOT primarily include:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. Self-awareness</label>
+        <label class="option"><input type="radio" name="q13" />B. Self-regulation</label>
+        <label class="option"><input type="radio" name="q13" />C. Cognitive IQ test scores</label>
+        <label class="option"><input type="radio" name="q13" />D. Empathy and social skill</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: C</strong><br />
+        EI comprises self-awareness, self-regulation, motivation, empathy, and social skill — not cognitive IQ. EI complements rather than measures general intelligence.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. Cognitive dissonance theory (Festinger) predicts that when attitudes and behavior conflict, a person will most likely:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. Maintain the contradiction indefinitely without discomfort</label>
+        <label class="option"><input type="radio" name="q14" />B. Reduce dissonance by changing attitude, behavior, or rationalizing</label>
+        <label class="option"><input type="radio" name="q14" />C. Always change the behavior immediately</label>
+        <label class="option"><input type="radio" name="q14" />D. Ignore the inconsistency permanently</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: B</strong><br />
+        Dissonance creates psychological discomfort, motivating people to restore consistency through the least costly route. Which element changes depends on importance and control.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. According to Thomas-Kilmann, the conflict-handling style high on both assertiveness and cooperativeness is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. Avoiding</label>
+        <label class="option"><input type="radio" name="q15" />B. Competing</label>
+        <label class="option"><input type="radio" name="q15" />C. Collaborating</label>
+        <label class="option"><input type="radio" name="q15" />D. Accommodating</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: C</strong><br />
+        Collaborating seeks win-win outcomes, being high on both dimensions. Compromising sits in the middle of both, distinct from full collaboration.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. The strongest predictor of high organizational commitment, among the following, is generally:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. Affective commitment (emotional attachment to the organization)</label>
+        <label class="option"><input type="radio" name="q16" />B. Continuance commitment based only on switching costs</label>
+        <label class="option"><input type="radio" name="q16" />C. Normative commitment from external pressure</label>
+        <label class="option"><input type="radio" name="q16" />D. Commitment imposed by contract penalties</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: A</strong><br />
+        Affective commitment (wanting to stay) most strongly predicts positive outcomes like performance and lower turnover. Continuance commitment (needing to stay) has weaker, sometimes negative correlations.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. Organizational citizenship behaviour (OCB) refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. Behaviour strictly required by the job description</label>
+        <label class="option"><input type="radio" name="q17" />B. Discretionary, extra-role behaviour that benefits the organization but is not formally rewarded</label>
+        <label class="option"><input type="radio" name="q17" />C. Counterproductive workplace behaviour</label>
+        <label class="option"><input type="radio" name="q17" />D. Compliance with legal regulations only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: B</strong><br />
+        OCB includes helping colleagues, sportsmanship, and civic virtue beyond formal duties. It supports the social and psychological environment of work.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. The reinforcement schedule that typically produces the highest and steadiest response rate is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. Fixed-interval</label>
+        <label class="option"><input type="radio" name="q18" />B. Variable-ratio</label>
+        <label class="option"><input type="radio" name="q18" />C. Fixed-ratio</label>
+        <label class="option"><input type="radio" name="q18" />D. Continuous reinforcement</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: B</strong><br />
+        Variable-ratio schedules (unpredictable number of responses per reward) produce high, resistant-to-extinction behaviour — the logic behind sales commissions and gambling. Continuous reinforcement extinguishes fastest.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. Assertion (A): Job enrichment increases motivation more durably than job enlargement.<br />Reason (R): Job enrichment adds vertical loading (autonomy, responsibility) whereas enlargement only adds tasks at the same level.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q19" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q19" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q19" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: A</strong><br />
+        Enrichment's vertical loading raises intrinsic motivators (responsibility, growth), explaining its more durable motivational effect. Enlargement's horizontal expansion adds variety but not depth.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. In the Job Characteristics Model (Hackman &amp; Oldham), the dimension that produces "experienced meaningfulness" includes:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. Feedback only</label>
+        <label class="option"><input type="radio" name="q20" />B. Skill variety, task identity, and task significance</label>
+        <label class="option"><input type="radio" name="q20" />C. Autonomy only</label>
+        <label class="option"><input type="radio" name="q20" />D. Pay and job security</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: B</strong><br />
+        Skill variety, task identity, and task significance jointly create experienced meaningfulness. Autonomy drives experienced responsibility, and feedback drives knowledge of results.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. French and Raven's power base that derives from specialized knowledge is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. Legitimate power</label>
+        <label class="option"><input type="radio" name="q21" />B. Reward power</label>
+        <label class="option"><input type="radio" name="q21" />C. Expert power</label>
+        <label class="option"><input type="radio" name="q21" />D. Coercive power</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: C</strong><br />
+        Expert power comes from valued knowledge or skill, independent of formal position. Referent power, by contrast, stems from admiration or identification.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. Organizational culture, per Schein, operates at three levels. The deepest, least visible level is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. Artifacts</label>
+        <label class="option"><input type="radio" name="q22" />B. Espoused values</label>
+        <label class="option"><input type="radio" name="q22" />C. Basic underlying assumptions</label>
+        <label class="option"><input type="radio" name="q22" />D. Dress code and office layout</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: C</strong><br />
+        Basic underlying assumptions are taken-for-granted beliefs that are hardest to observe or change. Artifacts are the visible surface; espoused values sit in between.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. Kurt Lewin's change model proposes the sequence:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. Refreeze → Change → Unfreeze</label>
+        <label class="option"><input type="radio" name="q23" />B. Unfreeze → Change (move) → Refreeze</label>
+        <label class="option"><input type="radio" name="q23" />C. Change → Unfreeze → Refreeze</label>
+        <label class="option"><input type="radio" name="q23" />D. Plan → Do → Check → Act</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: B</strong><br />
+        Lewin's three steps are unfreeze (create readiness), move (implement change), and refreeze (stabilize). Option D is the PDCA cycle, a different framework.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. Resistance to change is BEST reduced by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. Withholding all information until change is complete</label>
+        <label class="option"><input type="radio" name="q24" />B. Communication, participation, and involving employees early</label>
+        <label class="option"><input type="radio" name="q24" />C. Imposing change purely by authority in every case</label>
+        <label class="option"><input type="radio" name="q24" />D. Punishing those who raise concerns</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: B</strong><br />
+        Participation and transparent communication build ownership and reduce uncertainty-driven resistance. Coercion can work in crises but risks long-term resentment.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. The "Hawthorne effect" demonstrated that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Lighting alone determines productivity</label>
+        <label class="option"><input type="radio" name="q25" />B. Social attention and being observed can influence worker behaviour and output</label>
+        <label class="option"><input type="radio" name="q25" />C. Money is the only motivator</label>
+        <label class="option"><input type="radio" name="q25" />D. Physical conditions have no effect at all</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: B</strong><br />
+        The Hawthorne studies highlighted the role of social factors and attention, launching the human relations movement. Productivity rose partly because workers felt noticed.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. McGregor's Theory Y assumes that employees:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. Inherently dislike work and must be controlled</label>
+        <label class="option"><input type="radio" name="q26" />B. Can be self-directed, seek responsibility, and find work natural</label>
+        <label class="option"><input type="radio" name="q26" />C. Are motivated solely by fear</label>
+        <label class="option"><input type="radio" name="q26" />D. Cannot be trusted with autonomy</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: B</strong><br />
+        Theory Y views people as capable of self-motivation and responsibility, favoring participative management. Theory X holds the opposite, control-oriented assumptions.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. A matrix organizational structure most often creates stress because of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. Complete absence of authority</label>
+        <label class="option"><input type="radio" name="q27" />B. Dual reporting relationships and potential role conflict</label>
+        <label class="option"><input type="radio" name="q27" />C. Excessively narrow specialization</label>
+        <label class="option"><input type="radio" name="q27" />D. Lack of any project focus</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: B</strong><br />
+        Matrix structures give employees both functional and project bosses, risking conflicting demands and ambiguity. The trade-off is flexibility versus role clarity.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. Psychological empowerment includes the dimensions of meaning, competence, self-determination, and:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Impact</label>
+        <label class="option"><input type="radio" name="q28" />B. Salary</label>
+        <label class="option"><input type="radio" name="q28" />C. Tenure</label>
+        <label class="option"><input type="radio" name="q28" />D. Seniority</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: A</strong><br />
+        Spreitzer's four dimensions are meaning, competence, self-determination, and impact (sense that one influences outcomes). These are intrinsic, not tied to pay or tenure.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. Match the motivation theorists with their concept:<br />List I: (P) McClelland, (Q) Alderfer, (R) Locke, (S) Skinner<br />List II: (1) ERG theory, (2) Operant conditioning, (3) Need for achievement/power/affiliation, (4) Goal-setting</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. P-3, Q-1, R-4, S-2</label>
+        <label class="option"><input type="radio" name="q29" />B. P-1, Q-3, R-2, S-4</label>
+        <label class="option"><input type="radio" name="q29" />C. P-3, Q-4, R-1, S-2</label>
+        <label class="option"><input type="radio" name="q29" />D. P-2, Q-1, R-4, S-3</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: A</strong><br />
+        McClelland = needs (achievement/power/affiliation), Alderfer = ERG, Locke = goal-setting, Skinner = operant conditioning. Option C wrongly swaps Alderfer and Locke.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. In 2024–2026, a prominent OB trend in workplaces is the rise of "hybrid work," whose main people-management challenge is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. Eliminating all need for coordination</label>
+        <label class="option"><input type="radio" name="q30" />B. Sustaining engagement, inclusion, and cohesion across distributed teams</label>
+        <label class="option"><input type="radio" name="q30" />C. Forcing every employee into the office full-time</label>
+        <label class="option"><input type="radio" name="q30" />D. Removing the need for managers</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: B</strong><br />
+        Hybrid models require deliberate effort to maintain connection, fairness for remote workers, and team cohesion. Proximity bias and engagement erosion are central concerns.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. "Quiet quitting," widely discussed in recent years, is best described as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. Formally resigning without notice</label>
+        <label class="option"><input type="radio" name="q31" />B. Doing only the minimum required and disengaging from discretionary effort</label>
+        <label class="option"><input type="radio" name="q31" />C. Working excessive overtime voluntarily</label>
+        <label class="option"><input type="radio" name="q31" />D. A formal HR disciplinary process</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: B</strong><br />
+        Quiet quitting reflects withdrawal of discretionary effort and OCB while staying employed, often signaling disengagement or burnout. It is an engagement issue, not a resignation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. Stress that is moderate and performance-enhancing is termed:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. Distress</label>
+        <label class="option"><input type="radio" name="q32" />B. Eustress</label>
+        <label class="option"><input type="radio" name="q32" />C. Burnout</label>
+        <label class="option"><input type="radio" name="q32" />D. Anomie</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: B</strong><br />
+        Eustress is positive, energizing stress that improves focus and performance up to a point (Yerkes-Dodson law). Beyond the optimum, performance declines (distress).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. The "Pygmalion effect" in organizations refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Lowering standards to ease pressure</label>
+        <label class="option"><input type="radio" name="q33" />B. Higher manager expectations leading to improved subordinate performance</label>
+        <label class="option"><input type="radio" name="q33" />C. The decay of skills over time</label>
+        <label class="option"><input type="radio" name="q33" />D. The tendency to overpay senior staff</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: B</strong><br />
+        Self-fulfilling prophecy: high expectations elicit behaviours that improve performance. The negative counterpart is the Golem effect.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. According to the contingency view of organizational design, the appropriate structure depends primarily on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. A single universally best structure</label>
+        <label class="option"><input type="radio" name="q34" />B. Environment, technology, size, and strategy</label>
+        <label class="option"><input type="radio" name="q34" />C. The CEO's personal preferences only</label>
+        <label class="option"><input type="radio" name="q34" />D. Industry tradition alone</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: B</strong><br />
+        Contingency theory holds there is no one best structure; fit with environment, technology, size, and strategy drives effectiveness. Mechanistic vs organic forms suit stable vs dynamic contexts.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. Assertion (A): Diverse teams can outperform homogeneous teams on complex problems.<br />Reason (R): Diversity always reduces conflict within teams.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q35" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q35" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q35" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: C</strong><br />
+        Diversity can improve complex problem-solving through varied perspectives, so A is true. But diversity often increases (not reduces) relationship conflict initially, so R is false.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. The Johari Window's "blind area" represents information that is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. Known to self and others</label>
+        <label class="option"><input type="radio" name="q36" />B. Known to others but not to self</label>
+        <label class="option"><input type="radio" name="q36" />C. Known to self but not to others</label>
+        <label class="option"><input type="radio" name="q36" />D. Unknown to both self and others</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: B</strong><br />
+        The blind area is what others perceive about us that we don't recognize; feedback shrinks it. The hidden area is known to self but not others, reduced by disclosure.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. Functional (constructive) conflict in teams typically:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. Always harms performance</label>
+        <label class="option"><input type="radio" name="q37" />B. Can improve decision quality when focused on tasks rather than personalities</label>
+        <label class="option"><input type="radio" name="q37" />C. Should be eliminated entirely</label>
+        <label class="option"><input type="radio" name="q37" />D. Is identical to relationship conflict</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: B</strong><br />
+        Task (cognitive) conflict can sharpen analysis and reduce groupthink, whereas relationship conflict usually harms performance. Moderate task conflict is often beneficial.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. Self-efficacy, a key concept from Bandura, refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. A person's belief in their capability to perform a specific task</label>
+        <label class="option"><input type="radio" name="q38" />B. General self-esteem unrelated to tasks</label>
+        <label class="option"><input type="radio" name="q38" />C. The desire for power</label>
+        <label class="option"><input type="radio" name="q38" />D. A fixed, unchangeable trait</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: A</strong><br />
+        Self-efficacy is task-specific confidence, built via mastery experiences, modeling, persuasion, and arousal. Higher self-efficacy predicts persistence and performance.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. The "locus of control" personality dimension distinguishes people who believe outcomes are due to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. Their own actions (internal) versus luck/fate (external)</label>
+        <label class="option"><input type="radio" name="q39" />B. Only their managers' decisions</label>
+        <label class="option"><input type="radio" name="q39" />C. Only economic conditions</label>
+        <label class="option"><input type="radio" name="q39" />D. Random chance for everyone equally</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: A</strong><br />
+        Internals attribute outcomes to their own effort; externals attribute them to luck or powerful others. Internals generally show higher motivation and job satisfaction.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. The primary aim of Organizational Development (OD) interventions is to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Cut costs through layoffs only</label>
+        <label class="option"><input type="radio" name="q40" />B. Improve organizational effectiveness and health using planned, behavioural-science-based change</label>
+        <label class="option"><input type="radio" name="q40" />C. Replace all managers</label>
+        <label class="option"><input type="radio" name="q40" />D. Increase hierarchy and control</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: B</strong><br />
+        OD applies behavioural science (team building, survey feedback, process consultation) to improve adaptability and effectiveness. It is collaborative and data-based, not merely cost-cutting.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. The "escalation of commitment" bias describes the tendency to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. Abandon projects too early</label>
+        <label class="option"><input type="radio" name="q41" />B. Continue investing in a failing course of action to justify prior decisions</label>
+        <label class="option"><input type="radio" name="q41" />C. Diversify investments rationally</label>
+        <label class="option"><input type="radio" name="q41" />D. Always seek outside advice</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: B</strong><br />
+        Decision-makers throw good money after bad to avoid admitting failure, ignoring sunk costs. Recognizing sunk costs as irrelevant is the rational corrective.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. In communication, "noise" refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. Only literal sound disturbance</label>
+        <label class="option"><input type="radio" name="q42" />B. Any barrier that distorts or interferes with the intended message</label>
+        <label class="option"><input type="radio" name="q42" />C. The encoder's vocabulary</label>
+        <label class="option"><input type="radio" name="q42" />D. The feedback loop only</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: B</strong><br />
+        Noise includes physical, semantic, psychological, and cultural barriers that distort meaning. Effective communication minimizes noise and confirms understanding via feedback.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. A "learning organization" (Senge) is characterized by all EXCEPT:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Systems thinking</label>
+        <label class="option"><input type="radio" name="q43" />B. Shared vision and team learning</label>
+        <label class="option"><input type="radio" name="q43" />C. Personal mastery and mental models</label>
+        <label class="option"><input type="radio" name="q43" />D. Rigid, fixed routines resistant to feedback</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: D</strong><br />
+        Senge's five disciplines are systems thinking, personal mastery, mental models, shared vision, and team learning. Rigidity is the opposite of a learning organization.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. Psychological safety, central to Edmondson's work and Google's Project Aristotle, means team members feel safe to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. Avoid all accountability</label>
+        <label class="option"><input type="radio" name="q44" />B. Take interpersonal risks, voice ideas, and admit mistakes without fear of humiliation</label>
+        <label class="option"><input type="radio" name="q44" />C. Ignore team goals</label>
+        <label class="option"><input type="radio" name="q44" />D. Work without any standards</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: B</strong><br />
+        Psychological safety lets members speak up, admit errors, and challenge ideas, which improves learning and performance. It is paired with, not opposed to, accountability.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. The "ringi" system associated with Japanese management reflects:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Top-down unilateral decisions</label>
+        <label class="option"><input type="radio" name="q45" />B. Consensus-based, bottom-up circulated decision approval</label>
+        <label class="option"><input type="radio" name="q45" />C. Random decision-making</label>
+        <label class="option"><input type="radio" name="q45" />D. Decision by a single external consultant</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: B</strong><br />
+        Ringi circulates proposals for collective endorsement, building consensus before implementation. It trades speed for buy-in and smoother execution.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. According to Mintzberg, the managerial role of "disturbance handler" falls under which category?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Interpersonal roles</label>
+        <label class="option"><input type="radio" name="q46" />B. Informational roles</label>
+        <label class="option"><input type="radio" name="q46" />C. Decisional roles</label>
+        <label class="option"><input type="radio" name="q46" />D. Ceremonial roles</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: C</strong><br />
+        Disturbance handler, entrepreneur, resource allocator, and negotiator are decisional roles. Figurehead and liaison are interpersonal; monitor and spokesperson are informational.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. Servant leadership emphasizes:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. Maximizing the leader's personal power</label>
+        <label class="option"><input type="radio" name="q47" />B. Prioritizing followers' growth, well-being, and development</label>
+        <label class="option"><input type="radio" name="q47" />C. Strict command-and-control</label>
+        <label class="option"><input type="radio" name="q47" />D. Avoiding any responsibility for results</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: B</strong><br />
+        Servant leaders put followers' needs first, fostering trust, empowerment, and long-term capability. Authority is exercised through service rather than dominance.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. Match the OB concepts with the correct description:<br />List I: (P) Role ambiguity, (Q) Role conflict, (R) Role overload, (S) Role set<br />List II: (1) Incompatible expectations from different senders, (2) Too many role demands for available time, (3) Unclear expectations about one's role, (4) All people who hold expectations about a focal role</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. P-3, Q-1, R-2, S-4</label>
+        <label class="option"><input type="radio" name="q48" />B. P-1, Q-3, R-4, S-2</label>
+        <label class="option"><input type="radio" name="q48" />C. P-3, Q-2, R-1, S-4</label>
+        <label class="option"><input type="radio" name="q48" />D. P-4, Q-1, R-2, S-3</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: A</strong><br />
+        Ambiguity = unclear expectations, conflict = incompatible demands, overload = too many demands, role set = those holding expectations. Option C wrongly swaps conflict and overload.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. The "Abilene paradox" describes a situation where a group:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. Makes a bold, well-debated decision</label>
+        <label class="option"><input type="radio" name="q49" />B. Collectively agrees to an action that no individual actually wants, due to mismanaged agreement</label>
+        <label class="option"><input type="radio" name="q49" />C. Refuses to make any decision</label>
+        <label class="option"><input type="radio" name="q49" />D. Splits into competing factions</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: B</strong><br />
+        In the Abilene paradox, members privately disagree but assume others want the action, so no one objects. It reflects a failure to manage agreement, distinct from groupthink.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. Affective events theory (AET) proposes that workplace emotions are triggered by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Personality traits only</label>
+        <label class="option"><input type="radio" name="q50" />B. Daily work events that generate emotional reactions, which influence attitudes and behaviour</label>
+        <label class="option"><input type="radio" name="q50" />C. Salary level exclusively</label>
+        <label class="option"><input type="radio" name="q50" />D. The weather alone</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: B</strong><br />
+        AET links specific work "hassles and uplifts" to emotional responses that shape job satisfaction and performance over time. It highlights the role of momentary affect, not just stable traits.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Management (Paper 2) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

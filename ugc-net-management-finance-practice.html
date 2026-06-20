@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Management (Paper 2) Practice - Financial Management</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #0f766e; --primary-dark: #115e59; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #0b3c5d; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Management (Paper 2) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Financial Management | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Capital budgeting (NPV / IRR / MIRR, mutually exclusive &amp; unequal lives), cost of capital &amp; WACC, capital structure theories (MM, trade-off, pecking order), leverage (DOL / DFL / DCL), dividend policy (Walter, Gordon, MM, signaling, clientele), working capital &amp; cash management (Baumol, Miller-Orr, EOQ logic), CAPM &amp; portfolio risk, valuation (DDM, FCFF, EVA), and recent themes: SEBI BRSR/ESG disclosures, RBI rate environment, and treasury/FX risk management.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. The primary normative objective of financial management in a widely-held company is best described as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. Maximization of accounting profit in the current year</label>
+        <label class="option"><input type="radio" name="q1" />B. Maximization of shareholder wealth through market value of equity</label>
+        <label class="option"><input type="radio" name="q1" />C. Maximization of sales revenue and market share</label>
+        <label class="option"><input type="radio" name="q1" />D. Minimization of total cost irrespective of risk</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: B</strong><br />
+        Wealth maximization accounts for timing, risk, and cash flows, unlike profit maximization. Option A ignores time value and risk, which finance theory explicitly incorporates.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. A project costs ₹100 lakh and returns ₹40 lakh annually for 3 years. At a 10% cost of capital, which statement is most accurate?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. NPV is negative, so reject</label>
+        <label class="option"><input type="radio" name="q2" />B. NPV is approximately negative ₹0.5 lakh, a marginal reject</label>
+        <label class="option"><input type="radio" name="q2" />C. NPV is approximately positive ₹-0.5 lakh; reconsider with sensitivity since it is near zero</label>
+        <label class="option"><input type="radio" name="q2" />D. NPV cannot be computed without the IRR</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: C</strong><br />
+        PV of inflows = 40 × 2.4869 ≈ ₹99.48 lakh, so NPV ≈ −₹0.52 lakh — essentially break-even, warranting sensitivity analysis. Option D is wrong because NPV does not require IRR.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. When evaluating mutually exclusive projects of unequal life, the most appropriate technique is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. Simple payback period</label>
+        <label class="option"><input type="radio" name="q3" />B. Equivalent Annual Annuity (EAA) or replacement chain method</label>
+        <label class="option"><input type="radio" name="q3" />C. Accounting rate of return</label>
+        <label class="option"><input type="radio" name="q3" />D. Profitability index on undiscounted flows</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: B</strong><br />
+        Unequal lives distort direct NPV comparison, so EAA or replacement chains standardize the horizon. Payback and ARR ignore the time value of money.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. Assertion (A): IRR can give misleading rankings for mutually exclusive projects.<br />Reason (R): IRR assumes intermediate cash flows are reinvested at the IRR itself, which may be unrealistic.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q4" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q4" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q4" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: A</strong><br />
+        The IRR reinvestment assumption is a key reason it can misrank projects relative to NPV, which assumes reinvestment at the cost of capital. MIRR addresses exactly this limitation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. According to the Modigliani-Miller proposition I (without taxes), firm value is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. Maximized at 100% debt financing</label>
+        <label class="option"><input type="radio" name="q5" />B. Independent of capital structure</label>
+        <label class="option"><input type="radio" name="q5" />C. Maximized at 100% equity financing</label>
+        <label class="option"><input type="radio" name="q5" />D. Dependent only on dividend policy</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: B</strong><br />
+        Under MM (no taxes, no frictions), value depends on operating cash flows and business risk, not the debt-equity mix. With corporate taxes, the tax shield makes debt valuable up to a point.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. A firm has cost of equity 14%, after-tax cost of debt 7%, and a target weight of 40% debt. Its WACC is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. 10.5%</label>
+        <label class="option"><input type="radio" name="q6" />B. 11.2%</label>
+        <label class="option"><input type="radio" name="q6" />C. 12.6%</label>
+        <label class="option"><input type="radio" name="q6" />D. 9.8%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: B</strong><br />
+        WACC = 0.6 × 14% + 0.4 × 7% = 8.4% + 2.8% = 11.2%. Using after-tax cost of debt is correct because interest is tax-deductible.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. The relevance of dividend policy under the Walter model depends critically on the relationship between:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. Dividend payout and inflation</label>
+        <label class="option"><input type="radio" name="q7" />B. Return on investment (r) and cost of capital (k)</label>
+        <label class="option"><input type="radio" name="q7" />C. Market price and book value only</label>
+        <label class="option"><input type="radio" name="q7" />D. Debt ratio and tax rate</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: B</strong><br />
+        Walter argues a growth firm (r &gt; k) should retain fully, while a declining firm (r &lt; k) should distribute fully. The r vs k relationship drives the optimal payout.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. Which combination best captures the three core decisions of corporate finance?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Marketing, production, and HR decisions</label>
+        <label class="option"><input type="radio" name="q8" />B. Investment, financing, and dividend decisions</label>
+        <label class="option"><input type="radio" name="q8" />C. Pricing, costing, and budgeting decisions</label>
+        <label class="option"><input type="radio" name="q8" />D. Audit, taxation, and compliance decisions</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: B</strong><br />
+        Investment (capital budgeting), financing (capital structure), and dividend (distribution) are the classic trio. Working capital management is often added as a fourth area.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. Operating leverage is high when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. Fixed operating costs form a large proportion of total costs</label>
+        <label class="option"><input type="radio" name="q9" />B. Variable costs dominate the cost structure</label>
+        <label class="option"><input type="radio" name="q9" />C. The firm uses no debt</label>
+        <label class="option"><input type="radio" name="q9" />D. Interest costs are very high</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: A</strong><br />
+        High fixed operating costs amplify the effect of sales changes on EBIT, raising operating leverage. Option D refers to financial leverage, which concerns interest, not operating costs.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. A bond's price falls when market interest rates rise primarily because:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. The coupon increases automatically</label>
+        <label class="option"><input type="radio" name="q10" />B. Fixed coupons become less attractive versus new higher-yielding bonds</label>
+        <label class="option"><input type="radio" name="q10" />C. The face value is revised downward</label>
+        <label class="option"><input type="radio" name="q10" />D. Credit rating always deteriorates</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: B</strong><br />
+        Existing fixed-coupon bonds must reprice downward so their yield matches higher market rates. This inverse price-yield relationship is fundamental to bond valuation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. Duration of a bond measures:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. The time to maturity only</label>
+        <label class="option"><input type="radio" name="q11" />B. Sensitivity of bond price to interest rate changes</label>
+        <label class="option"><input type="radio" name="q11" />C. The credit spread over the risk-free rate</label>
+        <label class="option"><input type="radio" name="q11" />D. The coupon reinvestment rate</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: B</strong><br />
+        Duration is a weighted-average measure of cash flow timing and approximates price sensitivity to yield changes. Longer duration implies greater interest-rate risk.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. In CAPM, the beta of a security represents:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. Total risk of the security</label>
+        <label class="option"><input type="radio" name="q12" />B. Unsystematic (diversifiable) risk</label>
+        <label class="option"><input type="radio" name="q12" />C. Systematic (non-diversifiable) risk relative to the market</label>
+        <label class="option"><input type="radio" name="q12" />D. The risk-free rate of return</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: C</strong><br />
+        Beta captures sensitivity to market movements, i.e., systematic risk that cannot be diversified away. Unsystematic risk is eliminated through diversification and is not priced.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. A stock has beta 1.2, risk-free rate 6%, and expected market return 12%. Its CAPM required return is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. 12.0%</label>
+        <label class="option"><input type="radio" name="q13" />B. 13.2%</label>
+        <label class="option"><input type="radio" name="q13" />C. 14.4%</label>
+        <label class="option"><input type="radio" name="q13" />D. 18.0%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: B</strong><br />
+        Required return = 6% + 1.2 × (12% − 6%) = 6% + 7.2% = 13.2%. The equity risk premium of 6% is scaled by beta of 1.2.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. Match the following ratios with what they primarily assess:<br />List I: (P) Current ratio, (Q) Debt-equity ratio, (R) Interest coverage, (S) Inventory turnover<br />List II: (1) Solvency/leverage, (2) Short-term liquidity, (3) Operating efficiency, (4) Ability to service interest</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. P-2, Q-1, R-4, S-3</label>
+        <label class="option"><input type="radio" name="q14" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q14" />C. P-2, Q-4, R-1, S-3</label>
+        <label class="option"><input type="radio" name="q14" />D. P-3, Q-1, R-4, S-2</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: A</strong><br />
+        Current ratio = liquidity, debt-equity = leverage, interest coverage = interest-servicing ability, inventory turnover = efficiency. Option C wrongly maps interest coverage to leverage.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. The DuPont analysis decomposes Return on Equity into:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. Net margin × asset turnover × equity multiplier</label>
+        <label class="option"><input type="radio" name="q15" />B. Gross margin × tax rate × dividend payout</label>
+        <label class="option"><input type="radio" name="q15" />C. Current ratio × quick ratio × cash ratio</label>
+        <label class="option"><input type="radio" name="q15" />D. EPS × P/E × payout ratio</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: A</strong><br />
+        DuPont splits ROE into profitability, efficiency, and leverage components. This isolates whether ROE is driven by margins, asset use, or financial leverage.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. Economic Value Added (EVA) is positive when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. Net profit is positive</label>
+        <label class="option"><input type="radio" name="q16" />B. NOPAT exceeds the capital charge (WACC × capital employed)</label>
+        <label class="option"><input type="radio" name="q16" />C. Sales growth exceeds inflation</label>
+        <label class="option"><input type="radio" name="q16" />D. Dividend payout exceeds 50%</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: B</strong><br />
+        EVA = NOPAT − (WACC × capital employed); it is positive only when returns exceed the full cost of capital. Accounting profit can be positive while EVA is negative.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. The operating cycle of a firm is best reduced by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. Increasing inventory holding period</label>
+        <label class="option"><input type="radio" name="q17" />B. Speeding up receivables collection and inventory turnover</label>
+        <label class="option"><input type="radio" name="q17" />C. Extending credit period to all customers</label>
+        <label class="option"><input type="radio" name="q17" />D. Delaying supplier payments indefinitely regardless of relationships</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: B</strong><br />
+        Faster collections and inventory turnover shorten the cash conversion cycle. Option D may help cash flow but harms supplier relationships and is not a sustainable operating-cycle lever.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. Under the Baumol model of cash management, the optimal cash balance increases when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. The interest rate (opportunity cost) rises</label>
+        <label class="option"><input type="radio" name="q18" />B. Transaction cost per conversion rises</label>
+        <label class="option"><input type="radio" name="q18" />C. Total cash requirement falls</label>
+        <label class="option"><input type="radio" name="q18" />D. Cash flows become perfectly predictable at zero</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: B</strong><br />
+        Baumol's optimal cash = √(2 × demand × transaction cost / interest rate); higher transaction cost raises it, while higher interest rate lowers it. The model mirrors EOQ logic.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. Assertion (A): A higher dividend payout does not always increase shareholder value.<br />Reason (R): If the firm has positive-NPV projects, retaining earnings can create more value than distributing them.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q19" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q19" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q19" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: A</strong><br />
+        When internal projects earn above the cost of capital, retention creates more value than payout. The reason correctly explains why high payout is not automatically value-enhancing.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. The trade-off theory of capital structure suggests an optimal debt level where:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. Debt is zero to avoid all risk</label>
+        <label class="option"><input type="radio" name="q20" />B. Marginal tax-shield benefit equals marginal financial-distress cost</label>
+        <label class="option"><input type="radio" name="q20" />C. Debt equals equity exactly in all firms</label>
+        <label class="option"><input type="radio" name="q20" />D. The firm uses only retained earnings</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: B</strong><br />
+        Trade-off theory balances the tax advantage of debt against rising bankruptcy/distress costs. The optimum is where these marginal effects offset.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. The pecking order theory predicts that firms prefer to finance in the order:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. New equity → debt → retained earnings</label>
+        <label class="option"><input type="radio" name="q21" />B. Retained earnings → debt → new equity</label>
+        <label class="option"><input type="radio" name="q21" />C. Debt → new equity → retained earnings</label>
+        <label class="option"><input type="radio" name="q21" />D. New equity → retained earnings → debt</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: B</strong><br />
+        Due to information asymmetry, firms prefer internal funds first, then debt, and equity as a last resort. Equity issuance can signal overvaluation to the market.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. A firm's degree of combined leverage (DCL) is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. DOL + DFL</label>
+        <label class="option"><input type="radio" name="q22" />B. DOL × DFL</label>
+        <label class="option"><input type="radio" name="q22" />C. DOL ÷ DFL</label>
+        <label class="option"><input type="radio" name="q22" />D. DFL − DOL</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: B</strong><br />
+        DCL = DOL × DFL, capturing the combined sensitivity of EPS to a change in sales. It measures total firm risk from both fixed operating and fixed financial costs.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. Which instrument is most appropriate to hedge against a future rise in interest rates on a planned borrowing?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. Buying a forward rate agreement (FRA) that pays when rates rise</label>
+        <label class="option"><input type="radio" name="q23" />B. Selling equity call options</label>
+        <label class="option"><input type="radio" name="q23" />C. Buying a commodity future</label>
+        <label class="option"><input type="radio" name="q23" />D. Purchasing foreign currency spot</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: A</strong><br />
+        An FRA (or interest-rate cap) locks in or compensates for rising borrowing rates. The other instruments hedge unrelated exposures (equity, commodity, FX).</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. The value of a call option increases, other things equal, when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. The volatility of the underlying decreases</label>
+        <label class="option"><input type="radio" name="q24" />B. The volatility of the underlying increases</label>
+        <label class="option"><input type="radio" name="q24" />C. Time to expiry shortens</label>
+        <label class="option"><input type="radio" name="q24" />D. The risk-free rate falls sharply</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: B</strong><br />
+        Higher volatility raises the probability of large favorable moves, increasing option value. Longer time and higher risk-free rates also raise call value, contrary to options C and D.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. The Miller-Orr model of cash management is most suitable when cash flows are:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. Perfectly predictable and steady</label>
+        <label class="option"><input type="radio" name="q25" />B. Uncertain and fluctuating</label>
+        <label class="option"><input type="radio" name="q25" />C. Always zero</label>
+        <label class="option"><input type="radio" name="q25" />D. Negative throughout the year</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: B</strong><br />
+        Miller-Orr sets upper/lower control limits for stochastic cash flows, unlike Baumol which assumes steady demand. It triggers buy/sell of securities at the bounds.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. In capital rationing, when funds are limited and projects are divisible, the best selection rule is to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. Choose the single project with the highest NPV</label>
+        <label class="option"><input type="radio" name="q26" />B. Rank projects by profitability index and select until the budget is exhausted</label>
+        <label class="option"><input type="radio" name="q26" />C. Choose the project with the shortest payback</label>
+        <label class="option"><input type="radio" name="q26" />D. Select projects with the lowest initial outlay first</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: B</strong><br />
+        With divisible projects and a hard budget, ranking by PI (NPV per rupee invested) maximizes total NPV. Picking only the largest single NPV ignores capital efficiency.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. Securitization primarily allows an originator to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. Convert illiquid receivables into tradable securities and free up capital</label>
+        <label class="option"><input type="radio" name="q27" />B. Avoid all credit risk permanently</label>
+        <label class="option"><input type="radio" name="q27" />C. Eliminate the need for credit rating</label>
+        <label class="option"><input type="radio" name="q27" />D. Increase the duration of all liabilities</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: A</strong><br />
+        Securitization pools cash-flow-generating assets and issues securities backed by them, improving liquidity and capital efficiency. It transfers but does not magically erase all risk.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. The marginal cost of capital schedule tends to rise as the firm raises more capital because:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Cheaper internal funds get exhausted and costlier external sources are tapped</label>
+        <label class="option"><input type="radio" name="q28" />B. The tax rate falls with more financing</label>
+        <label class="option"><input type="radio" name="q28" />C. Beta always falls with size</label>
+        <label class="option"><input type="radio" name="q28" />D. Dividend payout automatically increases</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: A</strong><br />
+        Retained earnings and low-cost debt are limited; beyond a point firms issue costlier equity or higher-yield debt. This produces breakpoints and a rising MCC schedule.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. Match the following sources with their typical character:<br />List I: (P) Commercial paper, (Q) Debentures, (R) Equity shares, (S) Retained earnings<br />List II: (1) Long-term ownership capital, (2) Short-term unsecured money-market instrument, (3) Internal accruals, (4) Long-term borrowed capital</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. P-2, Q-4, R-1, S-3</label>
+        <label class="option"><input type="radio" name="q29" />B. P-4, Q-2, R-1, S-3</label>
+        <label class="option"><input type="radio" name="q29" />C. P-2, Q-1, R-4, S-3</label>
+        <label class="option"><input type="radio" name="q29" />D. P-1, Q-4, R-2, S-3</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: A</strong><br />
+        Commercial paper is short-term unsecured, debentures are long-term debt, equity is ownership capital, and retained earnings are internal accruals. Option B wrongly swaps CP and debentures.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. In 2024–2026, a major reason Indian corporates increased focus on treasury and FX hedging is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. Complete elimination of currency volatility</label>
+        <label class="option"><input type="radio" name="q30" />B. Heightened global rate and currency volatility raising the cost of unhedged exposures</label>
+        <label class="option"><input type="radio" name="q30" />C. A regulatory ban on all derivatives</label>
+        <label class="option"><input type="radio" name="q30" />D. The removal of interest rate risk from balance sheets</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: B</strong><br />
+        Volatile global rates and exchange rates increased the value of disciplined hedging and treasury visibility. Option A and D wrongly imply volatility/risk can be eliminated outright.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. The signaling theory of dividends suggests a dividend increase is often interpreted as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. A signal of management's confidence in sustainable future earnings</label>
+        <label class="option"><input type="radio" name="q31" />B. A guarantee of share price decline</label>
+        <label class="option"><input type="radio" name="q31" />C. Evidence of imminent bankruptcy</label>
+        <label class="option"><input type="radio" name="q31" />D. A mandatory regulatory action</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: A</strong><br />
+        Because managers are reluctant to cut dividends, an increase signals confidence in future cash flows. This is why dividend changes often move share prices.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. A firm with EBIT of ₹50 lakh, interest of ₹10 lakh, and a 25% tax rate has an interest coverage ratio of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. 3.0 times</label>
+        <label class="option"><input type="radio" name="q32" />B. 4.0 times</label>
+        <label class="option"><input type="radio" name="q32" />C. 5.0 times</label>
+        <label class="option"><input type="radio" name="q32" />D. 6.0 times</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: C</strong><br />
+        Interest coverage = EBIT / Interest = 50 / 10 = 5.0 times. Tax is irrelevant because interest is paid before tax.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. Behavioral finance explains that the disposition effect leads investors to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Sell winners too early and hold losers too long</label>
+        <label class="option"><input type="radio" name="q33" />B. Always act perfectly rationally</label>
+        <label class="option"><input type="radio" name="q33" />C. Ignore all past prices</label>
+        <label class="option"><input type="radio" name="q33" />D. Diversify optimally at all times</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: A</strong><br />
+        The disposition effect reflects loss aversion: investors realize gains quickly but avoid realizing losses. This is a documented departure from rational behavior.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. The semi-strong form of the Efficient Market Hypothesis implies that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. Only insiders can earn abnormal returns using private information</label>
+        <label class="option"><input type="radio" name="q34" />B. Prices reflect all publicly available information</label>
+        <label class="option"><input type="radio" name="q34" />C. Technical analysis always yields abnormal profits</label>
+        <label class="option"><input type="radio" name="q34" />D. Prices reflect only past price data</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: B</strong><br />
+        Semi-strong efficiency means public information is already in prices, so fundamental analysis cannot consistently beat the market. Option D describes the weak form.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. Assertion (A): Two assets with the same expected return but low correlation reduce portfolio risk when combined.<br />Reason (R): Diversification benefit increases as the correlation between assets decreases.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q35" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q35" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q35" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: A</strong><br />
+        Lower correlation means returns offset each other, reducing portfolio variance. The reason precisely states the mechanism of diversification benefit.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. The primary purpose of a sinking fund provision in a bond is to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. Increase the coupon over time</label>
+        <label class="option"><input type="radio" name="q36" />B. Set aside funds periodically to repay principal and reduce default risk</label>
+        <label class="option"><input type="radio" name="q36" />C. Convert the bond into equity automatically</label>
+        <label class="option"><input type="radio" name="q36" />D. Eliminate interest rate risk for the investor</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: B</strong><br />
+        A sinking fund requires periodic repayment provisions, lowering refinancing and default risk at maturity. It does not convert the bond or remove interest-rate risk.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. A leveraged buyout (LBO) typically uses:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. Mostly equity with minimal debt</label>
+        <label class="option"><input type="radio" name="q37" />B. A high proportion of debt secured against the target's assets/cash flows</label>
+        <label class="option"><input type="radio" name="q37" />C. Only government grants</label>
+        <label class="option"><input type="radio" name="q37" />D. Exclusively retained earnings of the acquirer</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: B</strong><br />
+        LBOs finance acquisitions largely with debt, relying on the target's cash flows to service it. High leverage amplifies returns but also financial risk.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. The agency cost of equity arises primarily from:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. Conflicts between managers and shareholders over the use of free cash flow</label>
+        <label class="option"><input type="radio" name="q38" />B. The tax deductibility of interest</label>
+        <label class="option"><input type="radio" name="q38" />C. The risk-free rate</label>
+        <label class="option"><input type="radio" name="q38" />D. Inflation indexing of wages</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: A</strong><br />
+        Managers may pursue empire-building or perks rather than maximizing shareholder value, creating agency costs. Debt can discipline this by committing free cash flow to interest.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. In project appraisal, a sensitivity analysis primarily helps to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. Identify which input variables most affect the project's NPV</label>
+        <label class="option"><input type="radio" name="q39" />B. Guarantee the project will succeed</label>
+        <label class="option"><input type="radio" name="q39" />C. Replace the need for a discount rate</label>
+        <label class="option"><input type="radio" name="q39" />D. Eliminate all project risk</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: A</strong><br />
+        Sensitivity analysis varies one input at a time to reveal critical value drivers and risk exposure. It informs but does not remove risk.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. The clientele effect in dividend policy suggests that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Firms attract investors whose preferences match the firm's payout policy</label>
+        <label class="option"><input type="radio" name="q40" />B. All investors prefer zero dividends</label>
+        <label class="option"><input type="radio" name="q40" />C. Dividends are irrelevant to every investor</label>
+        <label class="option"><input type="radio" name="q40" />D. Only institutional investors hold dividend-paying stocks</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: A</strong><br />
+        Tax and income preferences cause investors to self-select into firms with matching payout policies. Abrupt policy changes can disturb the existing clientele.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. A firm's free cash flow to firm (FCFF) is best defined as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. Net profit after dividends</label>
+        <label class="option"><input type="radio" name="q41" />B. Cash flow available to all capital providers after operating needs and reinvestment</label>
+        <label class="option"><input type="radio" name="q41" />C. Sales minus cost of goods sold</label>
+        <label class="option"><input type="radio" name="q41" />D. EBIT plus interest expense</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: B</strong><br />
+        FCFF = cash flow to both debt and equity holders after taxes, working capital, and capex. It is discounted at WACC in enterprise valuation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. Window dressing of financial statements refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. Genuine improvement in operating efficiency</label>
+        <label class="option"><input type="radio" name="q42" />B. Manipulating statements to present a more favorable position than reality</label>
+        <label class="option"><input type="radio" name="q42" />C. Mandatory disclosure of segment data</label>
+        <label class="option"><input type="radio" name="q42" />D. Auditing by an independent firm</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: B</strong><br />
+        Window dressing presents an artificially healthy picture, often near reporting dates. It distorts ratio analysis and misleads stakeholders.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. The certainty equivalent approach to risky cash flows adjusts for risk by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Raising the discount rate only</label>
+        <label class="option"><input type="radio" name="q43" />B. Converting risky cash flows into their risk-free equivalents before discounting</label>
+        <label class="option"><input type="radio" name="q43" />C. Ignoring the time value of money</label>
+        <label class="option"><input type="radio" name="q43" />D. Using the payback period</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: B</strong><br />
+        Certainty equivalents scale down risky flows to a certain amount, then discount at the risk-free rate. This separates risk adjustment from time-value adjustment.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. SEBI's framework for listed companies in recent years has increasingly emphasized:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. Reduced disclosure to protect promoters</label>
+        <label class="option"><input type="radio" name="q44" />B. Enhanced ESG/BRSR disclosures and stronger corporate governance norms</label>
+        <label class="option"><input type="radio" name="q44" />C. Abolition of independent directors</label>
+        <label class="option"><input type="radio" name="q44" />D. Elimination of related-party transaction scrutiny</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: B</strong><br />
+        SEBI has expanded Business Responsibility and Sustainability Reporting (BRSR) and tightened governance and related-party rules. The trend is toward more transparency, not less.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. The cost of retained earnings is generally:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Zero because no cash is paid out</label>
+        <label class="option"><input type="radio" name="q45" />B. Equal to the cost of equity, less any flotation cost saving</label>
+        <label class="option"><input type="radio" name="q45" />C. Always lower than the cost of debt</label>
+        <label class="option"><input type="radio" name="q45" />D. Equal to the risk-free rate</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: B</strong><br />
+        Retained earnings carry an opportunity cost equal to shareholders' required return, slightly below external equity because flotation costs are avoided. It is not free.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. A negative working capital can be sustainable for firms that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Have slow inventory and long receivable cycles</label>
+        <label class="option"><input type="radio" name="q46" />B. Collect cash quickly from customers while paying suppliers later (e.g., large retailers)</label>
+        <label class="option"><input type="radio" name="q46" />C. Carry only fixed assets</label>
+        <label class="option"><input type="radio" name="q46" />D. Have no suppliers at all</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: B</strong><br />
+        Fast cash conversion plus supplier credit lets some retailers/e-commerce firms run on negative working capital profitably. The float effectively finances operations.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. The replacement of a fixed asset before the end of its physical life is justified financially when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. The incremental NPV of replacement is positive</label>
+        <label class="option"><input type="radio" name="q47" />B. The old asset still functions at all</label>
+        <label class="option"><input type="radio" name="q47" />C. The new asset is simply newer</label>
+        <label class="option"><input type="radio" name="q47" />D. Depreciation has fully ended</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: A</strong><br />
+        Replacement is justified when incremental cash flows (savings, salvage, capex) produce positive NPV. Mere age or functionality is not a financial criterion.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. Match the following with the correct valuation approach:<br />List I: (P) Dividend discount model, (Q) FCFF model, (R) Relative valuation, (S) Asset-based valuation<br />List II: (1) Enterprise value via WACC, (2) Net asset/replacement value, (3) Present value of expected dividends, (4) Multiples like P/E and EV/EBITDA</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. P-3, Q-1, R-4, S-2</label>
+        <label class="option"><input type="radio" name="q48" />B. P-1, Q-3, R-2, S-4</label>
+        <label class="option"><input type="radio" name="q48" />C. P-3, Q-4, R-1, S-2</label>
+        <label class="option"><input type="radio" name="q48" />D. P-2, Q-1, R-4, S-3</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: A</strong><br />
+        DDM uses dividends, FCFF gives enterprise value via WACC, relative valuation uses multiples, and asset-based uses net asset value. Option C wrongly swaps FCFF and relative valuation.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. A firm increases financial leverage. Holding business risk constant, the equity beta will:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. Decrease because debt is cheaper</label>
+        <label class="option"><input type="radio" name="q49" />B. Increase because financial risk borne by equity holders rises</label>
+        <label class="option"><input type="radio" name="q49" />C. Remain unchanged always</label>
+        <label class="option"><input type="radio" name="q49" />D. Become zero</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: B</strong><br />
+        Per the Hamada relationship, higher leverage raises levered (equity) beta because shareholders bear additional financial risk. Asset beta stays constant if business risk is unchanged.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. The main advantage of NPV over IRR as a capital budgeting criterion is that NPV:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Is always easier to communicate as a percentage</label>
+        <label class="option"><input type="radio" name="q50" />B. Directly measures value added in absolute terms and assumes reinvestment at the cost of capital</label>
+        <label class="option"><input type="radio" name="q50" />C. Ignores the time value of money</label>
+        <label class="option"><input type="radio" name="q50" />D. Never gives conflicting signals with payback</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: B</strong><br />
+        NPV measures absolute value creation and uses a realistic reinvestment assumption, avoiding IRR's multiple-rate and ranking problems. This is why NPV is theoretically preferred.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Management (Paper 2) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>

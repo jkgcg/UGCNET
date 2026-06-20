@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGC NET Management (Paper 2) Practice - Strategic Management</title>
+  <style>
+    :root {
+      --bg: #f4f7fb; --card: #ffffff; --text: #1f2937; --muted: #6b7280;
+      --primary: #b45309; --primary-dark: #92400e; --border: #dbe4ee;
+      --ok-bg: #ecfdf5; --ok-border: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #fdf3e7 0%, var(--bg) 30%, #f9fbff 100%);
+      color: var(--text); line-height: 1.45; }
+    .container { max-width: 980px; margin: 28px auto; padding: 0 16px 28px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(15,23,42,0.05); }
+    h1 { margin: 0 0 6px; font-size: 1.3rem; color: #7c2d12; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .question-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    .q-title { margin: 0 0 12px; font-weight: 600; font-size: 1rem; }
+    .options { display: grid; gap: 8px; margin-bottom: 12px; }
+    label.option { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #e5edf6;
+      border-radius: 8px; padding: 10px; cursor: pointer; }
+    label.option:hover { background: #f8fbff; }
+    .answer-box { display: none; border: 1px solid var(--ok-border); background: var(--ok-bg);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.95rem; }
+    .answer-box strong { color: #065f46; }
+    .toggle-btn { border: none; background: var(--primary); color: white; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+    .toggle-btn:hover { background: var(--primary-dark); }
+    footer { margin-top: 14px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>UGC NET Management (Paper 2) Practice Question Paper</h1>
+      <p class="sub"><strong>Unit:</strong> Strategic Management | <strong>Total Questions:</strong> 50</p>
+    </header>
+
+    <section class="question-card" style="border-left:4px solid var(--primary);">
+      <p class="q-title" style="color:var(--primary-dark);">High-Yield Topics (frequently tested)</p>
+      <p style="margin:0;font-size:0.93rem;color:#374151;">Porter's Five Forces, generic strategies &amp; value chain, RBV/VRIN &amp; core competence, dynamic capabilities, corporate strategy (Ansoff, diversification, integration), portfolio tools (BCG, GE-McKinsey), environmental analysis (PESTEL, SWOT/TOWS), strategy types (Mintzberg's emergent, blue ocean), Balanced Scorecard &amp; implementation, 7-S framework, and recent themes: ESG &amp; stakeholder strategy, platform/network effects, disruptive innovation, dynamic capabilities, and generative-AI-driven competition.</p>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">1. In Porter's Five Forces framework, the intensity of rivalry among existing competitors tends to be HIGH when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" />A. The industry is growing rapidly with few players</label>
+        <label class="option"><input type="radio" name="q1" />B. Exit barriers are high and products are weakly differentiated</label>
+        <label class="option"><input type="radio" name="q1" />C. Switching costs for customers are very high</label>
+        <label class="option"><input type="radio" name="q1" />D. There is a single dominant firm with no challengers</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a1', this)">Show Answer</button>
+      <div class="answer-box" id="a1"><strong>Correct Answer: B</strong><br />
+        High exit barriers trap firms in the industry, and weak differentiation drives price competition. Both intensify rivalry, squeezing profitability.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">2. The resource-based view (RBV) argues that sustainable competitive advantage comes from resources that are:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" />A. Common, easily imitable, and substitutable</label>
+        <label class="option"><input type="radio" name="q2" />B. Valuable, Rare, Inimitable, and Non-substitutable (VRIN)</label>
+        <label class="option"><input type="radio" name="q2" />C. Owned only by the government</label>
+        <label class="option"><input type="radio" name="q2" />D. Purely financial in nature</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a2', this)">Show Answer</button>
+      <div class="answer-box" id="a2"><strong>Correct Answer: B</strong><br />
+        RBV's VRIN/VRIO criteria identify resources that generate durable advantage. Imitable or substitutable resources yield only temporary advantage.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">3. Porter's generic strategies are cost leadership, differentiation, and:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" />A. Diversification</label>
+        <label class="option"><input type="radio" name="q3" />B. Focus (niche)</label>
+        <label class="option"><input type="radio" name="q3" />C. Vertical integration</label>
+        <label class="option"><input type="radio" name="q3" />D. Outsourcing</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a3', this)">Show Answer</button>
+      <div class="answer-box" id="a3"><strong>Correct Answer: B</strong><br />
+        The third generic strategy is focus, targeting a narrow segment via either cost or differentiation. Being "stuck in the middle" risks competing on none effectively.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">4. In the BCG growth-share matrix, a business with high market share in a low-growth market is a:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" />A. Star</label>
+        <label class="option"><input type="radio" name="q4" />B. Question mark</label>
+        <label class="option"><input type="radio" name="q4" />C. Cash cow</label>
+        <label class="option"><input type="radio" name="q4" />D. Dog</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a4', this)">Show Answer</button>
+      <div class="answer-box" id="a4"><strong>Correct Answer: C</strong><br />
+        Cash cows have high share in mature, low-growth markets and generate surplus cash. That cash is typically used to fund stars and promising question marks.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">5. Assertion (A): A firm can pursue both low cost and differentiation simultaneously in some contexts.<br />Reason (R): Process innovation and economies of scale can lower costs while quality and brand build differentiation.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q5" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q5" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q5" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a5', this)">Show Answer</button>
+      <div class="answer-box" id="a5"><strong>Correct Answer: A</strong><br />
+        Firms like Toyota historically combined efficiency with quality, supporting a hybrid strategy. The reason correctly explains how cost and differentiation can coexist.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">6. The "blue ocean strategy" emphasizes:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q6" />A. Beating rivals in existing, crowded markets</label>
+        <label class="option"><input type="radio" name="q6" />B. Creating uncontested new market space and making competition irrelevant</label>
+        <label class="option"><input type="radio" name="q6" />C. Pure cost-cutting in commoditized markets</label>
+        <label class="option"><input type="radio" name="q6" />D. Acquiring all competitors</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a6', this)">Show Answer</button>
+      <div class="answer-box" id="a6"><strong>Correct Answer: B</strong><br />
+        Blue ocean (Kim &amp; Mauborgne) uses value innovation to open new demand rather than fight in "red oceans." The Eliminate-Reduce-Raise-Create grid is a core tool.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">7. A PESTEL analysis is primarily used to assess:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q7" />A. Internal financial ratios</label>
+        <label class="option"><input type="radio" name="q7" />B. The macro-environment (political, economic, social, technological, environmental, legal)</label>
+        <label class="option"><input type="radio" name="q7" />C. Employee satisfaction only</label>
+        <label class="option"><input type="radio" name="q7" />D. Product line profitability</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a7', this)">Show Answer</button>
+      <div class="answer-box" id="a7"><strong>Correct Answer: B</strong><br />
+        PESTEL scans broad external forces shaping opportunities and threats. It complements industry-level (Five Forces) and internal (RBV) analysis.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">8. Vertical integration backward means a firm:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q8" />A. Acquires its distributors or retailers</label>
+        <label class="option"><input type="radio" name="q8" />B. Acquires its suppliers or moves toward sources of raw materials</label>
+        <label class="option"><input type="radio" name="q8" />C. Enters an unrelated industry</label>
+        <label class="option"><input type="radio" name="q8" />D. Sells off its production units</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a8', this)">Show Answer</button>
+      <div class="answer-box" id="a8"><strong>Correct Answer: B</strong><br />
+        Backward integration moves toward inputs/suppliers; forward integration moves toward customers/distribution. It can secure supply and capture margin but adds capital and complexity.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">9. Core competence, per Prahalad and Hamel, is best described as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q9" />A. Any activity a firm performs</label>
+        <label class="option"><input type="radio" name="q9" />B. A collective learning/skill bundle that provides access to many markets and is hard to imitate</label>
+        <label class="option"><input type="radio" name="q9" />C. The firm's largest department</label>
+        <label class="option"><input type="radio" name="q9" />D. The cheapest product line</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a9', this)">Show Answer</button>
+      <div class="answer-box" id="a9"><strong>Correct Answer: B</strong><br />
+        Core competencies underlie multiple products and are difficult for rivals to copy (e.g., Honda's engine expertise). They are the roots of competitiveness.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">10. Match the strategy scholars/tools with their contribution:<br />List I: (P) Michael Porter, (Q) Henry Mintzberg, (R) Ansoff, (S) Hamel &amp; Prahalad<br />List II: (1) Product-market growth matrix, (2) Five Forces and generic strategies, (3) Emergent strategy and 5 Ps, (4) Core competence</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q10" />A. P-2, Q-3, R-1, S-4</label>
+        <label class="option"><input type="radio" name="q10" />B. P-1, Q-2, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q10" />C. P-2, Q-1, R-3, S-4</label>
+        <label class="option"><input type="radio" name="q10" />D. P-4, Q-3, R-1, S-2</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a10', this)">Show Answer</button>
+      <div class="answer-box" id="a10"><strong>Correct Answer: A</strong><br />
+        Porter = Five Forces, Mintzberg = emergent strategy/5 Ps, Ansoff = growth matrix, Hamel &amp; Prahalad = core competence. Option C wrongly swaps Mintzberg and Ansoff.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">11. In Ansoff's matrix, launching existing products into new markets is termed:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q11" />A. Market penetration</label>
+        <label class="option"><input type="radio" name="q11" />B. Market development</label>
+        <label class="option"><input type="radio" name="q11" />C. Product development</label>
+        <label class="option"><input type="radio" name="q11" />D. Diversification</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a11', this)">Show Answer</button>
+      <div class="answer-box" id="a11"><strong>Correct Answer: B</strong><br />
+        Existing products + new markets = market development. Diversification involves both new products and new markets, carrying the highest risk.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">12. Mintzberg argued that realized strategy often differs from intended strategy because:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q12" />A. Plans are always executed exactly</label>
+        <label class="option"><input type="radio" name="q12" />B. Some deliberate strategy is unrealized, and emergent strategy arises from actions over time</label>
+        <label class="option"><input type="radio" name="q12" />C. Strategy is irrelevant to outcomes</label>
+        <label class="option"><input type="radio" name="q12" />D. Only top managers determine outcomes</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a12', this)">Show Answer</button>
+      <div class="answer-box" id="a12"><strong>Correct Answer: B</strong><br />
+        Realized strategy = deliberate (intended and achieved) + emergent (unplanned but adopted). This reframes strategy as both planned and adaptive.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">13. The "dynamic capabilities" view (Teece) extends RBV by emphasizing the firm's ability to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q13" />A. Hold resources static forever</label>
+        <label class="option"><input type="radio" name="q13" />B. Sense, seize, and reconfigure resources to address changing environments</label>
+        <label class="option"><input type="radio" name="q13" />C. Avoid all change</label>
+        <label class="option"><input type="radio" name="q13" />D. Focus only on cost reduction</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a13', this)">Show Answer</button>
+      <div class="answer-box" id="a13"><strong>Correct Answer: B</strong><br />
+        Dynamic capabilities are about renewing competencies to match turbulent markets (sensing, seizing, transforming). This addresses RBV's relative neglect of change.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">14. A SWOT analysis converts to actionable strategy most effectively when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q14" />A. It simply lists items without linkage</label>
+        <label class="option"><input type="radio" name="q14" />B. Strengths/weaknesses are matched against opportunities/threats (e.g., TOWS matrix)</label>
+        <label class="option"><input type="radio" name="q14" />C. Only strengths are considered</label>
+        <label class="option"><input type="radio" name="q14" />D. It ignores the external environment</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a14', this)">Show Answer</button>
+      <div class="answer-box" id="a14"><strong>Correct Answer: B</strong><br />
+        The TOWS matrix pairs internal and external factors to generate SO, ST, WO, WT strategies. A bare list adds little without these strategic linkages.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">15. Related diversification is generally preferred over unrelated diversification because it can:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q15" />A. Exploit synergies and shared competencies across businesses</label>
+        <label class="option"><input type="radio" name="q15" />B. Always guarantee higher returns</label>
+        <label class="option"><input type="radio" name="q15" />C. Eliminate all risk</label>
+        <label class="option"><input type="radio" name="q15" />D. Avoid the need for any strategy</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a15', this)">Show Answer</button>
+      <div class="answer-box" id="a15"><strong>Correct Answer: A</strong><br />
+        Related diversification leverages shared resources, brands, or technology for synergy. Unrelated diversification mainly offers financial/risk-spreading benefits and risks diworsification.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">16. The value chain (Porter) distinguishes primary activities from support activities. Which is a SUPPORT activity?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q16" />A. Inbound logistics</label>
+        <label class="option"><input type="radio" name="q16" />B. Operations</label>
+        <label class="option"><input type="radio" name="q16" />C. Technology development</label>
+        <label class="option"><input type="radio" name="q16" />D. Marketing and sales</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a16', this)">Show Answer</button>
+      <div class="answer-box" id="a16"><strong>Correct Answer: C</strong><br />
+        Support activities include firm infrastructure, HRM, technology development, and procurement. The others listed are primary activities that directly create and deliver value.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">17. A strategic alliance differs from a merger in that an alliance:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q17" />A. Always involves full ownership transfer</label>
+        <label class="option"><input type="radio" name="q17" />B. Allows cooperation while partners remain independent entities</label>
+        <label class="option"><input type="radio" name="q17" />C. Requires dissolving both firms</label>
+        <label class="option"><input type="radio" name="q17" />D. Is identical to an acquisition</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a17', this)">Show Answer</button>
+      <div class="answer-box" id="a17"><strong>Correct Answer: B</strong><br />
+        Alliances enable resource sharing and access without losing independence, offering flexibility. Mergers/acquisitions combine ownership and control.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">18. The GE-McKinsey nine-cell matrix assesses business units on:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q18" />A. Market growth and market share only</label>
+        <label class="option"><input type="radio" name="q18" />B. Industry attractiveness and business unit competitive strength</label>
+        <label class="option"><input type="radio" name="q18" />C. Profit and dividend payout</label>
+        <label class="option"><input type="radio" name="q18" />D. Employee count and asset size</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a18', this)">Show Answer</button>
+      <div class="answer-box" id="a18"><strong>Correct Answer: B</strong><br />
+        The GE matrix uses multi-factor measures of industry attractiveness and competitive strength, richer than BCG's two single variables. Cells guide invest/hold/harvest decisions.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">19. Assertion (A): First-mover advantage is not always sustainable.<br />Reason (R): Fast followers can learn from pioneers' mistakes and imitate at lower cost.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q19" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q19" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q19" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q19" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a19', this)">Show Answer</button>
+      <div class="answer-box" id="a19"><strong>Correct Answer: A</strong><br />
+        First movers face uncertainty and high costs; fast followers exploit their learnings, eroding the advantage. The reason directly explains the lack of sustainability.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">20. Balanced Scorecard (Kaplan &amp; Norton) measures performance across four perspectives: financial, customer, internal process, and:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q20" />A. Learning and growth</label>
+        <label class="option"><input type="radio" name="q20" />B. Government relations</label>
+        <label class="option"><input type="radio" name="q20" />C. Advertising spend</label>
+        <label class="option"><input type="radio" name="q20" />D. Inventory levels</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a20', this)">Show Answer</button>
+      <div class="answer-box" id="a20"><strong>Correct Answer: A</strong><br />
+        The four perspectives are financial, customer, internal business process, and learning &amp; growth. The scorecard links strategy to balanced leading and lagging measures.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">21. A "turnaround strategy" is most appropriate when a firm is:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q21" />A. Performing at its peak</label>
+        <label class="option"><input type="radio" name="q21" />B. In decline but potentially recoverable through restructuring and refocus</label>
+        <label class="option"><input type="radio" name="q21" />C. Just being founded</label>
+        <label class="option"><input type="radio" name="q21" />D. Already liquidated</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a21', this)">Show Answer</button>
+      <div class="answer-box" id="a21"><strong>Correct Answer: B</strong><br />
+        Turnaround applies to distressed-but-viable firms, using cost cutting, asset reduction, and strategic refocus. If recovery is impossible, divestment or liquidation follows.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">22. The concept of "strategic fit" refers to the alignment between:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q22" />A. The firm's strategy and its internal resources/external environment</label>
+        <label class="option"><input type="radio" name="q22" />B. The CEO's salary and tenure</label>
+        <label class="option"><input type="radio" name="q22" />C. Marketing and finance budgets only</label>
+        <label class="option"><input type="radio" name="q22" />D. Share price and dividend</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a22', this)">Show Answer</button>
+      <div class="answer-box" id="a22"><strong>Correct Answer: A</strong><br />
+        Strategic fit ensures coherence between strategy, capabilities, and the environment. Misfit leads to poor execution and weak performance.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">23. Network effects, central to platform strategy, mean that a product's value:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q23" />A. Decreases as more people use it</label>
+        <label class="option"><input type="radio" name="q23" />B. Increases as more users join, often creating winner-take-most dynamics</label>
+        <label class="option"><input type="radio" name="q23" />C. Is independent of the user base</label>
+        <label class="option"><input type="radio" name="q23" />D. Depends only on advertising</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a23', this)">Show Answer</button>
+      <div class="answer-box" id="a23"><strong>Correct Answer: B</strong><br />
+        Network effects make platforms (marketplaces, social networks) more valuable as participation grows, raising entry barriers. This underpins many digital giants' dominance.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">24. The 7-S framework (McKinsey) includes strategy, structure, systems, shared values, skills, style, and:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q24" />A. Sales</label>
+        <label class="option"><input type="radio" name="q24" />B. Staff</label>
+        <label class="option"><input type="radio" name="q24" />C. Suppliers</label>
+        <label class="option"><input type="radio" name="q24" />D. Standards</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a24', this)">Show Answer</button>
+      <div class="answer-box" id="a24"><strong>Correct Answer: B</strong><br />
+        The seventh S is staff. The model stresses that hard (strategy, structure, systems) and soft (shared values, skills, style, staff) elements must be aligned.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">25. In 2024–2026, the integration of ESG (environmental, social, governance) into corporate strategy is driven primarily by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q25" />A. A desire to reduce all disclosure</label>
+        <label class="option"><input type="radio" name="q25" />B. Investor pressure, regulation, and stakeholder expectations for sustainable value creation</label>
+        <label class="option"><input type="radio" name="q25" />C. The elimination of profit motives entirely</label>
+        <label class="option"><input type="radio" name="q25" />D. Reduced importance of risk management</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a25', this)">Show Answer</button>
+      <div class="answer-box" id="a25"><strong>Correct Answer: B</strong><br />
+        ESG is increasingly material to capital access, reputation, and long-term risk, making it strategic rather than peripheral. Regulators and investors now demand credible ESG performance.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">26. A "stuck in the middle" firm, per Porter, is one that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q26" />A. Successfully combines all strategies</label>
+        <label class="option"><input type="radio" name="q26" />B. Fails to achieve either cost leadership or meaningful differentiation</label>
+        <label class="option"><input type="radio" name="q26" />C. Dominates a niche perfectly</label>
+        <label class="option"><input type="radio" name="q26" />D. Has the lowest cost in the industry</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a26', this)">Show Answer</button>
+      <div class="answer-box" id="a26"><strong>Correct Answer: B</strong><br />
+        Such firms achieve neither clear cost advantage nor distinctive value, often earning below-average returns. Porter warned this position is competitively weak.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">27. Scenario planning is most valuable as a strategic tool because it:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q27" />A. Predicts the future with certainty</label>
+        <label class="option"><input type="radio" name="q27" />B. Prepares the organization for multiple plausible futures and reduces blind spots</label>
+        <label class="option"><input type="radio" name="q27" />C. Eliminates the need for any strategy</label>
+        <label class="option"><input type="radio" name="q27" />D. Focuses only on the most likely single outcome</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a27', this)">Show Answer</button>
+      <div class="answer-box" id="a27"><strong>Correct Answer: B</strong><br />
+        Scenario planning builds resilience by rehearsing responses to several divergent futures, not by forecasting one. It improves strategic flexibility under uncertainty.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">28. The experience curve concept suggests that unit costs fall as:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q28" />A. Cumulative production volume increases</label>
+        <label class="option"><input type="radio" name="q28" />B. The number of competitors increases</label>
+        <label class="option"><input type="radio" name="q28" />C. Advertising spend rises</label>
+        <label class="option"><input type="radio" name="q28" />D. Product prices increase</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a28', this)">Show Answer</button>
+      <div class="answer-box" id="a28"><strong>Correct Answer: A</strong><br />
+        As cumulative output doubles, unit costs typically decline by a predictable percentage due to learning, scale, and process improvement. This supports volume-based cost strategies.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">29. Corporate-level strategy is mainly concerned with:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q29" />A. How to compete in a single product market</label>
+        <label class="option"><input type="radio" name="q29" />B. Which businesses/industries to operate in and how to allocate resources across them</label>
+        <label class="option"><input type="radio" name="q29" />C. Day-to-day operational scheduling</label>
+        <label class="option"><input type="radio" name="q29" />D. Individual sales targets</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a29', this)">Show Answer</button>
+      <div class="answer-box" id="a29"><strong>Correct Answer: B</strong><br />
+        Corporate strategy addresses scope, diversification, and resource allocation across the portfolio. Business-level strategy handles competing within a specific market.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">30. "Disruptive innovation" (Christensen) typically begins by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q30" />A. Serving high-end customers with premium features</label>
+        <label class="option"><input type="radio" name="q30" />B. Offering a simpler, cheaper solution to overlooked or low-end segments, then moving upmarket</label>
+        <label class="option"><input type="radio" name="q30" />C. Matching incumbents feature-for-feature immediately</label>
+        <label class="option"><input type="radio" name="q30" />D. Avoiding all new technology</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a30', this)">Show Answer</button>
+      <div class="answer-box" id="a30"><strong>Correct Answer: B</strong><br />
+        Disruptors enter at the low end or in new markets with "good enough," accessible offerings, later improving to challenge incumbents. Incumbents often ignore them until too late.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">31. The "parenting advantage" concept in corporate strategy refers to the value a corporate headquarters adds by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q31" />A. Increasing bureaucracy</label>
+        <label class="option"><input type="radio" name="q31" />B. Improving its businesses more than rival parents could</label>
+        <label class="option"><input type="radio" name="q31" />C. Centralizing all decisions regardless of fit</label>
+        <label class="option"><input type="radio" name="q31" />D. Reducing the number of business units to one</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a31', this)">Show Answer</button>
+      <div class="answer-box" id="a31"><strong>Correct Answer: B</strong><br />
+        Parenting advantage exists when the corporate center creates more value for units than alternative owners would. Otherwise the center destroys value and should divest.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">32. A "cost leadership" strategy is most vulnerable to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q32" />A. Technological change that erodes the cost advantage or shifts the basis of competition</label>
+        <label class="option"><input type="radio" name="q32" />B. Having too much brand loyalty</label>
+        <label class="option"><input type="radio" name="q32" />C. Excessive product differentiation</label>
+        <label class="option"><input type="radio" name="q32" />D. Low production volumes by choice</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a32', this)">Show Answer</button>
+      <div class="answer-box" id="a32"><strong>Correct Answer: A</strong><br />
+        New technology or imitation can wipe out a hard-won cost edge, and customers may shift to valuing features over price. Cost leaders must continually defend their efficiency.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">33. Strategy implementation often fails primarily due to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q33" />A. Excellent communication and clear accountability</label>
+        <label class="option"><input type="radio" name="q33" />B. Poor execution, weak alignment of structure/culture, and inadequate resources</label>
+        <label class="option"><input type="radio" name="q33" />C. Too much employee involvement</label>
+        <label class="option"><input type="radio" name="q33" />D. Over-investment in capabilities</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a33', this)">Show Answer</button>
+      <div class="answer-box" id="a33"><strong>Correct Answer: B</strong><br />
+        Many sound strategies fail in execution because structure, culture, incentives, and resources are not aligned. "Strategy is easy; execution is hard" captures this.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">34. Match the integration/diversification terms:<br />List I: (P) Horizontal integration, (Q) Conglomerate diversification, (R) Concentric diversification, (S) Forward integration<br />List II: (1) Acquiring distribution/retail, (2) Acquiring a competitor at the same stage, (3) Entering unrelated businesses, (4) Adding related products sharing technology/markets</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q34" />A. P-2, Q-3, R-4, S-1</label>
+        <label class="option"><input type="radio" name="q34" />B. P-1, Q-3, R-4, S-2</label>
+        <label class="option"><input type="radio" name="q34" />C. P-2, Q-4, R-3, S-1</label>
+        <label class="option"><input type="radio" name="q34" />D. P-4, Q-3, R-2, S-1</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a34', this)">Show Answer</button>
+      <div class="answer-box" id="a34"><strong>Correct Answer: A</strong><br />
+        Horizontal = acquiring same-stage rivals, conglomerate = unrelated, concentric = related, forward = toward distribution. Option C wrongly swaps concentric and conglomerate.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">35. Assertion (A): Outsourcing non-core activities can strengthen strategic focus.<br />Reason (R): Outsourcing always reduces total costs in every situation.</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q35" />A. Both A and R are true, and R is the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q35" />B. Both A and R are true, but R is not the correct explanation of A</label>
+        <label class="option"><input type="radio" name="q35" />C. A is true, but R is false</label>
+        <label class="option"><input type="radio" name="q35" />D. A is false, but R is true</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a35', this)">Show Answer</button>
+      <div class="answer-box" id="a35"><strong>Correct Answer: C</strong><br />
+        Outsourcing can free management attention for core competencies, so A is true. But it does not always cut costs — coordination, quality, and dependency risks can raise total costs, so R is false.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">36. A competitive advantage is "sustainable" when:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q36" />A. It can be quickly copied by rivals</label>
+        <label class="option"><input type="radio" name="q36" />B. Competitors are unable to duplicate the benefits despite efforts to do so</label>
+        <label class="option"><input type="radio" name="q36" />C. It lasts only one quarter</label>
+        <label class="option"><input type="radio" name="q36" />D. It depends on a single customer</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a36', this)">Show Answer</button>
+      <div class="answer-box" id="a36"><strong>Correct Answer: B</strong><br />
+        Sustainability requires barriers to imitation such as causal ambiguity, path dependence, or isolating mechanisms. Easily copied advantages are merely temporary.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">37. The "hypercompetition" view (D'Aveni) argues that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q37" />A. Advantages are permanent in modern markets</label>
+        <label class="option"><input type="radio" name="q37" />B. Advantages are temporary, requiring firms to continually disrupt and create new ones</label>
+        <label class="option"><input type="radio" name="q37" />C. Competition no longer exists</label>
+        <label class="option"><input type="radio" name="q37" />D. Firms should never innovate</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a37', this)">Show Answer</button>
+      <div class="answer-box" id="a37"><strong>Correct Answer: B</strong><br />
+        Hypercompetition holds that rapid moves erode advantages quickly, so firms must string together a series of temporary advantages. Sustained dominance becomes a moving target.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">38. The primary purpose of a vision statement, versus a mission statement, is to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q38" />A. Describe day-to-day operations</label>
+        <label class="option"><input type="radio" name="q38" />B. Articulate an aspirational future state the organization seeks to achieve</label>
+        <label class="option"><input type="radio" name="q38" />C. List financial ratios</label>
+        <label class="option"><input type="radio" name="q38" />D. Detail employee schedules</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a38', this)">Show Answer</button>
+      <div class="answer-box" id="a38"><strong>Correct Answer: B</strong><br />
+        Vision is future-oriented and aspirational, while mission defines current purpose and scope. Together they anchor strategic direction.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">39. "Coopetition" refers to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q39" />A. Pure competition with no cooperation</label>
+        <label class="option"><input type="radio" name="q39" />B. Simultaneous cooperation and competition between firms</label>
+        <label class="option"><input type="radio" name="q39" />C. A government regulation</label>
+        <label class="option"><input type="radio" name="q39" />D. Complete monopoly</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a39', this)">Show Answer</button>
+      <div class="answer-box" id="a39"><strong>Correct Answer: B</strong><br />
+        Firms may collaborate on standards or R&amp;D while competing for customers (e.g., rival automakers sharing platforms). It blends value creation and value capture.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">40. The stakeholder view of the firm contends that strategy should:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q40" />A. Serve only shareholders in the short term</label>
+        <label class="option"><input type="radio" name="q40" />B. Balance the interests of multiple stakeholders for long-term value</label>
+        <label class="option"><input type="radio" name="q40" />C. Ignore employees and customers</label>
+        <label class="option"><input type="radio" name="q40" />D. Maximize executive pay</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a40', this)">Show Answer</button>
+      <div class="answer-box" id="a40"><strong>Correct Answer: B</strong><br />
+        Freeman's stakeholder theory argues sustainable success requires attending to customers, employees, suppliers, communities, and investors. This aligns with the ESG and long-termism trend.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">41. A "harvest strategy" for a business unit involves:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q41" />A. Heavy reinvestment for rapid growth</label>
+        <label class="option"><input type="radio" name="q41" />B. Maximizing short-term cash flow while reducing investment, often before exit</label>
+        <label class="option"><input type="radio" name="q41" />C. Acquiring competitors aggressively</label>
+        <label class="option"><input type="radio" name="q41" />D. Launching into many new markets</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a41', this)">Show Answer</button>
+      <div class="answer-box" id="a41"><strong>Correct Answer: B</strong><br />
+        Harvesting milks a declining or low-priority unit for cash, minimizing further investment. It often precedes divestment of the unit.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">42. Porter's "diamond" model explains:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q42" />A. Individual firm financial performance</label>
+        <label class="option"><input type="radio" name="q42" />B. The competitive advantage of nations/industries</label>
+        <label class="option"><input type="radio" name="q42" />C. Employee motivation</label>
+        <label class="option"><input type="radio" name="q42" />D. Inventory management</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a42', this)">Show Answer</button>
+      <div class="answer-box" id="a42"><strong>Correct Answer: B</strong><br />
+        The diamond (factor conditions, demand conditions, related industries, firm strategy/rivalry) explains why certain nations excel in specific industries. It links location to competitiveness.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">43. The "make or buy" decision is fundamentally a question of:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q43" />A. Marketing channel choice</label>
+        <label class="option"><input type="radio" name="q43" />B. Vertical scope — whether to produce internally or procure externally</label>
+        <label class="option"><input type="radio" name="q43" />C. Dividend policy</label>
+        <label class="option"><input type="radio" name="q43" />D. Capital structure</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a43', this)">Show Answer</button>
+      <div class="answer-box" id="a43"><strong>Correct Answer: B</strong><br />
+        It determines the firm's vertical boundaries, weighing transaction costs, control, and capabilities. Williamson's transaction cost economics informs this choice.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">44. A firm choosing a "differentiation" strategy must guard against:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q44" />A. Customers no longer valuing the differentiating attribute or the price premium becoming too large</label>
+        <label class="option"><input type="radio" name="q44" />B. Having any brand value</label>
+        <label class="option"><input type="radio" name="q44" />C. Investing in R&amp;D</label>
+        <label class="option"><input type="radio" name="q44" />D. Building customer loyalty</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a44', this)">Show Answer</button>
+      <div class="answer-box" id="a44"><strong>Correct Answer: A</strong><br />
+        Differentiation fails if the basis of distinction loses relevance or if the premium exceeds perceived value. Imitation can also commoditize the once-unique feature.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">45. In the context of digital strategy, "platform envelopment" occurs when a platform:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q45" />A. Shuts down its services</label>
+        <label class="option"><input type="radio" name="q45" />B. Leverages its user base to enter and absorb an adjacent platform's market</label>
+        <label class="option"><input type="radio" name="q45" />C. Reduces its number of users intentionally</label>
+        <label class="option"><input type="radio" name="q45" />D. Avoids all adjacent markets</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a45', this)">Show Answer</button>
+      <div class="answer-box" id="a45"><strong>Correct Answer: B</strong><br />
+        Envelopment uses an existing user base and shared components to bundle into a neighboring market, threatening incumbents there. Big tech ecosystems frequently use this tactic.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">46. Corporate restructuring through "divestiture" typically aims to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q46" />A. Acquire more unrelated businesses</label>
+        <label class="option"><input type="radio" name="q46" />B. Shed underperforming or non-core units to sharpen focus and unlock value</label>
+        <label class="option"><input type="radio" name="q46" />C. Increase bureaucracy</label>
+        <label class="option"><input type="radio" name="q46" />D. Centralize all operations</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a46', this)">Show Answer</button>
+      <div class="answer-box" id="a46"><strong>Correct Answer: B</strong><br />
+        Divestiture removes businesses that no longer fit the strategy or destroy value, releasing capital and management focus. Spin-offs and carve-outs are common mechanisms.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">47. The concept of "ambidexterity" in strategic management refers to a firm's ability to:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q47" />A. Only exploit existing capabilities</label>
+        <label class="option"><input type="radio" name="q47" />B. Simultaneously exploit current businesses and explore new opportunities/innovation</label>
+        <label class="option"><input type="radio" name="q47" />C. Only explore, never exploit</label>
+        <label class="option"><input type="radio" name="q47" />D. Avoid both exploration and exploitation</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a47', this)">Show Answer</button>
+      <div class="answer-box" id="a47"><strong>Correct Answer: B</strong><br />
+        Organizational ambidexterity balances exploitation (efficiency in current operations) with exploration (innovation for the future). Mastering both is key to long-run survival.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">48. A "red queen" effect in competition means that:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q48" />A. Firms can stop improving once ahead</label>
+        <label class="option"><input type="radio" name="q48" />B. Firms must keep improving just to maintain their relative position as rivals also improve</label>
+        <label class="option"><input type="radio" name="q48" />C. Competition has no effect on firms</label>
+        <label class="option"><input type="radio" name="q48" />D. Only the largest firm matters</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a48', this)">Show Answer</button>
+      <div class="answer-box" id="a48"><strong>Correct Answer: B</strong><br />
+        Borrowed from evolutionary biology, the red queen effect implies continuous adaptation is needed because competitors evolve too. Standing still means falling behind.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">49. Strategic control differs from operational control mainly in that strategic control:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q49" />A. Focuses on short-term efficiency of routine tasks</label>
+        <label class="option"><input type="radio" name="q49" />B. Monitors the validity of strategy and the changing environment over the long term</label>
+        <label class="option"><input type="radio" name="q49" />C. Ignores external factors</label>
+        <label class="option"><input type="radio" name="q49" />D. Only tracks daily output</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a49', this)">Show Answer</button>
+      <div class="answer-box" id="a49"><strong>Correct Answer: B</strong><br />
+        Strategic control (premise, implementation, surveillance, special-alert) questions whether the strategy still fits a shifting environment. Operational control checks short-term performance against plans.</div>
+    </section>
+
+    <section class="question-card">
+      <p class="q-title">50. Generative AI adoption in 2024–2026 affects strategy most directly by:</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q50" />A. Making competitive analysis irrelevant</label>
+        <label class="option"><input type="radio" name="q50" />B. Reshaping cost structures, capabilities, and the basis of competition, demanding capability reconfiguration</label>
+        <label class="option"><input type="radio" name="q50" />C. Eliminating the need for any human decision-making</label>
+        <label class="option"><input type="radio" name="q50" />D. Guaranteeing success without execution</label>
+      </div>
+      <button class="toggle-btn" onclick="t('a50', this)">Show Answer</button>
+      <div class="answer-box" id="a50"><strong>Correct Answer: B</strong><br />
+        Generative AI alters productivity, product capabilities, and entry barriers, requiring firms to sense and reconfigure (dynamic capabilities). Advantage accrues to those who integrate it into strategy and execution, not adopt it superficially.</div>
+    </section>
+
+    <footer>Practice set prepared for UGC NET Management (Paper 2) style revision.</footer>
+  </div>
+  <script>
+    function t(id, btn) {
+      var box = document.getElementById(id);
+      var hidden = box.style.display === "" || box.style.display === "none";
+      box.style.display = hidden ? "block" : "none";
+      btn.textContent = hidden ? "Hide Answer" : "Show Answer";
+    }
+  </script>
+</body>
+</html>
